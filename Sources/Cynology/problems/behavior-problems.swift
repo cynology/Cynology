@@ -25,19 +25,50 @@ public enum BehaviorProblem: Sendable, Codable, Hashable, CaseIterable {
             case .reactiviteit:
                 return "Reactiviteit"
             case .angst:
-                return "Angst"
+                return "Angst & stress"
             case .gehoorzaamheid:
                 return "Gehoorzaamheid"
             case .puppy:
-                return "Puppy"
+                return "Puppy & opvoeding"
             case .activiteit:
-                return "Activiteit"
+                return "Activiteit & energie"
             case .prooidrift:
-                return "Prooidrift"
+                return "Prooidrift & jachtgedrag"
             case .socialisatie:
                 return "Socialisatie"
             case .agressie:
-                return "Agressie"
+                return "Agressie & bijten"
+            }
+        }
+    }
+
+    /// What an owner comes for, the coarsest way to narrow the list: a
+    /// behaviour to change, a skill to teach, or raising a (young) dog. Set
+    /// per problem, not per category: "Activiteit & energie" holds all three.
+    public enum Intent: String, Sendable, Codable, Hashable, CaseIterable {
+        case probleem
+        case training
+        case opvoeding
+
+        public var label: String {
+            switch self {
+            case .probleem:
+                return "Problemen"
+            case .training:
+                return "Training"
+            case .opvoeding:
+                return "Opvoeding"
+            }
+        }
+
+        public var summary: String {
+            switch self {
+            case .probleem:
+                return "Gedrag dat zorgen of overlast geeft"
+            case .training:
+                return "Luisteren, appèl, netjes aan de lijn"
+            case .opvoeding:
+                return "Puppy's, huisregels, zindelijkheid"
             }
         }
     }
@@ -216,13 +247,20 @@ public extension BehaviorProblem {
         self.category.label
     }
 
-    // Mirrors the current JS catalog IDs exactly, including the duplicate `puppy_cursus`.
-    var legacyCatalogID: String {
+    var intent: Intent {
         switch self {
-        case .puppy(.opvoeding):
-            return "puppy_cursus"
-        default:
-            return self.id
+        case .reactiviteit, .angst, .prooidrift, .socialisatie, .agressie:
+            return .probleem
+        case .gehoorzaamheid:
+            return .training
+        case .puppy:
+            return .opvoeding
+        case .activiteit(.trekken_lijn):
+            return .training
+        case .activiteit(.overprikkeling):
+            return .probleem
+        case .activiteit(.opspringen_mensen):
+            return .opvoeding
         }
     }
 
