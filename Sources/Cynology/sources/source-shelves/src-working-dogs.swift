@@ -24,6 +24,8 @@ public extension CynologySources {
         case rothkoff2026
         /// Jordan G. Smith et al. (2025). Impact of Variations in Training Schedules on Dogs' Acquisition and Retention of an Odor Detection Task
         case smith2025
+        /// Otávio Augusto Brioschi Soares et al. (2027). Influence of a structured program on the welfare of military working dogs
+        case soares2027
 
         // MARK: - Books
 
@@ -291,6 +293,49 @@ public extension CynologySources {
                         .working_dogs,
                         .training_methods,
                         .reinforcement
+                    )
+                )
+
+            case .soares2027:
+                return CynologySources.entry(
+                    title: "Influence of a structured program on the welfare of military working dogs",
+                    location: CynologySources.doi_location(
+                        "10.1016/j.jveb.2026.11.002"
+                    ),
+                    authors: CynologySources.authors(
+                        [
+                            CynologySources.author(
+                                given: "Otávio Augusto Brioschi",
+                                family: "Soares"
+                            ),
+                            CynologySources.author(
+                                given: "Fernanda Vieira C.",
+                                family: "Orlandini"
+                            ),
+                            CynologySources.author(
+                                given: "Bianca P. L.",
+                                family: "da Silva"
+                            ),
+                            CynologySources.author(
+                                given: "Walter Heinz",
+                                family: "Feringer Júnior"
+                            ),
+                        ]
+                    ),
+                    date: CynologySources.published(
+                        "2027-01"
+                    ),
+                    container: ReferenceContainer.journal(
+                        title: "Journal of Veterinary Behavior",
+                        volume: "89",
+                        pages: "21-28"
+                    ),
+                    doi: "10.1016/j.jveb.2026.11.002",
+                    kind: .article,
+                    channel: .peer_reviewed,
+                    tags: .cynology(
+                        .working_dogs,
+                        .welfare
                     )
                 )
             }

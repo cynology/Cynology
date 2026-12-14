@@ -77,6 +77,8 @@ public extension CynologySources {
         case nielsen2015
         /// Jean-Loup Rault et al. (2025). A Consensus on the Definition of Positive Animal Welfare
         case rault2025
+        /// Giacomo Riggio et al. (2027). Crating dogs in the domestic setting: Behavioral effects and welfare implications
+        case riggio2027
         /// Nicola J. Rooney et al. (2007). Behavioural and Glucocorticoid Responses of Dogs (Canis familiaris) to Kennelling: Investigating Mitigation of Stress by Prior Habituation
         case rooney2007
         /// Nicola Rooney et al. (2009). A Practitioner’s Guide to Working Dog Welfare
@@ -843,6 +845,33 @@ public extension CynologySources {
                         .physiology,
                         .affective_state,
                         .methodology
+                    )
+                )
+
+            case .riggio2027:
+                return CynologySources.entry(
+                    title: "Crating dogs in the domestic setting: Behavioral effects and welfare implications",
+                    location: CynologySources.doi_location(
+                        "10.1016/j.jveb.2026.11.004"
+                    ),
+                    authors: CynologySources.authors(
+                        "Giacomo Riggio, Christine Arhant, Chiara Mariti, Simona Normando, Ludovica Pierantoni, Federica Pirrone, Silvana Diverio"
+                    ),
+                    date: CynologySources.published(
+                        "2027-01"
+                    ),
+                    container: ReferenceContainer.journal(
+                        title: "Journal of Veterinary Behavior",
+                        volume: "89",
+                        pages: "29-41"
+                    ),
+                    doi: "10.1016/j.jveb.2026.11.004",
+                    kind: .article,
+                    channel: .peer_reviewed,
+                    tags: .cynology(
+                        .welfare,
+                        .canine_behavior,
+                        .stress
                     )
                 )
 
