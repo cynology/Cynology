@@ -497,6 +497,16 @@ public extension BehaviorProblem {
             ]
         case .reactiviteit(.blaffen_bezoek):
             return [
+                // owners' own words, from the lead form (2026-07 to 2026-12)
+                "probleem bij binnenkomst van bezoek",
+                "problemen met bezoek",
+                "blaft naar alles in de tuin",
+                "blaffen in de tuin",
+                "blaft als hij iemand uit het raam ziet",
+                "blaffen naar voorbijgangers",
+                "blaffen naar de televisie",
+                "blijft maar blaffen",
+                "veel blaffen",
                 "reactiviteit",
                 "blaffen bezoek",
                 "blaffen naar bezoek",
@@ -578,6 +588,17 @@ public extension BehaviorProblem {
             ]
         case .angst(.angst):
             return [
+                // owners' own words, from the lead form (2026-07 to 2026-12)
+                "bang om naar buiten te gaan",
+                "durft niet naar buiten",
+                "veel stress",
+                "rescue",
+                "rescue pup",
+                "asielhond",
+                "straathond",
+                "gedragsverandering na verhuizing",
+                "veranderd na een verhuizing",
+                "vertrouwen kwijt",
                 "angst",
                 "bang",
                 "onzeker",
@@ -609,6 +630,9 @@ public extension BehaviorProblem {
             ]
         case .angst(.vuurwerkangst):
             return [
+                // owners' own words, from the lead form (2026-07 to 2026-12)
+                "gillen en blaffen bij knallen",
+                "knallen",
                 "vuurwerkangst",
                 "bang voor vuurwerk",
                 "vuurwerk",
@@ -643,6 +667,12 @@ public extension BehaviorProblem {
 
         case .gehoorzaamheid(.ongehoorzaamheid):
             return [
+                // owners' own words, from the lead form (2026-07 to 2026-12)
+                "luistert steeds slechter",
+                "luistert slecht",
+                "niet luisteren",
+                "niet voedselgericht, geen focus",
+                "niet gemotiveerd",
                 "gehoorzaamheid",
                 "basisgehoorzaamheid",
                 "luisteren",
@@ -683,6 +713,10 @@ public extension BehaviorProblem {
 
         case .puppy(.puppy_cursus):
             return [
+                // owners' own words, from the lead form (2026-07 to 2026-12)
+                "puppytraining",
+                "puppy training",
+                "zodat de pup luistert",
                 "puppy",
                 "puppy cursus",
                 "puppycursus",
@@ -700,6 +734,10 @@ public extension BehaviorProblem {
             ]
         case .puppy(.opvoeding):
             return [
+                // owners' own words, from the lead form (2026-07 to 2026-12)
+                "omgaan met kinderen",
+                "met kids omgaan",
+                "kinderen",
                 "puppy",
                 "puppy cursus",
                 "puppycursus",
@@ -746,6 +784,11 @@ public extension BehaviorProblem {
             ]
         case .activiteit(.overprikkeling):
             return [
+                // owners' own words, from the lead form (2026-07 to 2026-12)
+                "vindt geen rust",
+                "geen rust",
+                "hyperactief",
+                "hyperactiviteit",
                 "overprikkeld",
                 "druk in huis",
                 "hyperactief",
@@ -867,6 +910,14 @@ public extension BehaviorProblem {
 
         case .agressie(.agressief_mensen):
             return [
+                // owners' own words, from the lead form (2026-07 to 2026-12)
+                "bijt om zich heen bij pijn",
+                "bijten bij de dierenarts",
+                "grommen naar ons kind",
+                "grommen naar kinderen",
+                "gromt naar ons zoontje",
+                "mens gebeten",
+                "bijtincident",
                 "reactiviteit",
                 "agressie mensen",
                 "agressief naar mensen",
@@ -897,6 +948,12 @@ public extension BehaviorProblem {
             ]
         case .agressie(.agressief_honden):
             return [
+                // owners' own words, from the lead form (2026-07 to 2026-12)
+                "jaloers op andere honden",
+                "jaloers",
+                "jealous",
+                "twee honden reageren zich af op elkaar",
+                "honden in huis vechten",
                 "reactiviteit",
                 "agressie honden",
                 "agressief naar honden",
@@ -924,6 +981,11 @@ public extension BehaviorProblem {
             ]
         case .agressie(.bezittelijkheid):
             return [
+                // owners' own words, from the lead form (2026-07 to 2026-12)
+                "voernijd",
+                "voedselnijd",
+                "bal niet los laten",
+                "speeltje niet loslaten",
                 "bezittelijk gedrag",
                 "bezittelijkheid",
                 "bezitsdrang",
