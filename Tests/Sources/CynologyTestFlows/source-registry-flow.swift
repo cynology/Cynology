@@ -28,6 +28,16 @@ extension CynologyTestSuite {
             }
         }
 
+        Test("an abstract is shown only for a catalogued source, under CC BY or CC0") {
+            let ids = Set(CynologySources.all.map(\.public_name_or_id))
+            try Expect.true(CynologyAbstracts.all.count >= 50, "abstracts.count \(CynologyAbstracts.all.count)")
+            for (id, abstract) in CynologyAbstracts.all {
+                try Expect.true(ids.contains(id), "abstracts.\(id).catalogued")
+                try Expect.true(CynologyAbstracts.isOpen(abstract.licence), "abstracts.\(id).licence \(abstract.licence)")
+                try Expect.true(abstract.text.count >= 80 && !abstract.text.contains("<jats:"), "abstracts.\(id).text")
+            }
+            try Expect.true(!CynologyAbstracts.isOpen("https://creativecommons.org/licenses/by-nc/4.0/"), "abstracts.non-commercial-refused")
+        }
         Test("ids are unique and every id is in the index") {
             let ids = CynologySources.all.map { $0.public_name_or_id }
 
