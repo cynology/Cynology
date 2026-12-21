@@ -56,7 +56,7 @@ public extension CynologySources {
                     kind: .book,
                     channel: .textbook,
                     abstract: .summary(
-                        "A dilemma-based bioethics source built around puzzles, problems, and thought experiments. Useful for structuring ethical conflict, proportionality, competing interests, and hard cases rather than for empirical claims about animal welfare or training efficacy."
+                        "A dilemma-based bioethics source built around puzzles, problems, and thought experiments."
                     ),
                     notes: [
                         .note(
@@ -217,7 +217,7 @@ public extension CynologySources {
                     kind: .book,
                     channel: .textbook,
                     abstract: .summary(
-                        "General bioethics textbook introducing core theories, concepts, cases, and alternative frameworks in bioethics. Useful for ethical analysis of welfare, consent analogies, professional duties, public-risk questions, and proportional intervention."
+                        "General bioethics textbook introducing core theories, concepts, cases, and alternative frameworks in bioethics."
                     ),
                     notes: [
                         .note(

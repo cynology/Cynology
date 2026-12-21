@@ -273,7 +273,7 @@ public extension CynologySources {
                     kind: .article,
                     channel: .peer_reviewed,
                     abstract: .summary(
-                        "The source of Bouton's retrieval account: extinction does not erase the original learning but adds a second, context-dependent memory, so the first can return (renewal, spontaneous recovery, reinstatement) when context or time changes."
+                        "Sets out Bouton's retrieval account: extinction does not erase the original learning but adds a second, context-dependent memory, so the first can return (renewal, spontaneous recovery, reinstatement) when context or time changes."
                     ),
                     tags: .cynology(
                         .learning_theory,
@@ -478,7 +478,7 @@ public extension CynologySources {
                     kind: .article,
                     channel: .peer_reviewed,
                     abstract: .summary(
-                        "The reference account of exposure as inhibitory learning: maximise expectancy violation, remove safety signals and behaviours, use deepened extinction, occasional reinforced extinction, variability and multiple contexts, and retrieval cues."
+                        "Sets out exposure as inhibitory learning: maximise expectancy violation, remove safety signals and behaviours, use deepened extinction, occasional reinforced extinction, variability and multiple contexts, and retrieval cues."
                     ),
                     tags: .cynology(
                         .learning_theory,
