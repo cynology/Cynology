@@ -18,7 +18,7 @@ public enum CynologyShelf: String, Sendable, Codable, Hashable, CaseIterable {
     case ethics
 
     public var label: String {
-        rawValue.tagLabel
+        rawValue.sentenceLabel
     }
 
     public var sources: [any CynologySourceProviding] {

@@ -118,8 +118,11 @@ public enum CynologyTag: String, Sendable, Codable, Hashable, CaseIterable, Refe
         case .working_dogs:
             return "Working dogs"
 
+        case .choice_agency:
+            return "Choice and agency"
+
         default:
-            return rawValue.tagLabel
+            return rawValue.sentenceLabel
         }
     }
 }
@@ -129,5 +132,14 @@ public extension ReferenceTagSet {
         _ tags: CynologyTag...
     ) -> ReferenceTagSet {
         tags.tags
+    }
+}
+
+extension String {
+    /// "behavior_reduction" as "Behavior reduction": English labels are in
+    /// sentence case, like the explicit ones.
+    var sentenceLabel: String {
+        let words = replacingOccurrences(of: "_", with: " ")
+        return words.prefix(1).uppercased() + words.dropFirst()
     }
 }
