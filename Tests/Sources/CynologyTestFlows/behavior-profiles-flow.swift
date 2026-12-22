@@ -80,6 +80,74 @@ extension CynologyTestSuite {
             )
         }
 
+        Test("every complaint has an English label and a fixed English address") {
+            let addresses = Behavior.Problem.allCases.map(\.address)
+            let labels = Behavior.Problem.allCases.map(\.englishLabel)
+
+            try Expect.equal(Set(addresses).count, addresses.count, "english.addresses.unique")
+            try Expect.equal(Set(labels).count, labels.count, "english.labels.unique")
+
+            for problem in Behavior.Problem.allCases {
+                try Expect.true(
+                    problem.address.range(of: "^[a-z]+(-[a-z]+)*$", options: .regularExpression) != nil,
+                    "english.\(problem.slug).address-shape"
+                )
+                try Expect.equal(Behavior.Problem(address: problem.address), problem, "english.\(problem.slug).roundtrip")
+            }
+
+            let categories = Behavior.Problem.Category.allCases.map(\.address)
+            try Expect.equal(Set(categories).count, categories.count, "english.categories.unique")
+
+            // published addresses do not move: changing one is a redirect, not an edit
+            let published = [
+                "uitvallen_lijn": "lunging-on-the-lead",
+                "verlatingsangst": "separation-anxiety",
+                "vuurwerkangst": "fear-of-noises",
+                "bezittelijkheid": "resource-guarding",
+                "honden_in_huis": "conflict-between-dogs-at-home",
+            ]
+            for (slug, address) in published {
+                try Expect.equal(Behavior.Problem(slug: slug)?.address, address, "english.\(slug).fixed")
+            }
+        }
+
+        Test("the axes say whose claim they are") {
+            let ours = Behavior.Axis.allCases.filter { $0.authorship == .ours }
+            try Expect.equal(
+                ours,
+                [.targets, .motives, .traits, .standing, .stages, .severity],
+                "axes.ours"
+            )
+            try Expect.true(Behavior.Profile.caption.hasPrefix("Our description"), "axes.caption")
+        }
+
+        Test("a quote is the study's own words: found in the abstract we hold") {
+            func normal(_ text: String) -> String {
+                text.lowercased()
+                    .replacingOccurrences(of: "\u{2019}", with: "'")
+                    .split(whereSeparator: \.isWhitespace)
+                    .joined(separator: " ")
+            }
+
+            var quoted = 0
+            for relation in Behavior.Relation.all {
+                let pair = "\(relation.first.slug)+\(relation.second.slug)"
+                try Expect.true(relation.locator != nil, "quotes.\(pair).locator")
+
+                guard let quote = relation.quote else { continue }
+                quoted += 1
+
+                // the only texts the library holds are the open abstracts
+                try Expect.equal(relation.locator, "Abstract", "quotes.\(pair).locator-abstract")
+                let abstract = relation.source.flatMap { CynologyAbstracts.open(for: $0)?.text }
+                try Expect.true(abstract != nil, "quotes.\(pair).text-held")
+                try Expect.true(normal(abstract ?? "").contains(normal(quote)), "quotes.\(pair).verbatim")
+            }
+
+            try Expect.equal(quoted, 2, "quotes.count")
+            try Expect.true(!normal("a paraphrase of it").contains(normal("A  paraphrase of this")), "quotes.negative-probe")
+        }
+
         Test("a relation rests on a catalogued source, or on a declared pending one") {
             let catalogue = CynologySources.index
             let dois = Set(CynologySources.all.compactMap { $0.data.normalizedDOI?.value })

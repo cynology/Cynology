@@ -273,121 +273,143 @@ public extension Behavior.Relation {
                 P.reactiviteit(.uitvallen_lijn),
                 P.agressie(.agressief_honden),
                 finding: "Dogs that owners call 'dog reactive' are defined by barking, growling, snapping or biting at other dogs.",
-                basis: .source(CynologySources.Clinical.vanhaevermaet2026)
+                basis: .source(CynologySources.Clinical.vanhaevermaet2026),
+                locator: "Abstract"
             ),
             .init(
                 P.reactiviteit(.uitvallen_lijn),
                 P.angst(.angst),
                 finding: "Fearfulness, barking and stranger-directed aggression load on one trait, fear-aggression.",
-                basis: salonen
+                basis: salonen,
+                locator: "Discussion"
             ),
             .init(
                 P.reactiviteit(.blaffen_bezoek),
                 P.reactiviteit(.waaksheid_grommen),
                 finding: "Barking and stranger-directed aggression load on one trait, fear-aggression.",
-                basis: salonen
+                basis: salonen,
+                locator: "Discussion"
             ),
             .init(
                 P.reactiviteit(.blaffen_bezoek),
                 P.activiteit(.overprikkeling),
                 finding: "Reactions to the doorbell and to visitors arriving are items of the excitability factor.",
-                basis: hsu
+                basis: hsu,
+                locator: "Table 1"
             ),
             .init(
                 P.reactiviteit(.waaksheid_grommen),
                 P.agressie(.agressief_mensen),
                 finding: "Stranger-directed aggression loads on both the fear-aggression and the aggression trait.",
-                basis: salonen
+                basis: salonen,
+                locator: "Discussion"
             ),
             .init(
                 P.reactiviteit(.waaksheid_grommen),
                 P.angst(.angst),
                 finding: "Fearfulness and stranger-directed aggression load on one trait, fear-aggression.",
-                basis: salonen
+                basis: salonen,
+                locator: "Discussion"
             ),
             .init(
                 P.agressie(.agressief_mensen),
                 P.angst(.angst),
                 finding: "Fearfulness and stranger-directed aggression load on one trait, fear-aggression.",
-                basis: salonen
+                basis: salonen,
+                locator: "Discussion"
             ),
             .init(
                 P.agressie(.agressief_mensen),
                 P.agressie(.agressief_honden),
                 finding: "Owner-, stranger- and dog-directed aggression load on one trait, aggression.",
-                basis: salonen
+                basis: salonen,
+                locator: "Discussion"
             ),
             .init(
                 P.agressie(.agressief_mensen),
                 P.agressie(.bezittelijkheid),
                 finding: "Reacting to food, toys or bones being taken away is part of the owner-directed aggression factor.",
-                basis: hsu
+                basis: hsu,
+                locator: "Table 1"
             ),
             .init(
                 P.agressie(.agressief_honden),
                 P.socialisatie(.interactie_honden),
                 finding: "Fear of and aggression toward unfamiliar dogs formed a single factor.",
-                basis: hsu
+                basis: hsu,
+                locator: "Table 1"
             ),
             .init(
                 P.angst(.verlatingsangst),
                 P.angst(.angst),
                 finding: "Separation-related behaviour and fearfulness load on one trait, fear-related behaviour.",
-                basis: salonen
+                basis: salonen,
+                locator: "Discussion"
             ),
             .init(
                 P.angst(.verlatingsangst),
                 P.angst(.vuurwerkangst),
                 finding: "Separation-related behaviour and noise sensitivity load on one trait, fear-related behaviour.",
-                basis: salonen
+                basis: salonen,
+                locator: "Discussion"
             ),
             .init(
                 P.angst(.verlatingsangst),
                 P.activiteit(.overprikkeling),
                 finding: "Dogs with separation-related behaviour were 4.1 times as often hyperactive or impulsive.",
-                basis: .pending(doi: "10.1038/s41598-020-59837-z")
+                basis: .pending(doi: "10.1038/s41598-020-59837-z"),
+                locator: "Results"
             ),
             .init(
                 P.angst(.angst),
                 P.angst(.vuurwerkangst),
                 finding: "Noise sensitivity and fearfulness load on one trait, fear-related behaviour.",
-                basis: salonen
+                basis: salonen,
+                locator: "Discussion"
             ),
             .init(
                 P.gehoorzaamheid(.ongehoorzaamheid),
                 P.activiteit(.overprikkeling),
                 finding: "Inattention and hyperactivity or impulsivity load on one trait.",
-                basis: salonen
+                basis: salonen,
+                locator: "Abstract",
+                quote: "the best model grouped unwanted behaviors into four latent traits: fear-related behavior, fear-aggression, aggression, and impulsivity/inattention"
             ),
             .init(
                 P.gehoorzaamheid(.ongehoorzaamheid),
                 P.gehoorzaamheid(.recall),
                 finding: "Returning when called off the lead is an item of the trainability factor, with sit, stay and attending to the owner.",
-                basis: hsu
+                basis: hsu,
+                locator: "Table 1"
             ),
             .init(
                 P.reactiviteit(.blaffen),
                 P.angst(.angst),
                 finding: "Barking and fearfulness load on one trait, fear-aggression.",
-                basis: salonen
+                basis: salonen,
+                locator: "Discussion"
             ),
             .init(
                 P.angst(.hantering),
                 P.agressie(.agressief_mensen),
                 finding: "Reacting to being bathed or groomed is an item of the owner-directed aggression factor.",
-                basis: hsu
+                basis: hsu,
+                locator: "Table 1"
             ),
             .init(
                 P.angst(.dwangmatig_gedrag),
                 P.activiteit(.overprikkeling),
-                finding: "Repetitive behaviour was associated with ADHD-like behaviour: hyperactivity, impulsivity and inattention.",
-                basis: .source(CynologySources.Clinical.sulkama2022)
+                finding: "Repetitive behaviour was comorbid with hyperactivity or impulsivity and with inattention.",
+                basis: .source(CynologySources.Clinical.sulkama2022),
+                locator: "Abstract",
+                quote: "We replicated findings from previous studies by revealing comorbidity between repetitive behaviour and behavioural factors aggressiveness, hyperactivity/impulsivity, and inattention."
             ),
             .init(
                 P.prooidrift(.jacht_katten),
                 P.prooidrift(.jacht_andere_dieren),
                 finding: "Chasing cats, birds and other small animals formed a single factor.",
-                basis: hsu
+                basis: hsu,
+                locator: "Table 1"
             ),
         ]
     }()

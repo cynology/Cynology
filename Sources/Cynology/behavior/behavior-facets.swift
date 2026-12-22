@@ -221,20 +221,35 @@ public extension Behavior {
 
         public let first: Problem
         public let second: Problem
-        /// What the study found, in one sentence.
+        /// What the study found, in one sentence, in our words.
         public let finding: String
         public let basis: Basis
+        /// Where in the study: "Abstract", "Table 1", "Discussion".
+        public let locator: String?
+        /// The study's own words for it, verbatim. Nil until the passage has
+        /// been checked against a text of the study that we hold.
+        public let quote: String?
 
         public init(
             _ first: Problem,
             _ second: Problem,
             finding: String,
-            basis: Basis
+            basis: Basis,
+            locator: String? = nil,
+            quote: String? = nil
         ) {
             self.first = first
             self.second = second
             self.finding = finding
             self.basis = basis
+            self.locator = locator
+            self.quote = quote
+        }
+
+        /// The catalogue id of the study, when it is catalogued.
+        public var source: String? {
+            if case .catalogued(let id) = basis { return id }
+            return nil
         }
 
         public func other(
@@ -245,4 +260,48 @@ public extension Behavior {
             return nil
         }
     }
+}
+
+public extension Behavior {
+    /// The axes a complaint is described on, and where each description
+    /// comes from. A page that shows a profile says which parts are ours.
+    enum Axis: String, Sendable, Codable, Hashable, CaseIterable {
+        case targets
+        case motives
+        case traits
+        case standing
+        case stages
+        case flags
+        case severity
+        case relations
+
+        /// Whose claim a value on this axis is.
+        public enum Authorship: String, Sendable, Codable, Hashable {
+            /// Our classification: what we find the complaint usually
+            /// involves. Not a finding of any study, and no value has a
+            /// source of its own.
+            case ours
+            /// Each value names its source (`MedicalFlag.basis`,
+            /// `Relation.basis`).
+            case sourced
+        }
+
+        public var label: String {
+            rawValue.sentenceLabel
+        }
+
+        public var authorship: Authorship {
+            switch self {
+            case .targets, .motives, .traits, .standing, .stages, .severity:
+                return .ours
+            case .flags, .relations:
+                return .sourced
+            }
+        }
+    }
+}
+
+public extension Behavior.Profile {
+    /// The line to show above the axes that are ours.
+    static let caption = "Our description of what this complaint usually involves"
 }
