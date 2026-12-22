@@ -82,12 +82,15 @@ public extension Behavior {
             case uitvallen_lijn
             case blaffen_bezoek
             case waaksheid_grommen
+            case blaffen
         }
 
         public enum Angst: String, Sendable, Codable, Hashable, CaseIterable {
             case verlatingsangst
             case angst
             case vuurwerkangst
+            case hantering
+            case dwangmatig_gedrag
         }
 
         public enum Gehoorzaamheid: String, Sendable, Codable, Hashable, CaseIterable {
@@ -99,12 +102,16 @@ public extension Behavior {
             case puppy_cursus
             case opvoeding
             case zindelijkheid
+            case puberteit
+            case dingen_eten
         }
 
         public enum Activiteit: String, Sendable, Codable, Hashable, CaseIterable {
             case trekken_lijn
             case overprikkeling
             case opspringen_mensen
+            case slopen
+            case aandacht_vragen
         }
 
         public enum Prooidrift: String, Sendable, Codable, Hashable, CaseIterable {
@@ -114,12 +121,14 @@ public extension Behavior {
 
         public enum Socialisatie: String, Sendable, Codable, Hashable, CaseIterable {
             case interactie_honden
+            case kind_en_hond
         }
 
         public enum Agressie: String, Sendable, Codable, Hashable, CaseIterable {
             case agressief_mensen
             case agressief_honden
             case bezittelijkheid
+            case honden_in_huis
         }
 
         public static var allCases: [Problem] {
@@ -255,8 +264,12 @@ public extension Behavior.Problem {
 
     var intent: Intent {
         switch self {
-        case .reactiviteit, .angst, .prooidrift, .socialisatie, .agressie:
+        case .reactiviteit, .angst, .prooidrift, .agressie:
             return .probleem
+        case .socialisatie(.interactie_honden):
+            return .probleem
+        case .socialisatie(.kind_en_hond):
+            return .opvoeding
         case .gehoorzaamheid:
             return .training
         case .puppy:
@@ -265,7 +278,7 @@ public extension Behavior.Problem {
             return .training
         case .activiteit(.overprikkeling):
             return .probleem
-        case .activiteit(.opspringen_mensen):
+        case .activiteit(.opspringen_mensen), .activiteit(.slopen), .activiteit(.aandacht_vragen):
             return .opvoeding
         }
     }
@@ -278,6 +291,8 @@ public extension Behavior.Problem {
             return "Blaffen naar bezoek"
         case .reactiviteit(.waaksheid_grommen):
             return "Waaksheid & grommen"
+        case .reactiviteit(.blaffen):
+            return "Veel blaffen"
 
         case .angst(.verlatingsangst):
             return "Verlatingsangst"
@@ -285,6 +300,10 @@ public extension Behavior.Problem {
             return "Angst"
         case .angst(.vuurwerkangst):
             return "Vuurwerkangst"
+        case .angst(.hantering):
+            return "Dierenarts & verzorging"
+        case .angst(.dwangmatig_gedrag):
+            return "Dwangmatig gedrag"
 
         case .gehoorzaamheid(.ongehoorzaamheid):
             return "Ongehoorzaamheid"
@@ -297,6 +316,10 @@ public extension Behavior.Problem {
             return "Opvoeding"
         case .puppy(.zindelijkheid):
             return "Zindelijkheid"
+        case .puppy(.puberteit):
+            return "Puberteit"
+        case .puppy(.dingen_eten):
+            return "Poep of spullen eten"
 
         case .activiteit(.trekken_lijn):
             return "Trekken aan de lijn"
@@ -304,6 +327,10 @@ public extension Behavior.Problem {
             return "Overprikkeling & hyperactiviteit"
         case .activiteit(.opspringen_mensen):
             return "Opspringen tegen mensen"
+        case .activiteit(.slopen):
+            return "Slopen & kauwen"
+        case .activiteit(.aandacht_vragen):
+            return "Aandacht vragen"
 
         case .prooidrift(.jacht_katten):
             return "Jagen op katten"
@@ -312,6 +339,8 @@ public extension Behavior.Problem {
 
         case .socialisatie(.interactie_honden):
             return "Interactie met honden"
+        case .socialisatie(.kind_en_hond):
+            return "Kind en hond"
 
         case .agressie(.agressief_mensen):
             return "Agressief naar mensen"
@@ -319,6 +348,8 @@ public extension Behavior.Problem {
             return "Agressief naar honden"
         case .agressie(.bezittelijkheid):
             return "Bezittelijkheid"
+        case .agressie(.honden_in_huis):
+            return "Ruzie tussen honden in huis"
         }
     }
 
@@ -346,6 +377,14 @@ public extension Behavior.Problem {
                 "Spanning of verstarring als iemand te dicht bij komt"
             ]
 
+        case .reactiviteit(.blaffen):
+            return [
+                "Blaffen naar alles wat er buiten gebeurt: in de tuin, voor het raam, op het balkon",
+                "Aanslaan op geluiden in en om het huis, of op de televisie",
+                "Lang doorblaffen en moeilijk te onderbreken",
+                "Klachten van buren of spanning in huis door het blaffen"
+            ]
+
         case .angst(.verlatingsangst):
             return [
                 "Huilen, janken of blaffen zodra de hond alleen is",
@@ -365,6 +404,21 @@ public extension Behavior.Problem {
                 "Trillen, hijgen, verstoppen of zoeken naar een schuilplek",
                 "Niet naar buiten durven of proberen weg te vluchten",
                 "Al dagen of weken onrustig rondom oud en nieuw of onweer"
+            ]
+
+        case .angst(.hantering):
+            return [
+                "Angst of verzet bij de dierenarts, trimmer of thuis bij verzorgen",
+                "Niet laten aanraken van poten, oren of bek; nagels knippen lukt niet",
+                "Grommen, happen of bijten bij vastpakken, optillen of borstelen",
+                "Plotseling fel reageren op aanraking: laat dan eerst de dierenarts naar pijn kijken"
+            ]
+        case .angst(.dwangmatig_gedrag):
+            return [
+                "Staartjagen, rondjes draaien of schaduwen en lichtvlekken najagen",
+                "Overmatig likken of knabbelen aan poten, flank of voorwerpen",
+                "Steeds hetzelfde herhalen en daar moeilijk uit te halen zijn",
+                "Het neemt toe bij spanning, verveling of opwinding"
             ]
 
         case .gehoorzaamheid(.ongehoorzaamheid):
@@ -403,6 +457,21 @@ public extension Behavior.Problem {
                 "Regelmatig ongelukjes op steeds dezelfde plek in huis"
             ]
 
+        case .puppy(.puberteit):
+            return [
+                "Een jonge hond (ongeveer 6 tot 18 maanden) die steeds slechter lijkt te luisteren",
+                "Wat hij als pup kon, lijkt weg: hierkomen, aan de lijn lopen, alleen blijven",
+                "Grenzen opzoeken, drukker zijn en meer bezig met andere honden en geuren",
+                "Twijfel of dit erbij hoort of dat er iets misgaat"
+            ]
+        case .puppy(.dingen_eten):
+            return [
+                "Poep eten, van zichzelf, andere honden of andere dieren",
+                "Alles van straat opeten of inslikken",
+                "Spullen in huis opeten: sokken, speelgoed, stenen",
+                "Niet loslaten of snel doorslikken als je het wilt afpakken"
+            ]
+
         case .activiteit(.trekken_lijn):
             return [
                 "Sterk trekken aan de lijn met overmatige of aanhoudende spanning",
@@ -422,6 +491,21 @@ public extension Behavior.Problem {
                 "Springen tegen mensen op straat of in het park",
                 "Moeilijk af te leren ondanks corrigeren of negeren",
                 "Overenthousiaste of ongecontroleerde begroetingen"
+            ]
+
+        case .activiteit(.slopen):
+            return [
+                "Kauwen op meubels, schoenen, kabels of plinten",
+                "Spullen slopen, ook als je thuis bent",
+                "Graven in de tuin of in de bank",
+                "Vooral bij verveling of na te weinig beweging en bezigheid"
+            ]
+        case .activiteit(.aandacht_vragen):
+            return [
+                "Piepen, blaffen of aantikken om aandacht",
+                "Je door het huis volgen en niet alleen in een kamer kunnen liggen",
+                "Spullen pakken of iets ondeugends doen zodra je niet oplet",
+                "Moeilijk kunnen werken, bellen of bezoek ontvangen"
             ]
 
         case .prooidrift(.jacht_katten):
@@ -447,6 +531,14 @@ public extension Behavior.Problem {
                 "Onzekerheid bij de eigenaar over wat normaal hondengedrag is"
             ]
 
+        case .socialisatie(.kind_en_hond):
+            return [
+                "Een hond die druk, ruw of onzeker is bij kinderen",
+                "Kinderen omverlopen, in kleding happen of speelgoed afpakken",
+                "Niet weten welke regels er voor kind en hond moeten gelden",
+                "Een baby op komst, of kleinkinderen die komen logeren"
+            ]
+
         case .agressie(.agressief_mensen):
             return [
                 "Grommen, happen en bijten naar mensen thuis of buiten",
@@ -467,6 +559,13 @@ public extension Behavior.Problem {
                 "Grommen als je in de buurt van voer, speeltjes of kluif komt",
                 "Bewaken van speeltjes, ligplek, bank of andere spullen",
                 "Niet van bank of plaats af willen en daar fel op reageren"
+            ]
+        case .agressie(.honden_in_huis):
+            return [
+                "Vechten of grommen tussen honden die samen in huis wonen",
+                "Spanning rond voer, speelgoed, ligplekken of jouw aandacht",
+                "Een nieuwe hond erbij en het botert niet",
+                "Honden die uit elkaar gehouden moeten worden"
             ]
         }
     }
@@ -506,13 +605,6 @@ public extension Behavior.Problem {
                 // owners' own words, from the lead form (2026-07 to 2026-12)
                 "probleem bij binnenkomst van bezoek",
                 "problemen met bezoek",
-                "blaft naar alles in de tuin",
-                "blaffen in de tuin",
-                "blaft als hij iemand uit het raam ziet",
-                "blaffen naar voorbijgangers",
-                "blaffen naar de televisie",
-                "blijft maar blaffen",
-                "veel blaffen",
                 "reactiviteit",
                 "blaffen bezoek",
                 "blaffen naar bezoek",
@@ -570,6 +662,30 @@ public extension Behavior.Problem {
                 "territoriale agressie",
                 "territoriale hond",
                 "territoriaal in huis"
+            ]
+
+        case .reactiviteit(.blaffen):
+            return [
+                "blaft naar alles in de tuin",
+                "blaffen in de tuin",
+                "blaft als hij iemand uit het raam ziet",
+                "blaffen naar voorbijgangers",
+                "blaffen naar de televisie",
+                "blijft maar blaffen",
+                "veel blaffen",
+                "overmatig blaffen",
+                "blaffen",
+                "blaffende hond",
+                "hond blaft veel",
+                "hond blaft de hele dag",
+                "hond blaft naar alles",
+                "blaffen afleren",
+                "blaffen op het balkon",
+                "blaffen voor het raam",
+                "aanslaan",
+                "hond slaat aan op geluiden",
+                "keffen",
+                "klachten van de buren"
             ]
 
         case .angst(.verlatingsangst):
@@ -671,6 +787,47 @@ public extension Behavior.Problem {
                 "hond verstopt zich bij vuurwerk"
             ]
 
+        case .angst(.hantering):
+            return [
+                "bijt om zich heen bij pijn",
+                "bijten bij de dierenarts",
+                "dierenarts",
+                "bang voor de dierenarts",
+                "angst bij de dierenarts",
+                "trimmer",
+                "bang voor de trimmer",
+                "nagels knippen",
+                "nagels knippen lukt niet",
+                "borstelen",
+                "hond laat zich niet aanraken",
+                "niet aanraken",
+                "poten aanraken",
+                "oren schoonmaken",
+                "hond bijt bij verzorgen",
+                "muilkorf",
+                "muilkorftraining",
+                "medische training"
+            ]
+        case .angst(.dwangmatig_gedrag):
+            return [
+                "dwangmatig gedrag",
+                "dwangmatig",
+                "obsessief gedrag",
+                "obsessief",
+                "staartjagen",
+                "achter zijn staart aan",
+                "rondjes draaien",
+                "schaduwjagen",
+                "schaduwen najagen",
+                "lichtjes najagen",
+                "overmatig likken",
+                "poten likken",
+                "flank zuigen",
+                "stereotiep gedrag",
+                "tics",
+                "vliegen happen"
+            ]
+
         case .gehoorzaamheid(.ongehoorzaamheid):
             return [
                 // owners' own words, from the lead form (2026-07 to 2026-12)
@@ -740,10 +897,6 @@ public extension Behavior.Problem {
             ]
         case .puppy(.opvoeding):
             return [
-                // owners' own words, from the lead form (2026-07 to 2026-12)
-                "omgaan met kinderen",
-                "met kids omgaan",
-                "kinderen",
                 "puppy",
                 "puppy cursus",
                 "puppycursus",
@@ -770,6 +923,36 @@ public extension Behavior.Problem {
                 "hoe vaak puppy uitlaten",
                 "zindelijkheid schema",
                 "zindelijkheid tips puppy"
+            ]
+
+        case .puppy(.puberteit):
+            return [
+                "puberteit",
+                "puber",
+                "puberhond",
+                "puber hond",
+                "hond in de puberteit",
+                "puberende hond",
+                "jonge hond",
+                "luistert steeds slechter",
+                "luistert ineens niet meer",
+                "alles vergeten",
+                "grenzen opzoeken",
+                "tiener hond"
+            ]
+        case .puppy(.dingen_eten):
+            return [
+                "poep eten",
+                "hond eet poep",
+                "coprofagie",
+                "alles opeten",
+                "eet alles van straat",
+                "stenen eten",
+                "sokken eten",
+                "hond eet alles op",
+                "van de grond eten",
+                "pica",
+                "gras eten"
             ]
 
         case .activiteit(.trekken_lijn):
@@ -837,6 +1020,35 @@ public extension Behavior.Problem {
                 "blaffen en opspringen",
                 "over enthousiast bij bezoek",
                 "overenthousiast bij bezoek"
+            ]
+
+        case .activiteit(.slopen):
+            return [
+                "slopen",
+                "sloopgedrag",
+                "hond sloopt alles",
+                "kauwen",
+                "hond kauwt op alles",
+                "meubels kapot",
+                "schoenen kapot",
+                "bijten in meubels",
+                "graven",
+                "graven in de tuin",
+                "verveling",
+                "hond verveelt zich"
+            ]
+        case .activiteit(.aandacht_vragen):
+            return [
+                "aandacht vragen",
+                "aandacht",
+                "vraagt continu aandacht",
+                "hond vraagt de hele dag aandacht",
+                "piepen om aandacht",
+                "blaffen om aandacht",
+                "volgt mij overal",
+                "loopt overal achter mij aan",
+                "kan niet alleen liggen",
+                "opdringerig"
             ]
 
         case .prooidrift(.jacht_katten):
@@ -914,11 +1126,24 @@ public extension Behavior.Problem {
                 "socialisatie wandeling"
             ]
 
+        case .socialisatie(.kind_en_hond):
+            return [
+                "omgaan met kinderen",
+                "met kids omgaan",
+                "kinderen",
+                "kind en hond",
+                "hond en kinderen",
+                "hond en baby",
+                "baby op komst",
+                "kleinkinderen",
+                "hond druk met kinderen",
+                "veilig met kinderen",
+                "hond springt tegen kinderen"
+            ]
+
         case .agressie(.agressief_mensen):
             return [
                 // owners' own words, from the lead form (2026-07 to 2026-12)
-                "bijt om zich heen bij pijn",
-                "bijten bij de dierenarts",
                 "grommen naar ons kind",
                 "grommen naar kinderen",
                 "gromt naar ons zoontje",
@@ -955,11 +1180,6 @@ public extension Behavior.Problem {
         case .agressie(.agressief_honden):
             return [
                 // owners' own words, from the lead form (2026-07 to 2026-12)
-                "jaloers op andere honden",
-                "jaloers",
-                "jealous",
-                "twee honden reageren zich af op elkaar",
-                "honden in huis vechten",
                 "reactiviteit",
                 "agressie honden",
                 "agressief naar honden",
@@ -1011,6 +1231,24 @@ public extension Behavior.Problem {
                 "hond gromt bij voerbak",
                 "hond gromt als je in de buurt komt",
                 "hond gromt bij speeltje"
+            ]
+        case .agressie(.honden_in_huis):
+            return [
+                "jaloers op andere honden",
+                "jaloers",
+                "jealous",
+                "twee honden reageren zich af op elkaar",
+                "honden in huis vechten",
+                "honden vechten",
+                "ruzie tussen honden",
+                "twee honden",
+                "tweede hond",
+                "nieuwe hond erbij",
+                "honden kunnen niet samen",
+                "honden uit elkaar houden",
+                "vechten om voer",
+                "teven vechten",
+                "reuen vechten"
             ]
         }
     }

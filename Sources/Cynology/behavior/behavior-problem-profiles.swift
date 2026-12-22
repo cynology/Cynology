@@ -33,6 +33,15 @@ public extension Behavior.Problem {
                 flags: [.sudden_onset],
                 severity: [.bite_injury, .daily_impairment]
             )
+        case .reactiviteit(.blaffen):
+            return .init(
+                targets: [.strangers, .unfamiliar_dogs, .noises],
+                motives: [.territorial, .fear, .excitement, .boredom, .frustration],
+                traits: [.excitability, .fearfulness],
+                standing: .emotional,
+                stages: [.adolescent, .adult, .senior],
+                flags: [.sudden_onset, .onset_in_old_age]
+            )
 
         case .angst(.verlatingsangst):
             return .init(
@@ -59,6 +68,24 @@ public extension Behavior.Problem {
                 standing: .emotional,
                 stages: [.puppy, .adolescent, .adult, .senior],
                 flags: [.sudden_onset, .late_onset_noise_fear]
+            )
+        case .angst(.hantering):
+            return .init(
+                targets: [.familiar_people, .strangers],
+                motives: [.fear, .pain, .conflict],
+                traits: [.fearfulness, .aggressiveness],
+                standing: .emotional,
+                stages: [.puppy, .adolescent, .adult, .senior],
+                flags: [.sudden_onset, .pain_on_handling],
+                severity: [.bite_injury, .daily_impairment]
+            )
+        case .angst(.dwangmatig_gedrag):
+            return .init(
+                motives: [.frustration, .boredom, .conflict],
+                traits: [.impulsivity, .frustration_tolerance],
+                standing: .possible_disorder,
+                stages: [.adolescent, .adult, .senior],
+                flags: [.sudden_onset, .pain_on_handling]
             )
 
         case .gehoorzaamheid(.ongehoorzaamheid):
@@ -91,8 +118,23 @@ public extension Behavior.Problem {
         case .puppy(.zindelijkheid):
             return .init(
                 standing: .normal_unwanted,
-                stages: [.puppy],
-                flags: [.soiling_after_house_training]
+                stages: [.puppy, .adult, .senior],
+                flags: [.soiling_after_house_training, .onset_in_old_age]
+            )
+        case .puppy(.puberteit):
+            return .init(
+                motives: [.excitement, .frustration],
+                traits: [.trainability, .impulsivity, .excitability],
+                standing: .normal_unwanted,
+                stages: [.adolescent]
+            )
+        case .puppy(.dingen_eten):
+            return .init(
+                motives: [.boredom, .guarding],
+                traits: [.impulsivity],
+                standing: .normal_unwanted,
+                stages: [.puppy, .adolescent, .adult],
+                flags: [.sudden_onset]
             )
 
         case .activiteit(.trekken_lijn):
@@ -115,6 +157,21 @@ public extension Behavior.Problem {
                 targets: [.familiar_people, .strangers, .children],
                 motives: [.excitement, .play],
                 traits: [.excitability, .sociability],
+                standing: .normal_unwanted,
+                stages: [.puppy, .adolescent, .adult]
+            )
+        case .activiteit(.slopen):
+            return .init(
+                motives: [.boredom, .play, .frustration],
+                traits: [.excitability, .impulsivity],
+                standing: .normal_unwanted,
+                stages: [.puppy, .adolescent, .adult]
+            )
+        case .activiteit(.aandacht_vragen):
+            return .init(
+                targets: [.familiar_people],
+                motives: [.boredom, .excitement, .frustration],
+                traits: [.attachment, .excitability],
                 standing: .normal_unwanted,
                 stages: [.puppy, .adolescent, .adult]
             )
@@ -145,6 +202,14 @@ public extension Behavior.Problem {
                 stages: [.puppy, .adolescent, .adult],
                 flags: [.sudden_onset]
             )
+        case .socialisatie(.kind_en_hond):
+            return .init(
+                targets: [.children],
+                motives: [.excitement, .play, .fear],
+                traits: [.excitability, .sociability, .fearfulness],
+                standing: .normal_unwanted,
+                stages: [.puppy, .adolescent, .adult, .senior]
+            )
 
         case .agressie(.agressief_mensen):
             return .init(
@@ -173,6 +238,16 @@ public extension Behavior.Problem {
                 traits: [.aggressiveness],
                 standing: .emotional,
                 stages: [.puppy, .adolescent, .adult],
+                flags: [.sudden_onset, .pain_on_handling],
+                severity: [.bite_injury, .daily_impairment]
+            )
+        case .agressie(.honden_in_huis):
+            return .init(
+                targets: [.household_dogs],
+                motives: [.conflict, .guarding, .fear, .frustration],
+                traits: [.aggressiveness],
+                standing: .emotional,
+                stages: [.adolescent, .adult, .senior],
                 flags: [.sudden_onset, .pain_on_handling],
                 severity: [.bite_injury, .daily_impairment]
             )
@@ -289,6 +364,24 @@ public extension Behavior.Relation {
                 P.gehoorzaamheid(.recall),
                 finding: "Returning when called off the lead is an item of the trainability factor, with sit, stay and attending to the owner.",
                 basis: hsu
+            ),
+            .init(
+                P.reactiviteit(.blaffen),
+                P.angst(.angst),
+                finding: "Barking and fearfulness load on one trait, fear-aggression.",
+                basis: salonen
+            ),
+            .init(
+                P.angst(.hantering),
+                P.agressie(.agressief_mensen),
+                finding: "Reacting to being bathed or groomed is an item of the owner-directed aggression factor.",
+                basis: hsu
+            ),
+            .init(
+                P.angst(.dwangmatig_gedrag),
+                P.activiteit(.overprikkeling),
+                finding: "Repetitive behaviour was associated with ADHD-like behaviour: hyperactivity, impulsivity and inattention.",
+                basis: .source(CynologySources.Clinical.sulkama2022)
             ),
             .init(
                 P.prooidrift(.jacht_katten),
