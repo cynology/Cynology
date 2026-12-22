@@ -21,7 +21,7 @@ public enum PrebuiltPrograms {
         ]
     )
 
-    public static func hervorming(target: BehaviorProblem.Category) -> TrainingProgram {
+    public static func hervorming(target: Behavior.Problem.Category) -> TrainingProgram {
         TrainingProgram(
             title: "Hervorming: \(target.label)",
             sections: [

@@ -36,5 +36,6 @@ enum CynologyTestSuite {
         similaritySuite
         citationsSuite
         behaviorProblemsSuite
+        behaviorProfilesSuite
     }
 }

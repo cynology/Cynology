@@ -1,223 +1,229 @@
 import Foundation
 
-public enum BehaviorProblem: Sendable, Codable, Hashable, CaseIterable {
-    case reactiviteit(Reactiviteit)
-    case angst(Angst)
-    case gehoorzaamheid(Gehoorzaamheid)
-    case puppy(Puppy)
-    case activiteit(Activiteit)
-    case prooidrift(Prooidrift)
-    case socialisatie(Socialisatie)
-    case agressie(Agressie)
+public extension Behavior {
+    /// A presenting complaint in owners' words: what someone comes to us with.
+    /// The list is the owner-facing surface (Dutch labels, symptoms, search
+    /// tags); what a complaint is about lives in its `profile`, in the neutral
+    /// facets of `Behavior`. Slugs and category ids are stored in data: keep them.
+    enum Problem: Sendable, Codable, Hashable, CaseIterable {
+        case reactiviteit(Reactiviteit)
+        case angst(Angst)
+        case gehoorzaamheid(Gehoorzaamheid)
+        case puppy(Puppy)
+        case activiteit(Activiteit)
+        case prooidrift(Prooidrift)
+        case socialisatie(Socialisatie)
+        case agressie(Agressie)
 
-    public enum Category: String, Sendable, Codable, Hashable, CaseIterable {
-        case reactiviteit
-        case angst
-        case gehoorzaamheid
-        case puppy
-        case activiteit
-        case prooidrift
-        case socialisatie
-        case agressie
+        public enum Category: String, Sendable, Codable, Hashable, CaseIterable {
+            case reactiviteit
+            case angst
+            case gehoorzaamheid
+            case puppy
+            case activiteit
+            case prooidrift
+            case socialisatie
+            case agressie
 
-        public var label: String {
-            switch self {
-            case .reactiviteit:
-                return "Reactiviteit"
-            case .angst:
-                return "Angst & stress"
-            case .gehoorzaamheid:
-                return "Gehoorzaamheid"
-            case .puppy:
-                return "Puppy & opvoeding"
-            case .activiteit:
-                return "Activiteit & energie"
-            case .prooidrift:
-                return "Prooidrift & jachtgedrag"
-            case .socialisatie:
-                return "Socialisatie"
-            case .agressie:
-                return "Agressie & bijten"
-            }
-        }
-    }
-
-    /// What an owner comes for, the coarsest way to narrow the list: a
-    /// behaviour to change, a skill to teach, or raising a (young) dog. Set
-    /// per problem, not per category: "Activiteit & energie" holds all three.
-    public enum Intent: String, Sendable, Codable, Hashable, CaseIterable {
-        case probleem
-        case training
-        case opvoeding
-
-        public var label: String {
-            switch self {
-            case .probleem:
-                return "Problemen"
-            case .training:
-                return "Training"
-            case .opvoeding:
-                return "Opvoeding"
+            public var label: String {
+                switch self {
+                case .reactiviteit:
+                    return "Reactiviteit"
+                case .angst:
+                    return "Angst & stress"
+                case .gehoorzaamheid:
+                    return "Gehoorzaamheid"
+                case .puppy:
+                    return "Puppy & opvoeding"
+                case .activiteit:
+                    return "Activiteit & energie"
+                case .prooidrift:
+                    return "Prooidrift & jachtgedrag"
+                case .socialisatie:
+                    return "Socialisatie"
+                case .agressie:
+                    return "Agressie & bijten"
+                }
             }
         }
 
-        public var summary: String {
-            switch self {
-            case .probleem:
-                return "Gedrag dat zorgen of overlast geeft"
-            case .training:
-                return "Luisteren, appèl, netjes aan de lijn"
-            case .opvoeding:
-                return "Puppy's, huisregels, zindelijkheid"
+        /// What an owner comes for, the coarsest way to narrow the list: a
+        /// behaviour to change, a skill to teach, or raising a (young) dog. Set
+        /// per problem, not per category: "Activiteit & energie" holds all three.
+        public enum Intent: String, Sendable, Codable, Hashable, CaseIterable {
+            case probleem
+            case training
+            case opvoeding
+
+            public var label: String {
+                switch self {
+                case .probleem:
+                    return "Problemen"
+                case .training:
+                    return "Training"
+                case .opvoeding:
+                    return "Opvoeding"
+                }
+            }
+
+            public var summary: String {
+                switch self {
+                case .probleem:
+                    return "Gedrag dat zorgen of overlast geeft"
+                case .training:
+                    return "Luisteren, appèl, netjes aan de lijn"
+                case .opvoeding:
+                    return "Puppy's, huisregels, zindelijkheid"
+                }
             }
         }
-    }
 
-    public enum Reactiviteit: String, Sendable, Codable, Hashable, CaseIterable {
-        case uitvallen_lijn
-        case blaffen_bezoek
-        case waaksheid_grommen
-    }
-
-    public enum Angst: String, Sendable, Codable, Hashable, CaseIterable {
-        case verlatingsangst
-        case angst
-        case vuurwerkangst
-    }
-
-    public enum Gehoorzaamheid: String, Sendable, Codable, Hashable, CaseIterable {
-        case ongehoorzaamheid
-        case recall
-    }
-
-    public enum Puppy: String, Sendable, Codable, Hashable, CaseIterable {
-        case puppy_cursus
-        case opvoeding
-        case zindelijkheid
-    }
-
-    public enum Activiteit: String, Sendable, Codable, Hashable, CaseIterable {
-        case trekken_lijn
-        case overprikkeling
-        case opspringen_mensen
-    }
-
-    public enum Prooidrift: String, Sendable, Codable, Hashable, CaseIterable {
-        case jacht_katten
-        case jacht_andere_dieren
-    }
-
-    public enum Socialisatie: String, Sendable, Codable, Hashable, CaseIterable {
-        case interactie_honden
-    }
-
-    public enum Agressie: String, Sendable, Codable, Hashable, CaseIterable {
-        case agressief_mensen
-        case agressief_honden
-        case bezittelijkheid
-    }
-
-    public static var allCases: [BehaviorProblem] {
-        Reactiviteit.allCases.map(Self.reactiviteit)
-            + Angst.allCases.map(Self.angst)
-            + Gehoorzaamheid.allCases.map(Self.gehoorzaamheid)
-            + Puppy.allCases.map(Self.puppy)
-            + Activiteit.allCases.map(Self.activiteit)
-            + Prooidrift.allCases.map(Self.prooidrift)
-            + Socialisatie.allCases.map(Self.socialisatie)
-            + Agressie.allCases.map(Self.agressie)
-    }
-
-    public var slug: String {
-        switch self {
-        case .reactiviteit(let value):
-            return value.rawValue
-        case .angst(let value):
-            return value.rawValue
-        case .gehoorzaamheid(let value):
-            return value.rawValue
-        case .puppy(let value):
-            return value.rawValue
-        case .activiteit(let value):
-            return value.rawValue
-        case .prooidrift(let value):
-            return value.rawValue
-        case .socialisatie(let value):
-            return value.rawValue
-        case .agressie(let value):
-            return value.rawValue
-        }
-    }
-
-    public var id: String {
-        self.slug
-    }
-
-    public init?(slug: String) {
-        if let value = Reactiviteit(rawValue: slug) {
-            self = .reactiviteit(value)
-            return
+        public enum Reactiviteit: String, Sendable, Codable, Hashable, CaseIterable {
+            case uitvallen_lijn
+            case blaffen_bezoek
+            case waaksheid_grommen
         }
 
-        if let value = Angst(rawValue: slug) {
-            self = .angst(value)
-            return
+        public enum Angst: String, Sendable, Codable, Hashable, CaseIterable {
+            case verlatingsangst
+            case angst
+            case vuurwerkangst
         }
 
-        if let value = Gehoorzaamheid(rawValue: slug) {
-            self = .gehoorzaamheid(value)
-            return
+        public enum Gehoorzaamheid: String, Sendable, Codable, Hashable, CaseIterable {
+            case ongehoorzaamheid
+            case recall
         }
 
-        if let value = Puppy(rawValue: slug) {
-            self = .puppy(value)
-            return
+        public enum Puppy: String, Sendable, Codable, Hashable, CaseIterable {
+            case puppy_cursus
+            case opvoeding
+            case zindelijkheid
         }
 
-        if let value = Activiteit(rawValue: slug) {
-            self = .activiteit(value)
-            return
+        public enum Activiteit: String, Sendable, Codable, Hashable, CaseIterable {
+            case trekken_lijn
+            case overprikkeling
+            case opspringen_mensen
         }
 
-        if let value = Prooidrift(rawValue: slug) {
-            self = .prooidrift(value)
-            return
+        public enum Prooidrift: String, Sendable, Codable, Hashable, CaseIterable {
+            case jacht_katten
+            case jacht_andere_dieren
         }
 
-        if let value = Socialisatie(rawValue: slug) {
-            self = .socialisatie(value)
-            return
+        public enum Socialisatie: String, Sendable, Codable, Hashable, CaseIterable {
+            case interactie_honden
         }
 
-        if let value = Agressie(rawValue: slug) {
-            self = .agressie(value)
-            return
+        public enum Agressie: String, Sendable, Codable, Hashable, CaseIterable {
+            case agressief_mensen
+            case agressief_honden
+            case bezittelijkheid
         }
 
-        return nil
-    }
-
-    public init(from decoder: Decoder) throws {
-        let container = try decoder.singleValueContainer()
-        let slug = try container.decode(String.self)
-
-        guard let value = Self(slug: slug) else {
-            throw DecodingError.dataCorruptedError(
-                in: container,
-                debugDescription: "Unknown BehaviorProblem slug: \(slug)"
-            )
+        public static var allCases: [Problem] {
+            Reactiviteit.allCases.map(Self.reactiviteit)
+                + Angst.allCases.map(Self.angst)
+                + Gehoorzaamheid.allCases.map(Self.gehoorzaamheid)
+                + Puppy.allCases.map(Self.puppy)
+                + Activiteit.allCases.map(Self.activiteit)
+                + Prooidrift.allCases.map(Self.prooidrift)
+                + Socialisatie.allCases.map(Self.socialisatie)
+                + Agressie.allCases.map(Self.agressie)
         }
 
-        self = value
-    }
+        public var slug: String {
+            switch self {
+            case .reactiviteit(let value):
+                return value.rawValue
+            case .angst(let value):
+                return value.rawValue
+            case .gehoorzaamheid(let value):
+                return value.rawValue
+            case .puppy(let value):
+                return value.rawValue
+            case .activiteit(let value):
+                return value.rawValue
+            case .prooidrift(let value):
+                return value.rawValue
+            case .socialisatie(let value):
+                return value.rawValue
+            case .agressie(let value):
+                return value.rawValue
+            }
+        }
 
-    public func encode(to encoder: Encoder) throws {
-        var container = encoder.singleValueContainer()
-        try container.encode(self.slug)
+        public var id: String {
+            self.slug
+        }
+
+        public init?(slug: String) {
+            if let value = Reactiviteit(rawValue: slug) {
+                self = .reactiviteit(value)
+                return
+            }
+
+            if let value = Angst(rawValue: slug) {
+                self = .angst(value)
+                return
+            }
+
+            if let value = Gehoorzaamheid(rawValue: slug) {
+                self = .gehoorzaamheid(value)
+                return
+            }
+
+            if let value = Puppy(rawValue: slug) {
+                self = .puppy(value)
+                return
+            }
+
+            if let value = Activiteit(rawValue: slug) {
+                self = .activiteit(value)
+                return
+            }
+
+            if let value = Prooidrift(rawValue: slug) {
+                self = .prooidrift(value)
+                return
+            }
+
+            if let value = Socialisatie(rawValue: slug) {
+                self = .socialisatie(value)
+                return
+            }
+
+            if let value = Agressie(rawValue: slug) {
+                self = .agressie(value)
+                return
+            }
+
+            return nil
+        }
+
+        public init(from decoder: Decoder) throws {
+            let container = try decoder.singleValueContainer()
+            let slug = try container.decode(String.self)
+
+            guard let value = Self(slug: slug) else {
+                throw DecodingError.dataCorruptedError(
+                    in: container,
+                    debugDescription: "Unknown Behavior.Problem slug: \(slug)"
+                )
+            }
+
+            self = value
+        }
+
+        public func encode(to encoder: Encoder) throws {
+            var container = encoder.singleValueContainer()
+            try container.encode(self.slug)
+        }
     }
 }
 
-public extension BehaviorProblem {
+public extension Behavior.Problem {
     var category: Category {
         switch self {
         case .reactiviteit:

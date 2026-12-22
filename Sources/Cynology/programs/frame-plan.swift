@@ -23,7 +23,7 @@ public struct FramePlan: Sendable, Codable, Hashable, Identifiable {
     public var concepts: [BehaviorConcept]
 
     /// Which behavior problems this frame addresses (if any).
-    public var problems: [BehaviorProblem]
+    public var problems: [Behavior.Problem]
 
     /// Free-form notes for the trainer.
     public var notes: String?
@@ -45,7 +45,7 @@ public struct FramePlan: Sendable, Codable, Hashable, Identifiable {
         frame: BehaviorFrame,
         spec: PerformanceSpec? = nil,
         concepts: [BehaviorConcept] = [],
-        problems: [BehaviorProblem] = [],
+        problems: [Behavior.Problem] = [],
         notes: String? = nil,
         allocation: AllocationRange? = nil,
         placement: FramePlacement = .elementary,
@@ -124,9 +124,9 @@ public extension Array where Element == FramePlan {
         return result
     }
 
-    var allProblems: [BehaviorProblem] {
-        var seen = Set<BehaviorProblem>()
-        var result: [BehaviorProblem] = []
+    var allProblems: [Behavior.Problem] {
+        var seen = Set<Behavior.Problem>()
+        var result: [Behavior.Problem] = []
         for plan in self {
             for problem in plan.problems where seen.insert(problem).inserted {
                 result.append(problem)

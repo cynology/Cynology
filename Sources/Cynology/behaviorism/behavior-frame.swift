@@ -3,7 +3,7 @@ import Foundation
 /// A concrete behavioral target — the "what" being built.
 ///
 /// Unlike `BehaviorConcept` (which describes mechanisms and methods)
-/// or `BehaviorProblem` (which describes presenting complaints),
+/// or `Behavior.Problem` (which describes presenting complaints),
 /// a `BehaviorFrame` describes the target shape of behavior we are
 /// working toward: a cued obedience response, a modification outcome,
 /// a tolerance capacity, or an applied task.
