@@ -856,6 +856,7 @@ public extension Behavior.Problem {
             ]
         case .gehoorzaamheid(.recall):
             return [
+                "leren loslopen",
                 "recall",
                 "hierkomen",
                 "niet terugkomen",
