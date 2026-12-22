@@ -281,14 +281,16 @@ public extension Behavior.Relation {
                 P.angst(.angst),
                 finding: "Fearfulness, barking and stranger-directed aggression load on one trait, fear-aggression.",
                 basis: salonen,
-                locator: "Discussion"
+                locator: "Discussion",
+                quote: "fear-aggression (fearfulness, barking, and stranger-directed aggression)"
             ),
             .init(
                 P.reactiviteit(.blaffen_bezoek),
                 P.reactiviteit(.waaksheid_grommen),
                 finding: "Barking and stranger-directed aggression load on one trait, fear-aggression.",
                 basis: salonen,
-                locator: "Discussion"
+                locator: "Discussion",
+                quote: "fear-aggression (fearfulness, barking, and stranger-directed aggression)"
             ),
             .init(
                 P.reactiviteit(.blaffen_bezoek),
@@ -302,28 +304,32 @@ public extension Behavior.Relation {
                 P.agressie(.agressief_mensen),
                 finding: "Stranger-directed aggression loads on both the fear-aggression and the aggression trait.",
                 basis: salonen,
-                locator: "Discussion"
+                locator: "Discussion",
+                quote: "fear-aggression (fearfulness, barking, and stranger-directed aggression), aggression (owner-directed, dog-directed, and stranger-directed aggression)"
             ),
             .init(
                 P.reactiviteit(.waaksheid_grommen),
                 P.angst(.angst),
                 finding: "Fearfulness and stranger-directed aggression load on one trait, fear-aggression.",
                 basis: salonen,
-                locator: "Discussion"
+                locator: "Discussion",
+                quote: "fear-aggression (fearfulness, barking, and stranger-directed aggression)"
             ),
             .init(
                 P.agressie(.agressief_mensen),
                 P.angst(.angst),
                 finding: "Fearfulness and stranger-directed aggression load on one trait, fear-aggression.",
                 basis: salonen,
-                locator: "Discussion"
+                locator: "Discussion",
+                quote: "fear-aggression (fearfulness, barking, and stranger-directed aggression)"
             ),
             .init(
                 P.agressie(.agressief_mensen),
                 P.agressie(.agressief_honden),
                 finding: "Owner-, stranger- and dog-directed aggression load on one trait, aggression.",
                 basis: salonen,
-                locator: "Discussion"
+                locator: "Discussion",
+                quote: "aggression (owner-directed, dog-directed, and stranger-directed aggression)"
             ),
             .init(
                 P.agressie(.agressief_mensen),
@@ -344,14 +350,16 @@ public extension Behavior.Relation {
                 P.angst(.angst),
                 finding: "Separation-related behaviour and fearfulness load on one trait, fear-related behaviour.",
                 basis: salonen,
-                locator: "Discussion"
+                locator: "Discussion",
+                quote: "fear-related behavior (noise sensitivity, separation-related behavior, fear of surfaces/heights, and fearfulness)"
             ),
             .init(
                 P.angst(.verlatingsangst),
                 P.angst(.vuurwerkangst),
                 finding: "Separation-related behaviour and noise sensitivity load on one trait, fear-related behaviour.",
                 basis: salonen,
-                locator: "Discussion"
+                locator: "Discussion",
+                quote: "fear-related behavior (noise sensitivity, separation-related behavior, fear of surfaces/heights, and fearfulness)"
             ),
             .init(
                 P.angst(.verlatingsangst),
@@ -365,7 +373,8 @@ public extension Behavior.Relation {
                 P.angst(.vuurwerkangst),
                 finding: "Noise sensitivity and fearfulness load on one trait, fear-related behaviour.",
                 basis: salonen,
-                locator: "Discussion"
+                locator: "Discussion",
+                quote: "fear-related behavior (noise sensitivity, separation-related behavior, fear of surfaces/heights, and fearfulness)"
             ),
             .init(
                 P.gehoorzaamheid(.ongehoorzaamheid),
@@ -387,7 +396,8 @@ public extension Behavior.Relation {
                 P.angst(.angst),
                 finding: "Barking and fearfulness load on one trait, fear-aggression.",
                 basis: salonen,
-                locator: "Discussion"
+                locator: "Discussion",
+                quote: "fear-aggression (fearfulness, barking, and stranger-directed aggression)"
             ),
             .init(
                 P.angst(.hantering),

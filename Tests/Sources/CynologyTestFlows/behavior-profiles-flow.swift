@@ -121,7 +121,7 @@ extension CynologyTestSuite {
             try Expect.true(Behavior.Profile.caption.hasPrefix("Our description"), "axes.caption")
         }
 
-        Test("a quote is the study's own words: found in the abstract we hold") {
+        Test("a quote is the study's own words: in the open abstract, or checked against a full text we hold") {
             func normal(_ text: String) -> String {
                 text.lowercased()
                     .replacingOccurrences(of: "\u{2019}", with: "'")
@@ -137,14 +137,30 @@ extension CynologyTestSuite {
                 guard let quote = relation.quote else { continue }
                 quoted += 1
 
-                // the only texts the library holds are the open abstracts
-                try Expect.equal(relation.locator, "Abstract", "quotes.\(pair).locator-abstract")
-                let abstract = relation.source.flatMap { CynologyAbstracts.open(for: $0)?.text }
-                try Expect.true(abstract != nil, "quotes.\(pair).text-held")
-                try Expect.true(normal(abstract ?? "").contains(normal(quote)), "quotes.\(pair).verbatim")
+                try Expect.true(relation.source != nil, "quotes.\(pair).catalogued")
+                let source = relation.source ?? ""
+                if relation.locator == "Abstract" {
+                    // the library holds the open abstracts: checked here
+                    let abstract = CynologyAbstracts.open(for: source)?.text
+                    try Expect.true(abstract != nil, "quotes.\(pair).text-held")
+                    try Expect.true(normal(abstract ?? "").contains(normal(quote)), "quotes.\(pair).verbatim")
+                } else {
+                    // elsewhere in the study: the script's record of this exact quote
+                    let check = CynologyQuoteChecks.check(source: source, quote: quote)
+                    try Expect.true(check != nil, "quotes.\(pair).checked-in-full-text")
+                    try Expect.equal(check?.sha256.count, 64, "quotes.\(pair).text-named")
+                }
             }
 
-            try Expect.equal(quoted, 2, "quotes.count")
+            try Expect.equal(quoted, 12, "quotes.count")
+
+            // no record outlives its quote
+            let current = Set(Behavior.Relation.all.compactMap { relation in
+                relation.quote.flatMap { quote in relation.source.map { "\($0)|\(quote)" } }
+            })
+            for check in CynologyQuoteChecks.all {
+                try Expect.true(current.contains("\(check.source)|\(check.quote)"), "quotes.record-current \(check.quote.prefix(40))")
+            }
             try Expect.true(!normal("a paraphrase of it").contains(normal("A  paraphrase of this")), "quotes.negative-probe")
         }
 
