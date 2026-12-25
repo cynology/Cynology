@@ -1,7 +1,7 @@
 import Cynology
 import Foundation
 import References
-import Testing
+import TestFlows
 
 extension CynologyTestSuite {
     static let sourceRegistrySuite = TestSuite(

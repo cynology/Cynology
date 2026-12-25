@@ -20,7 +20,7 @@ let package = Package(
     dependencies: [
         .package(path: ".."),
         .package(url: "https://github.com/swift-lco/References.git", branch: "master"),
-        .package(url: "https://github.com/swift-tooling/Testing.git", branch: "master"),
+        .package(url: "https://github.com/swift-tooling/TestFlows.git", branch: "master"),
         .package(url: "https://github.com/swift-webc/Components.git", branch: "master"),
         .package(url: "https://github.com/swift-webc/Constructors.git", branch: "master"),
         .package(url: "https://github.com/swift-lco/Writers.git", branch: "master"),
@@ -31,7 +31,7 @@ let package = Package(
             dependencies: [
                 .product(name: "Cynology", package: "Cynology"),
                 .product(name: "References", package: "References"),
-                .product(name: "Testing", package: "Testing"),
+                .product(name: "TestFlows", package: "TestFlows"),
             ]
         ),
         .executableTarget(

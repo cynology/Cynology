@@ -1,6 +1,6 @@
 import Cynology
 import References
-import Testing
+import TestFlows
 
 extension CynologyTestSuite {
     static let citationsSuite = TestSuite(

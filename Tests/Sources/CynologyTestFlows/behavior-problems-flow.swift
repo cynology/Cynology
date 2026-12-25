@@ -1,5 +1,5 @@
 import Cynology
-import Testing
+import TestFlows
 
 extension CynologyTestSuite {
     static let behaviorProblemsSuite = TestSuite(
