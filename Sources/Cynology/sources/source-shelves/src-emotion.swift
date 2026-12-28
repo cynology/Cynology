@@ -78,6 +78,8 @@ public extension CynologySources {
 
         /// Jeffrey Burgdorf et al. (2017). Rough-and-Tumble Play Induces Resilience to Stress in Rats
         case burgdorf2017
+        /// Natalie Gloveli et al. (2023). Play and Tickling Responses Map to the Lateral Columns of the Rat Periaqueductal Gray
+        case gloveli2023
         /// Chloe Hegoburu et al. (2024). Social Buffering in Rats Reduces Fear by Oxytocin Triggering Sustained Changes in Central Amygdala Neuronal Activity
         case hegoburu2024
         /// Suzanne D. E. Held et al. (2011). Animal Play and Animal Welfare
@@ -86,6 +88,8 @@ public extension CynologySources {
         case siviy2006
         /// Stephen M. Siviy (2008). Effects of Pre-Pubertal Social Experiences on the Responsiveness of Juvenile Rats to Predator Odors
         case siviy2008
+        /// Marek Spinka et al. (2001). Mammalian Play: Training for the Unexpected
+        case spinka2001
 
         // MARK: - MotivationalStates
 
@@ -1078,6 +1082,50 @@ public extension CynologySources {
                     tags: .cynology(
                         .affective_state,
                         .welfare,
+                        .physiology
+                    )
+                )
+
+            case .gloveli2023:
+                return CynologySources.entry(
+                    title: "Play and Tickling Responses Map to the Lateral Columns of the Rat Periaqueductal Gray",
+                    location: CynologySources.doi_location(
+                        "10.1016/j.neuron.2023.06.018"
+                    ),
+                    authors: CynologySources.authors(
+                        "Natalie Gloveli, Jean Simonnet, Wei Tang, Miguel Concha-Miranda, Eduard Maier, Anton Dvorzhak, Dietmar Schmitz, Michael Brecht"
+                    ),
+                    date: CynologySources.published(
+                        "2023-10-04"
+                    ),
+                    doi: "10.1016/j.neuron.2023.06.018",
+                    kind: .article,
+                    channel: .peer_reviewed,
+                    tags: .cynology(
+                        .play,
+                        .affective_state,
+                        .physiology
+                    )
+                )
+
+            case .spinka2001:
+                return CynologySources.entry(
+                    title: "Mammalian Play: Training for the Unexpected",
+                    location: CynologySources.doi_location(
+                        "10.1086/393866"
+                    ),
+                    authors: CynologySources.authors(
+                        "Marek Spinka, Ruth C. Newberry, Marc Bekoff"
+                    ),
+                    date: CynologySources.published(
+                        "2001-06"
+                    ),
+                    doi: "10.1086/393866",
+                    kind: .article,
+                    channel: .peer_reviewed,
+                    tags: .cynology(
+                        .play,
+                        .affective_state,
                         .physiology
                     )
                 )
