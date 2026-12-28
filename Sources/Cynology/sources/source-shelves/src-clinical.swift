@@ -82,22 +82,44 @@ public extension CynologySources {
 
         /// Jaclyn E. Barnes et al. (2006). Ownership of High-Risk (“Vicious”) Dogs as a Marker for Deviant Behaviors: Implications for Risk Assessment
         case barnes2006
+        /// Rachel A. Casey et al. (2014). Human Directed Aggression in Domestic Dogs (Canis familiaris): Occurrence in Different Contexts and Risk Factors
+        case casey2014
+        /// Commissie van Wijzen (2008). Hondenbeten in perspectief: een evaluatie van de RAD en aanbevelingen voor het terugdringen van bijtincidenten
+        case commissievanwijzen2008
+        /// Jessica M. R. Cornelissen et al. (2010). Dog Bites in The Netherlands: A Study of Victims, Injuries, Circumstances and Aggressors to Support Evaluation of Breed Specific Legislation
+        case cornelissen2010
         /// Elena Gobbo et al. (2022). Dogs Exhibiting High Levels of Aggressive Reactivity Show Impaired Self-Control Abilities
         case gobbo2022
         /// Helen Howell et al. (2026). Factors influencing the expression of human directed dog aggression. A qualitative study of professional opinion
         case howell2026
         /// Yuying Hsu et al. (2010). Factors Associated with Aggressive Responses in Pet Dogs
         case hsu2010
+        /// KNMvD (2019). Wat vindt de KNMvD van bijtende honden?
+        case knmvd2019
         /// Salla Mikkola et al. (2021). Aggressive Behaviour Is Affected by Demographic, Environmental and Behavioural Factors in Purebred Dogs
         case mikkola2021
         /// Marina Morgan et al. (2007). Dog Bites
         case morgan2007
+        /// Francesca Neijenhuis et al. (2017). Minder hondenbeten: puzzelen naar veiligheid voor mens en dier
+        case neijenhuis2017
         /// A. L. Podberscek et al. (1997). Aggressive Behaviour in English Cocker Spaniels and the Personality of Their Owners
         case podberscek1997
         /// Laurie Ragatz et al. (2009). Vicious Dogs: The Antisocial Behaviors and Psychological Characteristics of Owners
         case ragatz2009
+        /// Raad voor Dierenaangelegenheden (2017). Hondenbeten aan de Kaak gesteld: preventie van ernstige hondenbeten bij mens en dier (RDA.2017.031)
+        case rda2017
+        /// Raad voor Dierenaangelegenheden (2022). Doden van dieren aan het licht: verschuivende visies, veranderende discussies (RDA.2022.043)
+        case rda2022
         /// Matthijs B. H. Schilder et al. (2019). Intraspecific Killing in Dogs: Predation Behavior or Aggression? A Study of Aggressors, Victims, Possible Causes, and Motivations
         case schilder2019
+        /// Tweede Kamer der Staten-Generaal (2024). Aanhangsel van de Handelingen 2024-2025, nr. 320: antwoorden op Kamervragen
+        case tweedekamer2024
+        /// Tweede Kamer der Staten-Generaal (2026). Aanhangsel van de Handelingen 2025-2026, nr. 2440: antwoorden op Kamervragen
+        case tweedekamer2026a
+        /// Tweede Kamer der Staten-Generaal (2026). Kamerstuk 28 286, nr. 1484: brief met de eerste bevindingen van het Landelijk Meldpunt Hondenbeten
+        case tweedekamer2026b
+        /// VeiligheidNL (2021). Bijtincidenten door honden: SEH-bezoeken, ziekenhuisopnamen na SEH-bezoek en overledenen 2010-2019
+        case veiligheidnl2021
 
         // MARK: - Impulsivity
 
@@ -553,6 +575,80 @@ public extension CynologySources {
                     )
                 )
 
+            case .casey2014:
+                return CynologySources.entry(
+                    title: "Human Directed Aggression in Domestic Dogs (Canis familiaris): Occurrence in Different Contexts and Risk Factors",
+                    location: CynologySources.doi_location(
+                        "10.1016/j.applanim.2013.12.003"
+                    ),
+                    authors: CynologySources.authors(
+                        "Rachel A. Casey, Bethany Loftus, Christine Bolster, Gemma J. Richards, Emily J. Blackwell"
+                    ),
+                    date: CynologySources.published(
+                        "2014"
+                    ),
+                    container: ReferenceContainer.journal(
+                        title: "Applied Animal Behaviour Science",
+                        volume: "152",
+                        pages: "52-63"
+                    ),
+                    doi: "10.1016/j.applanim.2013.12.003",
+                    kind: .article,
+                    channel: .peer_reviewed,
+                    tags: .cynology(
+                        .aggression,
+                        .problem_behavior,
+                        .training_methods
+                    )
+                )
+
+            case .commissievanwijzen2008:
+                return CynologySources.entry(
+                    title: "Hondenbeten in perspectief: een evaluatie van de RAD en aanbevelingen voor het terugdringen van bijtincidenten",
+                    location: CynologySources.web_location(
+                        "https://edepot.wur.nl/118572"
+                    ),
+                    authors: CynologySources.authors(
+                        [ReferenceAuthor(family: "Commissie van Wijzen")]
+                    ),
+                    date: CynologySources.published(
+                        "2008-05-08"
+                    ),
+                    kind: .report,
+                    channel: .institutional,
+                    tags: .cynology(
+                        .aggression,
+                        .problem_behavior
+                    )
+                )
+
+            case .cornelissen2010:
+                return CynologySources.entry(
+                    title: "Dog Bites in The Netherlands: A Study of Victims, Injuries, Circumstances and Aggressors to Support Evaluation of Breed Specific Legislation",
+                    location: CynologySources.doi_location(
+                        "10.1016/j.tvjl.2009.10.001"
+                    ),
+                    authors: CynologySources.authors(
+                        "Jessica M. R. Cornelissen, Hans Hopster"
+                    ),
+                    date: CynologySources.published(
+                        "2010"
+                    ),
+                    container: ReferenceContainer.journal(
+                        title: "The Veterinary Journal",
+                        volume: "186",
+                        issue: "3",
+                        pages: "292-298"
+                    ),
+                    doi: "10.1016/j.tvjl.2009.10.001",
+                    kind: .article,
+                    channel: .peer_reviewed,
+                    tags: .cynology(
+                        .aggression,
+                        .problem_behavior
+                    )
+                )
+
             case .gobbo2022:
                 return CynologySources.entry(
                     title: "Dogs Exhibiting High Levels of Aggressive Reactivity Show Impaired Self-Control Abilities",
@@ -922,6 +1018,26 @@ public extension CynologySources {
                     )
                 )
 
+            case .knmvd2019:
+                return CynologySources.entry(
+                    title: "Wat vindt de KNMvD van bijtende honden?",
+                    location: CynologySources.web_location(
+                        "https://www.knmvd.nl/app/uploads/2017/10/Wat-vindt-de-KNMvD-van-bijtende-honden.pdf"
+                    ),
+                    authors: CynologySources.authors(
+                        [ReferenceAuthor(family: "KNMvD")]
+                    ),
+                    date: CynologySources.published(
+                        "2019"
+                    ),
+                    kind: .position_statement,
+                    channel: .professional,
+                    tags: .cynology(
+                        .aggression,
+                        .problem_behavior
+                    )
+                )
+
             case .mikkola2021:
                 return CynologySources.entry(
                     title: "Aggressive Behaviour Is Affected by Demographic, Environmental and Behavioural Factors in Purebred Dogs",
@@ -1126,6 +1242,26 @@ public extension CynologySources {
                     )
                 )
 
+            case .neijenhuis2017:
+                return CynologySources.entry(
+                    title: "Minder hondenbeten: puzzelen naar veiligheid voor mens en dier",
+                    location: CynologySources.web_location(
+                        "https://edepot.wur.nl/428257"
+                    ),
+                    authors: CynologySources.authors(
+                        "Francesca Neijenhuis, Marion Kluivers, Hans Hopster"
+                    ),
+                    date: CynologySources.published(
+                        "2017"
+                    ),
+                    kind: .report,
+                    channel: .institutional,
+                    tags: .cynology(
+                        .aggression,
+                        .problem_behavior
+                    )
+                )
+
             case .podberscek1997:
                 return CynologySources.entry(
                     title: "Aggressive Behaviour in English Cocker Spaniels and the Personality of Their Owners",
@@ -1304,6 +1440,126 @@ public extension CynologySources {
                         .temperament,
                         .assessment,
                         .affective_state
+                    )
+                )
+
+            case .rda2017:
+                return CynologySources.entry(
+                    title: "Hondenbeten aan de Kaak gesteld: preventie van ernstige hondenbeten bij mens en dier (RDA.2017.031)",
+                    location: CynologySources.web_location(
+                        "https://www.rda.nl/site/binaries/site-content/collections/documents/2017/02/21/zienswijze-hondenbeten-aan-de-kaak-gesteld-preventie-van-ernstige-hondenbeten-bij-mens-en-dier/RDA.2017.031_Zienswijze+Hondenbeten+aan+de+Kaak+gesteld+Preventie+van+Ernstige+Hondenbeten+bij+Mens+en+Dier.pdf"
+                    ),
+                    authors: CynologySources.authors(
+                        [ReferenceAuthor(family: "Raad voor Dierenaangelegenheden")]
+                    ),
+                    date: CynologySources.published(
+                        "2017-02-21"
+                    ),
+                    kind: .report,
+                    channel: .institutional,
+                    tags: .cynology(
+                        .aggression,
+                        .problem_behavior
+                    )
+                )
+
+            case .rda2022:
+                return CynologySources.entry(
+                    title: "Doden van dieren aan het licht: verschuivende visies, veranderende discussies (RDA.2022.043)",
+                    location: CynologySources.web_location(
+                        "https://www.rda.nl/site/binaries/site-content/collections/documents/2022/05/11/zienswijze-doden-van-dieren/RDA.2022.043+RDA+zienswijze+Doden+van+dieren+aan+het+licht.pdf"
+                    ),
+                    authors: CynologySources.authors(
+                        [ReferenceAuthor(family: "Raad voor Dierenaangelegenheden")]
+                    ),
+                    date: CynologySources.published(
+                        "2022"
+                    ),
+                    kind: .report,
+                    channel: .institutional,
+                    tags: .cynology(
+                        .bioethics,
+                        .welfare
+                    )
+                )
+
+            case .tweedekamer2024:
+                return CynologySources.entry(
+                    title: "Aanhangsel van de Handelingen 2024-2025, nr. 320: antwoorden op Kamervragen",
+                    location: CynologySources.web_location(
+                        "https://zoek.officielebekendmakingen.nl/ah-tk-20242025-320.pdf"
+                    ),
+                    authors: CynologySources.authors(
+                        [ReferenceAuthor(family: "Tweede Kamer der Staten-Generaal")]
+                    ),
+                    date: CynologySources.published(
+                        "2024-10-18"
+                    ),
+                    kind: .report,
+                    channel: .institutional,
+                    tags: .cynology(
+                        .aggression,
+                        .problem_behavior
+                    )
+                )
+
+            case .tweedekamer2026a:
+                return CynologySources.entry(
+                    title: "Aanhangsel van de Handelingen 2025-2026, nr. 2440: antwoorden op Kamervragen",
+                    location: CynologySources.web_location(
+                        "https://berthub.eu/tkconv/document.html?nummer=2026D34206"
+                    ),
+                    authors: CynologySources.authors(
+                        [ReferenceAuthor(family: "Tweede Kamer der Staten-Generaal")]
+                    ),
+                    date: CynologySources.published(
+                        "2026-07-01"
+                    ),
+                    kind: .report,
+                    channel: .institutional,
+                    tags: .cynology(
+                        .aggression,
+                        .problem_behavior
+                    )
+                )
+
+            case .tweedekamer2026b:
+                return CynologySources.entry(
+                    title: "Kamerstuk 28 286, nr. 1484: brief met de eerste bevindingen van het Landelijk Meldpunt Hondenbeten",
+                    location: CynologySources.web_location(
+                        "https://www.tweedekamer.nl/kamerstukken/brieven_regering/detail?id=2026Z19781&did=2026D45789"
+                    ),
+                    authors: CynologySources.authors(
+                        [ReferenceAuthor(family: "Tweede Kamer der Staten-Generaal")]
+                    ),
+                    date: CynologySources.published(
+                        "2026-09"
+                    ),
+                    kind: .report,
+                    channel: .institutional,
+                    tags: .cynology(
+                        .aggression,
+                        .problem_behavior
+                    )
+                )
+
+            case .veiligheidnl2021:
+                return CynologySources.entry(
+                    title: "Bijtincidenten door honden: SEH-bezoeken, ziekenhuisopnamen na SEH-bezoek en overledenen 2010-2019",
+                    location: CynologySources.web_location(
+                        "https://www.veiligheid.nl/sites/default/files/2022-04/Rapport%20bijtincidenten%20door%20honden%202010%20-%202019.pdf"
+                    ),
+                    authors: CynologySources.authors(
+                        [ReferenceAuthor(family: "VeiligheidNL")]
+                    ),
+                    date: CynologySources.published(
+                        "2021"
+                    ),
+                    kind: .report,
+                    channel: .institutional,
+                    tags: .cynology(
+                        .aggression,
+                        .problem_behavior
                     )
                 )
 

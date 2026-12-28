@@ -61,6 +61,10 @@ public extension CynologySources {
         case dale2013
         /// Arnja R. Dale et al. (2017). Evaluation of an Aversion-Based Program Designed to Reduce Predation of Native Birds by Dogs: An Analysis of Training Records for 1156 Dogs
         case dale2017
+        /// Nancy K. Dess et al. (1983). Immediate and Proactive Effects of Controllability and Predictability on Plasma Cortisol Responses to Shocks in Dogs
+        case dess1983
+        /// Meghan E. Herron et al. (2009). Survey of the Use and Outcome of Confrontational and Non-Confrontational Training Methods in Client-Owned Dogs Showing Undesired Behaviors
+        case herron2009
         /// Anamarie C. Johnson et al. (2024). Comparison of the Efficacy and Welfare of Different Training Methods in Stopping Chasing Behavior in Dogs
         case johnson2024a
         /// Jeffrey A. Lines et al. (2013). Characteristics of Electronic Training Collars for Dogs
@@ -69,6 +73,10 @@ public extension CynologySources {
         case masson2018
         /// Richard H. Polsky (1994). Electronic Shock Collars: Are They Worth the Risks?
         case polsky1994
+        /// Rijksoverheid (2014). Besluit houders van dieren
+        case rijksoverheid2014
+        /// Rijksoverheid (2021). Staatsblad 2021, 361: wijziging van het Besluit houders van dieren
+        case rijksoverheid2021
         /// Yasemin Salgirli (2008). Comparison of Stress and Learning Effects of Three Different Training Methods: Electric Training Collar, Pinch Collar and Quitting Signal
         case salgirli2008
         /// Yasemin Salgirli et al. (2012). Comparison of Learning Effects and Stress between 3 Different Training Methods (Electronic Training Collar, Pinch Collar and Quitting Signal) in Belgian Malinois Police Dogs
@@ -558,6 +566,64 @@ public extension CynologySources {
                     )
                 )
 
+            case .dess1983:
+                return CynologySources.entry(
+                    title: "Immediate and Proactive Effects of Controllability and Predictability on Plasma Cortisol Responses to Shocks in Dogs",
+                    location: CynologySources.doi_location(
+                        "10.1037/0735-7044.97.6.1005"
+                    ),
+                    authors: CynologySources.authors(
+                        "Nancy K. Dess, Daniel Linwick, Jeff Patterson, J. Bruce Overmier, Seymour Levine"
+                    ),
+                    date: CynologySources.published(
+                        "1983"
+                    ),
+                    container: ReferenceContainer.journal(
+                        title: "Behavioral Neuroscience",
+                        volume: "97",
+                        issue: "6",
+                        pages: "1005-1016"
+                    ),
+                    doi: "10.1037/0735-7044.97.6.1005",
+                    kind: .article,
+                    channel: .peer_reviewed,
+                    tags: .cynology(
+                        .aversives,
+                        .predictability_and_control,
+                        .stress,
+                        .physiology
+                    )
+                )
+
+            case .herron2009:
+                return CynologySources.entry(
+                    title: "Survey of the Use and Outcome of Confrontational and Non-Confrontational Training Methods in Client-Owned Dogs Showing Undesired Behaviors",
+                    location: CynologySources.doi_location(
+                        "10.1016/j.applanim.2008.12.011"
+                    ),
+                    authors: CynologySources.authors(
+                        "Meghan E. Herron, Frances S. Shofer, Ilana R. Reisner"
+                    ),
+                    date: CynologySources.published(
+                        "2009"
+                    ),
+                    container: ReferenceContainer.journal(
+                        title: "Applied Animal Behaviour Science",
+                        volume: "117",
+                        issue: "1-2",
+                        pages: "47-54"
+                    ),
+                    doi: "10.1016/j.applanim.2008.12.011",
+                    kind: .article,
+                    channel: .peer_reviewed,
+                    tags: .cynology(
+                        .training_methods,
+                        .punishment,
+                        .aggression,
+                        .problem_behavior
+                    )
+                )
+
             case .johnson2024a:
                 return CynologySources.entry(
                     title: "Comparison of the Efficacy and Welfare of Different Training Methods in Stopping Chasing Behavior in Dogs",
@@ -825,6 +891,48 @@ public extension CynologySources {
                         .stress,
                         .welfare,
                         .aversives
+                    )
+                )
+
+            case .rijksoverheid2014:
+                return CynologySources.entry(
+                    title: "Besluit houders van dieren",
+                    location: CynologySources.web_location(
+                        "https://wetten.overheid.nl/BWBR0035217/"
+                    ),
+                    authors: CynologySources.authors(
+                        [ReferenceAuthor(family: "Rijksoverheid")]
+                    ),
+                    date: CynologySources.published(
+                        "2014"
+                    ),
+                    kind: .legislation,
+                    channel: .institutional,
+                    tags: .cynology(
+                        .electronic_training_devices,
+                        .aversives,
+                        .welfare
+                    )
+                )
+
+            case .rijksoverheid2021:
+                return CynologySources.entry(
+                    title: "Staatsblad 2021, 361: wijziging van het Besluit houders van dieren",
+                    location: CynologySources.web_location(
+                        "https://zoek.officielebekendmakingen.nl/stb-2021-361.html"
+                    ),
+                    authors: CynologySources.authors(
+                        [ReferenceAuthor(family: "Rijksoverheid")]
+                    ),
+                    date: CynologySources.published(
+                        "2021"
+                    ),
+                    kind: .legislation,
+                    channel: .institutional,
+                    tags: .cynology(
+                        .electronic_training_devices,
+                        .aversives,
+                        .welfare
                     )
                 )
 
