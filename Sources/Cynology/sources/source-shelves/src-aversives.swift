@@ -99,6 +99,10 @@ public extension CynologySources {
         case bhandal2012
         /// Z. Ya-Xian et al. (1999). Number of Cell Layers of the Stratum Corneum in Normal Skin: Relationship to the Anatomical Location on the Body, Age, Sex and Physical Parameters
         case yaxian1999
+        /// Richard Polsky (2000). Can Aggression in Dogs Be Elicited Through the Use of Electronic Pet Containment Systems?
+        case polsky2000
+        /// Sylvia Masson et al. (2018). Questionnaire Survey on the Use of Different E-Collar Types in France in Everyday Life with a View to Providing Recommendations for Possible Future Regulations
+        case masson2018b
         /// Richard H. Polsky (1994). Electronic Shock Collars: Are They Worth the Risks?
         case polsky1994
         /// Rijksoverheid (2014). Besluit houders van dieren
@@ -890,6 +894,55 @@ public extension CynologySources {
                     channel: .peer_reviewed,
                     tags: .cynology(
                         .physiology
+                    )
+                )
+
+            case .polsky2000:
+                return CynologySources.entry(
+                    title: "Can Aggression in Dogs Be Elicited Through the Use of Electronic Pet Containment Systems?",
+                    location: CynologySources.doi_location(
+                        "10.1207/s15327604jaws0304_6"
+                    ),
+                    authors: CynologySources.authors(
+                        "Richard Polsky"
+                    ),
+                    date: CynologySources.published("2000-10"),
+                    container: ReferenceContainer.journal(
+                        title: "Journal of Applied Animal Welfare Science",
+                        volume: "3",
+                        issue: "4",
+                        pages: "345-357"
+                    ),
+                    doi: "10.1207/s15327604jaws0304_6",
+                    kind: .article,
+                    channel: .peer_reviewed,
+                    tags: .cynology(
+                        .electronic_training_devices,
+                        .aversives
+                    )
+                )
+
+            case .masson2018b:
+                return CynologySources.entry(
+                    title: "Questionnaire Survey on the Use of Different E-Collar Types in France in Everyday Life with a View to Providing Recommendations for Possible Future Regulations",
+                    location: CynologySources.doi_location(
+                        "10.1016/j.jveb.2018.05.004"
+                    ),
+                    authors: CynologySources.authors(
+                        "Sylvia Masson, Isabelle Nigron, Emmanuel Gaultier"
+                    ),
+                    date: CynologySources.published("2018"),
+                    container: ReferenceContainer.journal(
+                        title: "Journal of Veterinary Behavior",
+                        volume: "26",
+                        pages: "48-60"
+                    ),
+                    doi: "10.1016/j.jveb.2018.05.004",
+                    kind: .article,
+                    channel: .peer_reviewed,
+                    tags: .cynology(
+                        .electronic_training_devices,
+                        .welfare
                     )
                 )
 
