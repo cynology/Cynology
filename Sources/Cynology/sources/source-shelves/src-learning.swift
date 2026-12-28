@@ -130,6 +130,10 @@ public extension CynologySources {
 
         // MARK: - PredictionErrorAndExpectancyViolation
 
+        /// Jessica Aylward et al. (2019). Altered Learning under Uncertainty in Unmedicated Mood and Anxiety Disorders
+        case aylward2019
+        /// James L. McGaugh (2005). Emotional Arousal and Enhanced Amygdala Activity: New Evidence for the Old Perseveration-Consolidation Hypothesis
+        case mcgaugh2005
         /// Morrie Baum (1970). Extinction of Avoidance Responding through Response Prevention (Flooding)
         case baum1970
         /// Michelle G. Craske et al. (2008). Optimizing Inhibitory Learning during Exposure Therapy
@@ -345,6 +349,57 @@ public extension CynologySources {
                         .extinction,
                         .context_renewal,
                         .classical_conditioning
+                    )
+                )
+
+            case .aylward2019:
+                return CynologySources.entry(
+                    title: "Altered Learning under Uncertainty in Unmedicated Mood and Anxiety Disorders",
+                    location: CynologySources.doi_location(
+                        "10.1038/s41562-019-0628-0"
+                    ),
+                    authors: CynologySources.authors(
+                        "Jessica Aylward, Vincent Valton, Woo-Young Ahn, Rebecca L. Bond, Peter Dayan, Jonathan P. Roiser, Oliver J. Robinson"
+                    ),
+                    date: CynologySources.published("2019-06-17"),
+                    container: ReferenceContainer.journal(
+                        title: "Nature Human Behaviour",
+                        volume: "3",
+                        issue: "10",
+                        pages: "1116-1123"
+                    ),
+                    doi: "10.1038/s41562-019-0628-0",
+                    kind: .article,
+                    channel: .peer_reviewed,
+                    tags: .cynology(
+                        .learning_theory,
+                        .prediction_error,
+                        .anxiety
+                    )
+                )
+
+            case .mcgaugh2005:
+                return CynologySources.entry(
+                    title: "Emotional Arousal and Enhanced Amygdala Activity: New Evidence for the Old Perseveration-Consolidation Hypothesis",
+                    location: CynologySources.doi_location(
+                        "10.1101/lm.93405"
+                    ),
+                    authors: CynologySources.authors(
+                        "James L. McGaugh"
+                    ),
+                    date: CynologySources.published("2005-03"),
+                    container: ReferenceContainer.journal(
+                        title: "Learning & Memory",
+                        volume: "12",
+                        issue: "2",
+                        pages: "77-79"
+                    ),
+                    doi: "10.1101/lm.93405",
+                    kind: .article,
+                    channel: .peer_reviewed,
+                    tags: .cynology(
+                        .learning_theory,
+                        .affective_state
                     )
                 )
 

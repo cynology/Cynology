@@ -102,6 +102,10 @@ public extension CynologySources {
         case gazzano2008
         /// Elizabeth Hare et al. (2021). Long-term behavioral resilience in search-and-rescue dogs responding to the September 11, 2001 terrorist attacks
         case hare2021
+        /// Lu Leng et al. (2024). What a Relief! The Pleasure of Threat Avoidance
+        case leng2024
+        /// Paul Rozin et al. (2013). Glad to Be Sad, and Other Examples of Benign Masochism
+        case rozin2013
         /// Siri Leknes et al. (2011). Relief as a Reward: Hedonic and Neural Responses to Safety from Pain
         case leknes2011
         /// Seymour Levine et al. (1958). The Effects of Handling Before and After Weaning on the Resistance of Albino Rats to Later Deprivation
@@ -1000,6 +1004,55 @@ public extension CynologySources {
                         .resilience,
                         .challenge_calibration,
                         .assessment
+                    )
+                )
+
+            case .leng2024:
+                return CynologySources.entry(
+                    title: "What a Relief! The Pleasure of Threat Avoidance",
+                    location: CynologySources.doi_location(
+                        "10.1037/emo0001312"
+                    ),
+                    authors: CynologySources.authors(
+                        "Lu Leng, Tom Beckers, Bram Vervliet"
+                    ),
+                    date: CynologySources.published("2024-04"),
+                    container: ReferenceContainer.journal(
+                        title: "Emotion",
+                        volume: "24",
+                        issue: "3",
+                        pages: "539-550"
+                    ),
+                    doi: "10.1037/emo0001312",
+                    kind: .article,
+                    channel: .peer_reviewed,
+                    tags: .cynology(
+                        .motivation,
+                        .affective_state
+                    )
+                )
+
+            case .rozin2013:
+                return CynologySources.entry(
+                    title: "Glad to Be Sad, and Other Examples of Benign Masochism",
+                    location: CynologySources.doi_location(
+                        "10.1017/s1930297500005295"
+                    ),
+                    authors: CynologySources.authors(
+                        "Paul Rozin, Lily Guillot, Katrina Fincher, Alexander Rozin, Eli Tsukayama"
+                    ),
+                    date: CynologySources.published("2013-07"),
+                    container: ReferenceContainer.journal(
+                        title: "Judgment and Decision Making",
+                        volume: "8",
+                        issue: "4",
+                        pages: "439-447"
+                    ),
+                    doi: "10.1017/s1930297500005295",
+                    kind: .article,
+                    channel: .peer_reviewed,
+                    tags: .cynology(
+                        .affective_state
                     )
                 )
 
