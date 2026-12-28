@@ -18,8 +18,8 @@ public extension CynologySources {
         case fratt2025
         /// Nathaniel J. Hall et al. (2021). Working Dog Training for the Twenty-First Century
         case hall2021
-        /// Lucia Lazarowski et al. (2021). Validation of a Behavior-Based Protocol for Training Detection Dogs
-        case lazarowski2021
+        /// Lucia Lazarowski et al. (2025). Effectiveness of marker training for detection dogs
+        case lazarowski2025
         /// Liza Rothkoff et al. (2026). A preliminary study on the impacts of exercise intensity and duration on gastrointestinal temperature and odor detection performance of dogs
         case rothkoff2026
         /// Jordan G. Smith et al. (2025). Impact of Variations in Training Schedules on Dogs' Acquisition and Retention of an Odor Detection Task
@@ -202,19 +202,19 @@ public extension CynologySources {
                     )
                 )
 
-            case .lazarowski2021:
+            case .lazarowski2025:
                 return CynologySources.entry(
-                    title: "Validation of a Behavior-Based Protocol for Training Detection Dogs",
+                    title: "Effectiveness of marker training for detection dogs",
                     location: CynologySources.doi_location(
-                        "10.3390/ani11061639"
+                        "10.3389/fvets.2025.1538452"
                     ),
                     authors: CynologySources.authors(
-                        "Lucia Lazarowski, Belinda Rogers, Stephanie Collins, Julia Pisano, Sarah Krichbaum"
+                        "Lucia Lazarowski, Bart Rogers, Courtney Collins-Pisano, Sarah Krichbaum, Michael Handley, Jordan G. Smith, Paul Waggoner"
                     ),
                     date: CynologySources.published(
-                        "2021-06-01"
+                        "2025-02-21"
                     ),
-                    doi: "10.3390/ani11061639",
+                    doi: "10.3389/fvets.2025.1538452",
                     kind: .article,
                     channel: .peer_reviewed,
                     tags: .cynology(
