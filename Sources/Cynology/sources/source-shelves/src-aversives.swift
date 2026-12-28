@@ -12,10 +12,20 @@ public extension CynologySources {
         case abramowitz1990
         /// Michael V. Baratta et al. (2023). From Helplessness to Controllability: Toward a Neuroscience of Resilience
         case baratta2023
+        /// Robert C. Bolles et al. (1973). Freezing as an avoidance response: Another look at the operant-respondent distinction
+        case bolles1973
+        /// Ryan K. Butler et al. (2009). Stress-induced analgesia
+        case butler2009
         /// M. L. Cobb et al. (2025). Beyond Cortisol! Physiological Indicators of Welfare for Dogs: Deficits, Misunderstandings and Opportunities
         case cobb2025
+        /// Stéphanie Deldalle et al. (2014). Effects of 2 training methods on stress-related behaviors of the dog (Canis familiaris) and on the dog–owner relationship
+        case deldalle2014
+        /// Anthony Dickinson et al. (1977). Inhibitory interactions between appetitive and aversive stimuli
+        case dickinson1977
         /// James H. Geer et al. (1970). Reduction of Stress in Humans Through Nonveridical Perceived Control of Aversive Stimulation
         case geer1970
+        /// Bertram Gerber et al. (2014). Pain-relief learning in flies, rats, and man: basic research and applied perspectives
+        case gerber2014
         /// Tellisa Kearton et al. (2020). The Influence of Predictability and Controllability on Stress Responses to the Aversive Component of a Virtual Fence
         case kearton2020
         /// Joseph E. LeDoux et al. (2017). The Birth, Death and Resurrection of Avoidance: A Reconceptualization of a Troubled Paradigm
@@ -28,12 +38,20 @@ public extension CynologySources {
         case myer1971
         /// Curt P. Richter (1957). On the Phenomenon of Sudden Death in Animals and Man
         case richter1957
+        /// R Rodgers et al. (1983). Social conflict activates status-dependent endogenous analgesic or hyperalgesic mechanisms in male mice: Effects of naloxone on nociception and behaviour
+        case rodgers1983
+        /// Martin E. Seligman et al. (1967). Failure to escape traumatic shock
+        case seligman1967
         /// Drury R. Sherrod et al. (1977). Effects of Personal Causation and Perceived Control on Responses to an Aversive Environment: The More Control, the Better
         case sherrod1977
+        /// Kellie Sisson Snider (2007). A Constructional Canine Aggression Treatment: Using a Negative Reinforcement Shaping Procedure With Dogs in Home and Community Settings
+        case snider2007
         /// Ervin Staub et al. (1971). Self-Control and Predictability: Their Effects on Reactions to Aversive Stimulation
         case staub1971
         /// Jay M. Weiss (1972). Psychological Factors in Stress and Disease
         case weiss1972
+        /// Gal Ziv (2017). The effects of using aversive training methods in dogs—A review
+        case ziv2017
 
         // MARK: - ElectronicTrainingDevices
 
@@ -67,6 +85,8 @@ public extension CynologySources {
         case herron2009
         /// Anamarie C. Johnson et al. (2024). Comparison of the Efficacy and Welfare of Different Training Methods in Stopping Chasing Behavior in Dogs
         case johnson2024a
+        /// Anamarie C. Johnson et al. (2026). RETRACTED: Johnson, A.C.; Wynne, C.D.L. Comparison of the Efficacy and Welfare of Different Training Methods in Stopping Chasing Behavior in Dogs. Animals 2024, 14, 2632
+        case johnson2026
         /// Jeffrey A. Lines et al. (2013). Characteristics of Electronic Training Collars for Dogs
         case lines2013
         /// Sylvia Masson et al. (2018). Electronic Training Devices: Discussion on the Pros and Cons of Their Use in Dogs as a Basis for the Position Statement of the European Society of Veterinary Clinical Ethology
@@ -1246,6 +1266,267 @@ public extension CynologySources {
                         .stress,
                         .welfare,
                         .aversives
+                    )
+                )
+
+            case .bolles1973:
+                return CynologySources.entry(
+                    title: "Freezing as an avoidance response: Another look at the operant-respondent distinction",
+                    location: CynologySources.doi_location(
+                        "10.1016/0023-9690(73)90016-7"
+                    ),
+                    authors: CynologySources.authors(
+                        "Robert C. Bolles, Anthony L. Riley"
+                    ),
+                    date: CynologySources.published("1973"),
+                    container: ReferenceContainer.journal(
+                        title: "Learning and Motivation",
+                        volume: "4",
+                        issue: "3",
+                        pages: "268-275"
+                    ),
+                    doi: "10.1016/0023-9690(73)90016-7",
+                    kind: .article,
+                    channel: .peer_reviewed,
+                    tags: .cynology(
+                        .learning_theory,
+                        .punishment,
+                        .aversives,
+                        .affective_state
+                    )
+                )
+
+            case .rodgers1983:
+                return CynologySources.entry(
+                    title: "Social conflict activates status-dependent endogenous analgesic or hyperalgesic mechanisms in male mice: Effects of naloxone on nociception and behaviour",
+                    location: CynologySources.doi_location(
+                        "10.1016/0031-9384(83)90177-4"
+                    ),
+                    authors: CynologySources.authors(
+                        "R Rodgers, C Hendrie"
+                    ),
+                    date: CynologySources.published("1983"),
+                    container: ReferenceContainer.journal(
+                        title: "Physiology & Behavior",
+                        volume: "30",
+                        issue: "5",
+                        pages: "775-780"
+                    ),
+                    doi: "10.1016/0031-9384(83)90177-4",
+                    kind: .article,
+                    channel: .peer_reviewed,
+                    tags: .cynology(
+                        .physiology,
+                        .stress,
+                        .aggression
+                    )
+                )
+
+            case .butler2009:
+                return CynologySources.entry(
+                    title: "Stress-induced analgesia",
+                    location: CynologySources.doi_location(
+                        "10.1016/j.pneurobio.2009.04.003"
+                    ),
+                    authors: CynologySources.authors(
+                        "Ryan K. Butler, David P. Finn"
+                    ),
+                    date: CynologySources.published("2009"),
+                    container: ReferenceContainer.journal(
+                        title: "Progress in Neurobiology",
+                        volume: "88",
+                        issue: "3",
+                        pages: "184-202"
+                    ),
+                    doi: "10.1016/j.pneurobio.2009.04.003",
+                    kind: .article,
+                    channel: .peer_reviewed,
+                    tags: .cynology(
+                        .physiology,
+                        .stress,
+                        .affective_state
+                    )
+                )
+
+            case .deldalle2014:
+                return CynologySources.entry(
+                    title: "Effects of 2 training methods on stress-related behaviors of the dog (Canis familiaris) and on the dog–owner relationship",
+                    location: CynologySources.doi_location(
+                        "10.1016/j.jveb.2013.11.004"
+                    ),
+                    authors: CynologySources.authors(
+                        "Stéphanie Deldalle, Florence Gaunet"
+                    ),
+                    date: CynologySources.published("2014"),
+                    container: ReferenceContainer.journal(
+                        title: "Journal of Veterinary Behavior",
+                        volume: "9",
+                        issue: "2",
+                        pages: "58-65"
+                    ),
+                    doi: "10.1016/j.jveb.2013.11.004",
+                    kind: .article,
+                    channel: .peer_reviewed,
+                    tags: .cynology(
+                        .aversives,
+                        .training_methods,
+                        .stress,
+                        .welfare,
+                        .human_dog_relationship
+                    )
+                )
+
+            case .ziv2017:
+                return CynologySources.entry(
+                    title: "The effects of using aversive training methods in dogs—A review",
+                    location: CynologySources.doi_location(
+                        "10.1016/j.jveb.2017.02.004"
+                    ),
+                    authors: CynologySources.authors(
+                        "Gal Ziv"
+                    ),
+                    date: CynologySources.published("2017"),
+                    container: ReferenceContainer.journal(
+                        title: "Journal of Veterinary Behavior",
+                        volume: "19",
+                        pages: "50-60"
+                    ),
+                    doi: "10.1016/j.jveb.2017.02.004",
+                    kind: .article,
+                    channel: .peer_reviewed,
+                    tags: .cynology(
+                        .aversives,
+                        .training_methods,
+                        .stress,
+                        .welfare
+                    )
+                )
+
+            case .dickinson1977:
+                return CynologySources.entry(
+                    title: "Inhibitory interactions between appetitive and aversive stimuli",
+                    location: CynologySources.doi_location(
+                        "10.1037/0033-2909.84.4.690"
+                    ),
+                    authors: CynologySources.authors(
+                        "Anthony Dickinson, John M. Pearce"
+                    ),
+                    date: CynologySources.published("1977"),
+                    container: ReferenceContainer.journal(
+                        title: "Psychological Bulletin",
+                        volume: "84",
+                        issue: "4",
+                        pages: "690-711"
+                    ),
+                    doi: "10.1037/0033-2909.84.4.690",
+                    kind: .article,
+                    channel: .peer_reviewed,
+                    tags: .cynology(
+                        .learning_theory,
+                        .motivation,
+                        .aversives
+                    )
+                )
+
+            case .seligman1967:
+                return CynologySources.entry(
+                    title: "Failure to escape traumatic shock",
+                    location: CynologySources.doi_location(
+                        "10.1037/h0024514"
+                    ),
+                    authors: CynologySources.authors(
+                        "Martin E. Seligman, Steven F. Maier"
+                    ),
+                    date: CynologySources.published("1967"),
+                    container: ReferenceContainer.journal(
+                        title: "Journal of Experimental Psychology",
+                        volume: "74",
+                        issue: "1",
+                        pages: "1-9"
+                    ),
+                    doi: "10.1037/h0024514",
+                    kind: .article,
+                    channel: .peer_reviewed,
+                    tags: .cynology(
+                        .learning_theory,
+                        .predictability_and_control,
+                        .stress,
+                        .aversives
+                    )
+                )
+
+            case .gerber2014:
+                return CynologySources.entry(
+                    title: "Pain-relief learning in flies, rats, and man: basic research and applied perspectives",
+                    location: CynologySources.doi_location(
+                        "10.1101/lm.032995.113"
+                    ),
+                    authors: CynologySources.authors(
+                        "Bertram Gerber, Ayse Yarali, Sören Diegelmann, Carsten T. Wotjak, Paul Pauli, Markus Fendt"
+                    ),
+                    date: CynologySources.published("2014"),
+                    container: ReferenceContainer.journal(
+                        title: "Learning & Memory",
+                        volume: "21",
+                        issue: "4",
+                        pages: "232-252"
+                    ),
+                    doi: "10.1101/lm.032995.113",
+                    kind: .article,
+                    channel: .peer_reviewed,
+                    tags: .cynology(
+                        .learning_theory,
+                        .reinforcement,
+                        .aversives,
+                        .affective_state
+                    )
+                )
+
+            case .snider2007:
+                return CynologySources.entry(
+                    title: "A Constructional Canine Aggression Treatment: Using a Negative Reinforcement Shaping Procedure With Dogs in Home and Community Settings",
+                    location: CynologySources.doi_location(
+                        "10.12794/metadc5120"
+                    ),
+                    authors: CynologySources.authors(
+                        "Kellie Sisson Snider"
+                    ),
+                    date: CynologySources.published("2007"),
+                    doi: "10.12794/metadc5120",
+                    kind: .thesis,
+                    channel: .scholarly,
+                    tags: .cynology(
+                        .behavior_modification,
+                        .aggression,
+                        .reinforcement,
+                        .aversives
+                    )
+                )
+
+            case .johnson2026:
+                return CynologySources.entry(
+                    title: "RETRACTED: Johnson, A.C.; Wynne, C.D.L. Comparison of the Efficacy and Welfare of Different Training Methods in Stopping Chasing Behavior in Dogs. Animals 2024, 14, 2632",
+                    location: CynologySources.doi_location(
+                        "10.3390/ani16244008"
+                    ),
+                    authors: CynologySources.authors(
+                        "Anamarie C. Johnson, Clive D. L. Wynne"
+                    ),
+                    date: CynologySources.published("2026"),
+                    container: ReferenceContainer.journal(
+                        title: "Animals",
+                        volume: "16",
+                        issue: "24",
+                        pages: "4008"
+                    ),
+                    doi: "10.3390/ani16244008",
+                    kind: .other,
+                    channel: .peer_reviewed,
+                    tags: .cynology(
+                        .aversives,
+                        .electronic_training_devices,
+                        .training_methods,
+                        .bioethics
                     )
                 )
             }

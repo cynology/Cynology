@@ -35,6 +35,12 @@ public extension CynologySources {
         case deleeuw2026
         /// Joana Guilherme Fernandes et al. (2017). Do Aversive-Based Training Methods Actually Compromise Dog Welfare?: A Literature Review
         case fernandes2017
+        /// Lauren Harris et al. (2019). Impact of Socio-Economic Status on Accessibility of Dog Training Classes
+        case harris2019
+        /// A. Haverbeke et al. (2008). Training methods of military dog handlers and their effects on the team's performances
+        case haverbeke2008
+        /// EF Hiby et al. (2004). Dog training methods: their use, effectiveness and interaction with behaviour and welfare
+        case hiby2004
         /// Tiffani J. Howell et al. (2020). Preventing predatory behaviour in greyhounds retired from the racing industry: Expert opinions collected using a survey and interviews
         case howell2020
         /// Anamarie C. Johnson et al. (2024). Comparing Efficacy in Reducing Pulling and Welfare Impacts of Four Types of Leash Walking Equipment
@@ -746,6 +752,84 @@ public extension CynologySources {
                         .training_methods,
                         .aversives,
                         .welfare
+                    )
+                )
+
+            case .haverbeke2008:
+                return CynologySources.entry(
+                    title: "Training methods of military dog handlers and their effects on the team's performances",
+                    location: CynologySources.doi_location(
+                        "10.1016/j.applanim.2007.11.010"
+                    ),
+                    authors: CynologySources.authors(
+                        "A. Haverbeke, B. Laporte, E. Depiereux, J.-M. Giffroy, C. Diederich"
+                    ),
+                    date: CynologySources.published("2008"),
+                    container: ReferenceContainer.journal(
+                        title: "Applied Animal Behaviour Science",
+                        volume: "113",
+                        issue: "1-3",
+                        pages: "110-122"
+                    ),
+                    doi: "10.1016/j.applanim.2007.11.010",
+                    kind: .article,
+                    channel: .peer_reviewed,
+                    tags: .cynology(
+                        .training_methods,
+                        .working_dogs,
+                        .aversives
+                    )
+                )
+
+            case .hiby2004:
+                return CynologySources.entry(
+                    title: "Dog training methods: their use, effectiveness and interaction with behaviour and welfare",
+                    location: CynologySources.doi_location(
+                        "10.1017/s0962728600026683"
+                    ),
+                    authors: CynologySources.authors(
+                        "EF Hiby, NJ Rooney, JWS Bradshaw"
+                    ),
+                    date: CynologySources.published("2004"),
+                    container: ReferenceContainer.journal(
+                        title: "Animal Welfare",
+                        volume: "13",
+                        issue: "1",
+                        pages: "63-69"
+                    ),
+                    doi: "10.1017/s0962728600026683",
+                    kind: .article,
+                    channel: .peer_reviewed,
+                    tags: .cynology(
+                        .training_methods,
+                        .aversives,
+                        .welfare,
+                        .problem_behavior
+                    )
+                )
+
+            case .harris2019:
+                return CynologySources.entry(
+                    title: "Impact of Socio-Economic Status on Accessibility of Dog Training Classes",
+                    location: CynologySources.doi_location(
+                        "10.3390/ani9100849"
+                    ),
+                    authors: CynologySources.authors(
+                        "Lauren Harris, Tamsin Durston, Jake Flatman, Denise Kelly, Michelle Moat, Rahana Mohammed, Tracey Smith, Maria Wickes, Melissa Upjohn, Rachel Casey"
+                    ),
+                    date: CynologySources.published("2019"),
+                    container: ReferenceContainer.journal(
+                        title: "Animals",
+                        volume: "9",
+                        issue: "10",
+                        pages: "849"
+                    ),
+                    doi: "10.3390/ani9100849",
+                    kind: .article,
+                    channel: .peer_reviewed,
+                    tags: .cynology(
+                        .training_methods,
+                        .human_dog_relationship
                     )
                 )
             }

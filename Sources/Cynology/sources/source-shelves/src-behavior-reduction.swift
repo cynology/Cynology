@@ -14,12 +14,26 @@ public extension CynologySources {
         case azrin1963
         /// Nathan H. Azrin et al. (1966). Punishment
         case azrin1966
+        /// N. H. Azrin (1970). Punishment of Elicited Aggression
+        case azrin1970
         /// R. T. Brown et al. (1964). Resistance to Punishment and Extinction Following Training with Shock or Nonreinforcement
         case brown1964
+        /// John Crosbie (1998). Negative Reinforcement and Punishment
+        case crosbie1998
         /// William K. Estes (1944). An Experimental Study of Punishment
         case estes1944
+        /// D. F. Hake et al. (1967). The Effects of Punishment Intensity on Squirrel Monkeys
+        case hake1967
+        /// W. C. Holz et al. (1963). A Comparison of Several Procedures for Eliminating Behavior
+        case holz1963
         /// Dorothea C. Lerman et al. (2002). On the Status of Knowledge for Using Punishment: Implications for Treating Behavior Disorders
         case lerman2002
+        /// Kenneth B. Melvin et al. (1973). Facilitative and suppressive effects of punishment on species-typical aggressive display in Betta splendens
+        case melvin1973
+        /// Kenneth B. Melvin et al. (1986). Curvilinear effects of severity of punishment on species-typical aggressive display in Betta splendens
+        case melvin1986
+        /// Neal E. Miller (1960). Learning resistance to pain and fear: Effects of overlearning, exposure, and rewarded exposure in context
+        case miller1960
         /// Richard L. Solomon et al. (1953). Traumatic Avoidance Learning: The Outcomes of Several Extinction Procedures with Dogs
         case solomon1953
         /// Ron Van Houten (1983). Punishment: From the Animal Laboratory to the Applied Setting
@@ -31,6 +45,8 @@ public extension CynologySources {
 
         // MARK: - AlternativeResponsePunishment
 
+        /// Edward G. Carr et al. (1985). Reducing Behavior Problems Through Functional Communication Training
+        case carr1985
         /// M. C. Davison (1970). A Choice Technique to Assess the Effects of Selective Punishment on Fixed-Ratio Performance
         case davison1970
         /// Rafaela M. Fontes et al. (2018). Punishment of an alternative behavior generates resurgence of a previously extinguished target behavior
@@ -43,6 +59,8 @@ public extension CynologySources {
         case fontes2026
         /// R. L. Herman et al. (1964). Punishment by Noise in an Alternative Response Situation
         case herman1964
+        /// Brian A. Iwata et al. (1994). Toward a Functional Analysis of Self-Injury
+        case iwata1994b
         /// James M. Johnston (2006). “Replacing” problem behavior: An analysis of tactical alternatives
         case johnston2006
         /// Roger C. Katz (1973). Effects of Punishment in an Alternative Response Context as a Function of Relative Reinforcement Rate
@@ -1136,6 +1154,237 @@ public extension CynologySources {
                         .punishment,
                         .reinforcement,
                         .behavior_modification,
+                        .methodology
+                    )
+                )
+
+            case .crosbie1998:
+                return CynologySources.entry(
+                    title: "Negative Reinforcement and Punishment",
+                    location: CynologySources.doi_location(
+                        "10.1007/978-1-4899-1947-2_6"
+                    ),
+                    authors: CynologySources.authors(
+                        "John Crosbie"
+                    ),
+                    date: CynologySources.published("1998"),
+                    doi: "10.1007/978-1-4899-1947-2_6",
+                    kind: .book_chapter,
+                    channel: .peer_reviewed,
+                    tags: .cynology(
+                        .learning_theory,
+                        .reinforcement,
+                        .punishment,
+                        .aversives
+                    )
+                )
+
+            case .melvin1986:
+                return CynologySources.entry(
+                    title: "Curvilinear effects of severity of punishment on species-typical aggressive display in Betta splendens",
+                    location: CynologySources.doi_location(
+                        "10.1037/0735-7036.100.2.188"
+                    ),
+                    authors: CynologySources.authors(
+                        "Kenneth B. Melvin, Steven Prentice-Dunn, Carol H. Adams, George H. Herring"
+                    ),
+                    date: CynologySources.published("1986"),
+                    container: ReferenceContainer.journal(
+                        title: "Journal of Comparative Psychology",
+                        volume: "100",
+                        issue: "2",
+                        pages: "188-193"
+                    ),
+                    doi: "10.1037/0735-7036.100.2.188",
+                    kind: .article,
+                    channel: .peer_reviewed,
+                    tags: .cynology(
+                        .learning_theory,
+                        .punishment,
+                        .aggression
+                    )
+                )
+
+            case .melvin1973:
+                return CynologySources.entry(
+                    title: "Facilitative and suppressive effects of punishment on species-typical aggressive display in Betta splendens",
+                    location: CynologySources.doi_location(
+                        "10.1037/h0034672"
+                    ),
+                    authors: CynologySources.authors(
+                        "Kenneth B. Melvin, Douglas H. Ervey"
+                    ),
+                    date: CynologySources.published("1973"),
+                    container: ReferenceContainer.journal(
+                        title: "Journal of Comparative and Physiological Psychology",
+                        volume: "83",
+                        issue: "3",
+                        pages: "451-457"
+                    ),
+                    doi: "10.1037/h0034672",
+                    kind: .article,
+                    channel: .peer_reviewed,
+                    tags: .cynology(
+                        .learning_theory,
+                        .punishment,
+                        .aggression
+                    )
+                )
+
+            case .miller1960:
+                return CynologySources.entry(
+                    title: "Learning resistance to pain and fear: Effects of overlearning, exposure, and rewarded exposure in context",
+                    location: CynologySources.doi_location(
+                        "10.1037/h0043321"
+                    ),
+                    authors: CynologySources.authors(
+                        "Neal E. Miller"
+                    ),
+                    date: CynologySources.published("1960"),
+                    container: ReferenceContainer.journal(
+                        title: "Journal of Experimental Psychology",
+                        volume: "60",
+                        issue: "3",
+                        pages: "137-145"
+                    ),
+                    doi: "10.1037/h0043321",
+                    kind: .article,
+                    channel: .peer_reviewed,
+                    tags: .cynology(
+                        .learning_theory,
+                        .punishment,
+                        .behavioral_persistence,
+                        .resilience
+                    )
+                )
+
+            case .holz1963:
+                return CynologySources.entry(
+                    title: "A Comparison of Several Procedures for Eliminating Behavior",
+                    location: CynologySources.doi_location(
+                        "10.1901/jeab.1963.6-399"
+                    ),
+                    authors: CynologySources.authors(
+                        "W. C. Holz, N. H. Azrin"
+                    ),
+                    date: CynologySources.published("1963"),
+                    container: ReferenceContainer.journal(
+                        title: "Journal of the Experimental Analysis of Behavior",
+                        volume: "6",
+                        issue: "3",
+                        pages: "399-406"
+                    ),
+                    doi: "10.1901/jeab.1963.6-399",
+                    kind: .article,
+                    channel: .peer_reviewed,
+                    tags: .cynology(
+                        .learning_theory,
+                        .punishment,
+                        .extinction
+                    )
+                )
+
+            case .hake1967:
+                return CynologySources.entry(
+                    title: "The Effects of Punishment Intensity on Squirrel Monkeys",
+                    location: CynologySources.doi_location(
+                        "10.1901/jeab.1967.10-95"
+                    ),
+                    authors: CynologySources.authors(
+                        "D. F. Hake, N. H. Azrin, Rebecca Oxford"
+                    ),
+                    date: CynologySources.published("1967"),
+                    container: ReferenceContainer.journal(
+                        title: "Journal of the Experimental Analysis of Behavior",
+                        volume: "10",
+                        issue: "1",
+                        pages: "95-107"
+                    ),
+                    doi: "10.1901/jeab.1967.10-95",
+                    kind: .article,
+                    channel: .peer_reviewed,
+                    tags: .cynology(
+                        .learning_theory,
+                        .punishment
+                    )
+                )
+
+            case .azrin1970:
+                return CynologySources.entry(
+                    title: "Punishment of Elicited Aggression",
+                    location: CynologySources.doi_location(
+                        "10.1901/jeab.1970.14-7"
+                    ),
+                    authors: CynologySources.authors(
+                        "N. H. Azrin"
+                    ),
+                    date: CynologySources.published("1970"),
+                    container: ReferenceContainer.journal(
+                        title: "Journal of the Experimental Analysis of Behavior",
+                        volume: "14",
+                        issue: "1",
+                        pages: "7-10"
+                    ),
+                    doi: "10.1901/jeab.1970.14-7",
+                    kind: .article,
+                    channel: .peer_reviewed,
+                    tags: .cynology(
+                        .learning_theory,
+                        .punishment,
+                        .aggression
+                    )
+                )
+
+            case .carr1985:
+                return CynologySources.entry(
+                    title: "Reducing Behavior Problems Through Functional Communication Training",
+                    location: CynologySources.doi_location(
+                        "10.1901/jaba.1985.18-111"
+                    ),
+                    authors: CynologySources.authors(
+                        "Edward G. Carr, V. Mark Durand"
+                    ),
+                    date: CynologySources.published("1985"),
+                    container: ReferenceContainer.journal(
+                        title: "Journal of Applied Behavior Analysis",
+                        volume: "18",
+                        issue: "2",
+                        pages: "111-126"
+                    ),
+                    doi: "10.1901/jaba.1985.18-111",
+                    kind: .article,
+                    channel: .peer_reviewed,
+                    tags: .cynology(
+                        .learning_theory,
+                        .reinforcement,
+                        .behavior_modification,
+                        .problem_behavior
+                    )
+                )
+
+            case .iwata1994b:
+                return CynologySources.entry(
+                    title: "Toward a Functional Analysis of Self-Injury",
+                    location: CynologySources.doi_location(
+                        "10.1901/jaba.1994.27-197"
+                    ),
+                    authors: CynologySources.authors(
+                        "Brian A. Iwata, Michael F. Dorsey, Keith J. Slifer, Kenneth E. Bauman, Gina S. Richman"
+                    ),
+                    date: CynologySources.published("1994"),
+                    container: ReferenceContainer.journal(
+                        title: "Journal of Applied Behavior Analysis",
+                        volume: "27",
+                        issue: "2",
+                        pages: "197-209"
+                    ),
+                    doi: "10.1901/jaba.1994.27-197",
+                    kind: .article,
+                    channel: .peer_reviewed,
+                    tags: .cynology(
+                        .learning_theory,
+                        .assessment,
+                        .problem_behavior,
                         .methodology
                     )
                 )

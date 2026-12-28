@@ -365,7 +365,7 @@ public extension Behavior.Relation {
                 P.angst(.verlatingsangst),
                 P.activiteit(.overprikkeling),
                 finding: "Dogs with separation-related behaviour were 4.1 times as often hyperactive or impulsive.",
-                basis: .pending(doi: "10.1038/s41598-020-59837-z"),
+                basis: .catalogued("cynology.salonen2020"),
                 locator: "Results"
             ),
             .init(

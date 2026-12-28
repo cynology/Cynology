@@ -55,6 +55,8 @@ public extension CynologySources {
         case fraser1997
         /// David Fraser (2008). Understanding Animal Welfare
         case fraser2008
+        /// Naomi Harvey et al. (2019). Could Greater Time Spent Displaying Waking Inactivity in the Home Environment Be a Marker for a Depression-Like State in the Domestic Dog?
+        case harvey2019
         /// C. J. Hewson et al. (2007). Assessing Quality of Life in Companion and Kennelled Dogs: A Critical Review
         case hewson2007
         /// Rachel L. Hunt et al. (2022). Effects of Environmental Enrichment on Dog Behaviour: Pilot Study
@@ -1070,6 +1072,32 @@ public extension CynologySources {
                         .diet,
                         .physiology,
                         .welfare
+                    )
+                )
+
+            case .harvey2019:
+                return CynologySources.entry(
+                    title: "Could Greater Time Spent Displaying Waking Inactivity in the Home Environment Be a Marker for a Depression-Like State in the Domestic Dog?",
+                    location: CynologySources.doi_location(
+                        "10.3390/ani9070420"
+                    ),
+                    authors: CynologySources.authors(
+                        "Naomi Harvey, Alexandra Moesta, Sarah Kappel, Chanakarn Wongsaengchan, Hannah Harris, Peter Craigon, Carole Fureix"
+                    ),
+                    date: CynologySources.published("2019"),
+                    container: ReferenceContainer.journal(
+                        title: "Animals",
+                        volume: "9",
+                        issue: "7",
+                        pages: "420"
+                    ),
+                    doi: "10.3390/ani9070420",
+                    kind: .article,
+                    channel: .peer_reviewed,
+                    tags: .cynology(
+                        .welfare,
+                        .affective_state,
+                        .canine_behavior
                     )
                 )
             }

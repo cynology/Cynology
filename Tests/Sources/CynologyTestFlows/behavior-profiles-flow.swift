@@ -180,8 +180,7 @@ extension CynologyTestSuite {
                 }
             }
 
-            // Salonen et al. (2020), Scientific Reports: not in the catalogue yet
-            try Expect.equal(pending, ["10.1038/s41598-020-59837-z"], "relations.basis.pending")
+            try Expect.equal(pending, [], "relations.basis.pending")
         }
     }
 }

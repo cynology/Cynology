@@ -20,6 +20,8 @@ public extension CynologySources {
         case hilby2025
         /// Yuying Hsu et al. (2003). Development and Validation of a Questionnaire for Measuring Behavior and Temperament Traits in Pet Dogs
         case hsu2003
+        /// John P. A. Ioannidis (2005). Why Most Published Research Findings Are False
+        case ioannidis2005
         /// Paul D. McGreevy et al. (2013). Dog Behavior Co-Varies with Height, Bodyweight and Skull Shape
         case mcgreevy2013
         /// Patrizia Piotti et al. (2018). Impulsivity and Behaviour Problems in Dogs: A Reinforcement Sensitivity Theory Perspective
@@ -427,6 +429,30 @@ public extension CynologySources {
                         .assessment,
                         .temperament,
                         .impulsivity
+                    )
+                )
+
+            case .ioannidis2005:
+                return CynologySources.entry(
+                    title: "Why Most Published Research Findings Are False",
+                    location: CynologySources.doi_location(
+                        "10.1371/journal.pmed.0020124"
+                    ),
+                    authors: CynologySources.authors(
+                        "John P. A. Ioannidis"
+                    ),
+                    date: CynologySources.published("2005"),
+                    container: ReferenceContainer.journal(
+                        title: "PLoS Medicine",
+                        volume: "2",
+                        issue: "8",
+                        pages: "e124"
+                    ),
+                    doi: "10.1371/journal.pmed.0020124",
+                    kind: .article,
+                    channel: .peer_reviewed,
+                    tags: .cynology(
+                        .methodology
                     )
                 )
             }

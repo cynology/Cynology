@@ -100,6 +100,8 @@ public extension CynologySources {
         case feder2009
         /// Angelo Gazzano et al. (2008). Effects of Early Gentling and Early Environment on Emotional Development of Puppies
         case gazzano2008
+        /// Elizabeth Hare et al. (2021). Long-term behavioral resilience in search-and-rescue dogs responding to the September 11, 2001 terrorist attacks
+        case hare2021
         /// Siri Leknes et al. (2011). Relief as a Reward: Hedonic and Neural Responses to Safety from Pain
         case leknes2011
         /// Seymour Levine et al. (1958). The Effects of Handling Before and After Weaning on the Resistance of Albino Rats to Later Deprivation
@@ -1612,6 +1614,31 @@ public extension CynologySources {
                         .engagement,
                         .motivation,
                         .welfare
+                    )
+                )
+
+            case .hare2021:
+                return CynologySources.entry(
+                    title: "Long-term behavioral resilience in search-and-rescue dogs responding to the September 11, 2001 terrorist attacks",
+                    location: CynologySources.doi_location(
+                        "10.1016/j.applanim.2020.105173"
+                    ),
+                    authors: CynologySources.authors(
+                        "Elizabeth Hare, Kathleen M. Kelsey, Greta M. Niedermeyer, Cynthia M. Otto"
+                    ),
+                    date: CynologySources.published("2021"),
+                    container: ReferenceContainer.journal(
+                        title: "Applied Animal Behaviour Science",
+                        volume: "234",
+                        pages: "105173"
+                    ),
+                    doi: "10.1016/j.applanim.2020.105173",
+                    kind: .article,
+                    channel: .peer_reviewed,
+                    tags: .cynology(
+                        .resilience,
+                        .working_dogs,
+                        .canine_behavior
                     )
                 )
             }

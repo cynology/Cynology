@@ -16,6 +16,12 @@ public extension CynologySources {
         case coppinger2015
         /// Raymond Coppinger et al. (2016). What Is a Dog?
         case coppinger2016
+        /// Yuhuan Li et al. (2025). An analysis of behavioral characteristics and enrollment year variability in 47,444 dogs entering the Dog Aging Project from 2020 to 2023
+        case li2025
+        /// Kenth Svartberg et al. (2002). Personality traits in the domestic dog (Canis familiaris)
+        case svartberg2002
+        /// Isain Zapata et al. (2016). Genetic mapping of canine fear and aggression
+        case zapata2016
 
         // MARK: - CanineCommunication
 
@@ -89,6 +95,8 @@ public extension CynologySources {
 
         /// David L. Appleby et al. (2002). Relationship between Aggressive and Avoidance Behaviour by Dogs and Their Experience in the First Six Months of Life
         case appleby2002
+        /// Lucy Asher et al. (2020). Teenage dogs? Evidence for adolescent-phase conflict behaviour and an association between attachment to humans and pubertal timing in the domestic dog
+        case asher2020
         /// American Veterinary Medical Association Animal Welfare Division (2024). Literature Review on the Welfare Implications of Socialization of Puppies and Kittens
         case avmaawd2024
         /// Lara S. Batt et al. (2008). The Effects of Structured Sessions for Juvenile Training and Socialization on Guide Dog Success and Puppy-Raiser Participation
@@ -135,10 +143,14 @@ public extension CynologySources {
 
         // MARK: - HumanDogRelationshipCare
 
+        /// JWS Bradshaw et al. (2007). Anthropomorphism and anthropocentrism as influences in the quality of life of companion animals
+        case bradshaw2007
         /// Marta De Santis et al. (2026). Personalities and relationship of the dog-handler dyad in animal assisted interventions: An exploratory correlational study
         case desantis2026
         /// Lori R. Kogan et al. (2025). Dog Training-Related Guilt: Prevalence and Associations with Owner Demographics and Self-Compassion
         case kogan2025
+        /// Franziska Kuhne et al. (2012). Effects of human–dog familiarity on dogs’ behavioural responses to petting
+        case kuhne2012
         /// Muhammad Fadhlirrahman Latief et al. (2026). Is trainability a proxy for attachment? Revisiting construct validity in canine–human bond research
         case latief2026
         /// Laurie Martin et al. (2025). A Conceptual Framework for the Co-Construction of Human–Dog Dyadic Relationship
@@ -1989,6 +2001,159 @@ public extension CynologySources {
                         .canine_behavior,
                         .training_methods,
                         .welfare
+                    )
+                )
+
+            case .kuhne2012:
+                return CynologySources.entry(
+                    title: "Effects of human–dog familiarity on dogs’ behavioural responses to petting",
+                    location: CynologySources.doi_location(
+                        "10.1016/j.applanim.2012.10.003"
+                    ),
+                    authors: CynologySources.authors(
+                        "Franziska Kuhne, Johanna C. Hößler, Rainer Struwe"
+                    ),
+                    date: CynologySources.published("2012"),
+                    container: ReferenceContainer.journal(
+                        title: "Applied Animal Behaviour Science",
+                        volume: "142",
+                        issue: "3-4",
+                        pages: "176-181"
+                    ),
+                    doi: "10.1016/j.applanim.2012.10.003",
+                    kind: .article,
+                    channel: .peer_reviewed,
+                    tags: .cynology(
+                        .human_dog_relationship,
+                        .canine_body_language,
+                        .stress
+                    )
+                )
+
+            case .bradshaw2007:
+                return CynologySources.entry(
+                    title: "Anthropomorphism and anthropocentrism as influences in the quality of life of companion animals",
+                    location: CynologySources.doi_location(
+                        "10.1017/s0962728600031869"
+                    ),
+                    authors: CynologySources.authors(
+                        "JWS Bradshaw, RA Casey"
+                    ),
+                    date: CynologySources.published("2007"),
+                    container: ReferenceContainer.journal(
+                        title: "Animal Welfare",
+                        volume: "16",
+                        issue: "S1",
+                        pages: "149-154"
+                    ),
+                    doi: "10.1017/s0962728600031869",
+                    kind: .article,
+                    channel: .peer_reviewed,
+                    tags: .cynology(
+                        .human_dog_relationship,
+                        .welfare
+                    )
+                )
+
+            case .svartberg2002:
+                return CynologySources.entry(
+                    title: "Personality traits in the domestic dog (Canis familiaris)",
+                    location: CynologySources.doi_location(
+                        "10.1016/s0168-1591(02)00121-1"
+                    ),
+                    authors: CynologySources.authors(
+                        "Kenth Svartberg, Björn Forkman"
+                    ),
+                    date: CynologySources.published("2002"),
+                    container: ReferenceContainer.journal(
+                        title: "Applied Animal Behaviour Science",
+                        volume: "79",
+                        issue: "2",
+                        pages: "133-155"
+                    ),
+                    doi: "10.1016/s0168-1591(02)00121-1",
+                    kind: .article,
+                    channel: .peer_reviewed,
+                    tags: .cynology(
+                        .canine_behavior,
+                        .temperament
+                    )
+                )
+
+            case .zapata2016:
+                return CynologySources.entry(
+                    title: "Genetic mapping of canine fear and aggression",
+                    location: CynologySources.doi_location(
+                        "10.1186/s12864-016-2936-3"
+                    ),
+                    authors: CynologySources.authors(
+                        "Isain Zapata, James A. Serpell, Carlos E. Alvarez"
+                    ),
+                    date: CynologySources.published("2016"),
+                    container: ReferenceContainer.journal(
+                        title: "BMC Genomics",
+                        volume: "17",
+                        issue: "1",
+                        pages: "572"
+                    ),
+                    doi: "10.1186/s12864-016-2936-3",
+                    kind: .article,
+                    channel: .peer_reviewed,
+                    tags: .cynology(
+                        .canine_behavior,
+                        .aggression,
+                        .anxiety
+                    )
+                )
+
+            case .li2025:
+                return CynologySources.entry(
+                    title: "An analysis of behavioral characteristics and enrollment year variability in 47,444 dogs entering the Dog Aging Project from 2020 to 2023",
+                    location: CynologySources.doi_location(
+                        "10.1371/journal.pone.0330257"
+                    ),
+                    authors: CynologySources.authors(
+                        "Yuhuan Li, Courtney L. Sexton, DAP Consortium, Annette Fitzpatrick, Audrey Ruple"
+                    ),
+                    date: CynologySources.published("2025"),
+                    container: ReferenceContainer.journal(
+                        title: "PLOS One",
+                        volume: "20",
+                        issue: "9",
+                        pages: "e0330257"
+                    ),
+                    doi: "10.1371/journal.pone.0330257",
+                    kind: .article,
+                    channel: .peer_reviewed,
+                    tags: .cynology(
+                        .canine_behavior,
+                        .temperament
+                    )
+                )
+
+            case .asher2020:
+                return CynologySources.entry(
+                    title: "Teenage dogs? Evidence for adolescent-phase conflict behaviour and an association between attachment to humans and pubertal timing in the domestic dog",
+                    location: CynologySources.doi_location(
+                        "10.1098/rsbl.2020.0097"
+                    ),
+                    authors: CynologySources.authors(
+                        "Lucy Asher, Gary C. W. England, Rebecca Sommerville, Naomi D. Harvey"
+                    ),
+                    date: CynologySources.published("2020"),
+                    container: ReferenceContainer.journal(
+                        title: "Biology Letters",
+                        volume: "16",
+                        issue: "5",
+                        pages: "20200097"
+                    ),
+                    doi: "10.1098/rsbl.2020.0097",
+                    kind: .article,
+                    channel: .peer_reviewed,
+                    tags: .cynology(
+                        .canine_behavior,
+                        .human_dog_relationship,
+                        .problem_behavior
                     )
                 )
             }

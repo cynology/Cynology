@@ -27,6 +27,10 @@ public extension CynologySources {
 
         // MARK: - ClinicalBehavior
 
+        /// Thomas M. Achenbach et al. (1987). Child/adolescent behavioral and emotional problems: Implications of cross-informant correlations for situational specificity
+        case achenbach1987
+        /// Katherine H. Anderson et al. (2022). Case Distribution, Sources, and Breeds of Dogs Presenting to a Veterinary Behavior Clinic in the United States from 1997 to 2017
+        case anderson2022
         /// Ocean Marie Babington (2019). Addressing Canine Separation Anxiety Using Systematic Desensitization and Counter-Conditioning
         case babington2019
         /// Maria Toscano Batista et al. (2026). Predictors of Fear and Anxiety in Companion Dogs: The Role of Caregiver-Related Variables
@@ -37,32 +41,54 @@ public extension CynologySources {
         case blackwell2013
         /// Peter L. Borchelt et al. (1982). Diagnosis and Treatment of Separation-Related Behavior Problems in Dogs
         case borchelt1982
+        /// Avshalom Caspi et al. (2014). The p Factor: One General Psychopathology Factor in the Structure of Psychiatric Disorders?
+        case caspi2014
+        /// Nicole Cottam et al. (2008). Comparison of Remote Versus In-Person Behavioral Consultation for Treatment of Canine Separation Anxiety
+        case cottam2008
+        /// Luciana S. de Assis et al. (2020). Developing Diagnostic Frameworks in Veterinary Behavioral Medicine: Disambiguating Separation Related Problems in Dogs
+        case deassis2020
+        /// N H Dodman et al. (2010). A canine chromosome 7 locus confers compulsive disorder susceptibility
+        case dodman2010
+        /// Jaume Fatjó et al. (2020). Making the Case for Multi-Axis Assessment of Behavioural Problems
+        case fatjo2020
         /// Gerrard Flannigan et al. (2001). Risk Factors and Behaviors Associated with Separation Anxiety in Dogs
         case flannigan2001
         /// Marcy Hammerle et al. (2015). 2015 AAHA Canine and Feline Behavior Management Guidelines
         case hammerle2015
         /// Meghan E. Herron et al. (2008). Retrospective Evaluation of the Effects of Diazepam in Dogs with Anxiety-Related Behavior Problems
         case herron2008
+        /// Thomas Insel et al. (2010). Research Domain Criteria (RDoC): Toward a New Classification Framework for Research on Mental Disorders
+        case insel2010
         /// Youngwook Jung et al. (2026). Associations Between Canine Temperament and Salivary Concentrations of Cortisol and Serotonin
         case jung2026
         /// C.A. Kolkmeyer et al. (2024). From "Husky" to "Bulldog"– behavioural correlates between castration and breed groups in the domestic dog (Canis lupus familiaris)
         case kolkmeyer2024
+        /// Lisanna Lamb et al. (2018). Development and Application of the Lincoln Adherence Instrument Record for Assessing Client Adherence to Advice in Dog Behavior Consultations and Success
+        case lamb2018
         /// Rita Lenkei et al. (2021). Separation-Related Behavior of Dogs Shows Association with Their Reactions to Everyday Situations That May Elicit Frustration or Fear
         case lenkei2021
         /// Chiara Mariti et al. (2018). Effects of Petting Before a Brief Separation from the Owner on Dog Behavior and Physiology: A Pilot Study
         case mariti2018
+        /// Daniel S Mills (2003). Medical paradigms for the study of problem behaviour: a critical review
+        case mills2003
+        /// Karen L. Overall (2000). Natural animal models of human psychiatric conditions: assessment of mechanism and validity
+        case overall2000
         /// Karen L. Overall (2013). Manual of Clinical Behavioral Medicine for Dogs and Cats
         case overall2013
         /// Ionel Papuc et al. (2013). The Behavioral Therapy for Separation Anxiety in Dog
         case papuc2013
         /// Valli Parthasarathy et al. (2006). Relationship Between Attachment to Owners and Separation Anxiety in Pet Dogs (Canis lupus familiaris)
         case parthasarathy2006
+        /// Lauren Powell et al. (2021). Owner Personality, Owner-Dog Attachment, and Canine Demographics Influence Treatment Outcomes in Canine Behavioral Medicine Cases
+        case powell2021
         /// Stefanie Riemer (2020). Effectiveness of Treatments for Firework Fears in Dogs
         case riemer2020
         /// Milla Salonen et al. (2021). Reliability and Validity of a Dog Personality and Unwanted Behavior Survey
         case salonen2021
         /// Milla Salonen et al. (2022). Personality Traits Associate with Behavioral Problems in Pet Dogs
         case salonen2022
+        /// G. Sheppard et al. (2003). Construct Models in Veterinary Behavioural Medicine: Lessons from the Human Experience
+        case sheppard2003
         /// Barbara L. Sherman (2008). Separation Anxiety in Dogs
         case sherman2008
         /// Jennifer Silbermann et al. (2023). Factors Influencing Isolation Behavior of Dogs: A Holder-Based Questionnaire and Behavioral and Saliva Cortisol Responses during Separation
@@ -73,10 +99,14 @@ public extension CynologySources {
         case takeuchi2000
         /// Katriina Tiira et al. (2015). Early Life Experiences and Exercise Associate with Canine Anxieties
         case tiira2015
+        /// Katriina Tiira et al. (2016). Prevalence, comorbidity, and behavioral variation in canine anxiety
+        case tiira2016
         /// Himara Van Haevermaet et al. (2026). Reactive and Risky: The Behavioural Structuring of 'Dog Reactive Dogs'
         case vanhaevermaet2026
         /// Ineke R. van Herwijnen et al. (2024). Firework Aversion in Cats and Dogs as Reported by Dutch Animal Owners
         case vanherwijnen2024
+        /// Jerome C. Wakefield (1992). The concept of mental disorder: On the boundary between biological facts and social values
+        case wakefield1992
 
         // MARK: - AggressionRisk
 
@@ -94,8 +124,12 @@ public extension CynologySources {
         case howell2026
         /// Yuying Hsu et al. (2010). Factors Associated with Aggressive Responses in Pet Dogs
         case hsu2010
+        /// Jacquelyn A. Jacobs et al. (2018). Defining and Clarifying the Terms Canine Possessive Aggression and Resource Guarding: A Study of Expert Opinion
+        case jacobs2018
         /// KNMvD (2019). Wat vindt de KNMvD van bijtende honden?
         case knmvd2019
+        /// Andrew U. Luescher et al. (2008). Canine Aggression Toward Familiar People: A New Look at an Old Problem
+        case luescher2008
         /// Salla Mikkola et al. (2021). Aggressive Behaviour Is Affected by Demographic, Environmental and Behavioural Factors in Purebred Dogs
         case mikkola2021
         /// Marina Morgan et al. (2007). Dog Bites
@@ -123,6 +157,8 @@ public extension CynologySources {
 
         // MARK: - Impulsivity
 
+        /// Barbara Csibra et al. (2022). Evaluating ADHD Assessment for Dogs: A Replication Study
+        case csibra2022
         /// Sini Sulkama et al. (2021). Canine Hyperactivity, Impulsivity, and Inattention Share Similar Demographic Risk Factors and Behavioural Comorbidities with Human ADHD
         case sulkama2021
         /// Sini Sulkama et al. (2022). Aggressiveness, ADHD-like Behaviour, and Environment Influence Repetitive Behaviour in Dogs
@@ -136,6 +172,8 @@ public extension CynologySources {
         case dorey2012
         /// Beatrice Giannone et al. (2019). Training Effects on Dog Behavior
         case giannone2019
+        /// Miranda Hitchcock et al. (2024). Factors associated with behavioral euthanasia in pet dogs
+        case hitchcock2024
         /// Jennifer Y. Kwan et al. (2013). Owner Attachment and Problem Behaviors Related to Relinquishment and Training Techniques of Dogs
         case kwan2013
         /// Lindsay R. Mehrkam et al. (2020). Functional Analysis and Operant Treatment of Food Guarding in a Pet Dog
@@ -148,10 +186,18 @@ public extension CynologySources {
         case powell2022
         /// Tom Rowland et al. (2025). Educational Apps and Dog Behavioural Problem Prevention: Associations Between the Zigzag Dog-Training App and Behavioural Problems
         case rowland2025a
+        /// Milla Salonen et al. (2020). Prevalence, comorbidity, and breed differences in canine anxiety in 13,700 Finnish pet dogs
+        case salonen2020
+        /// Danielle Stephens-Lewis et al. (2024). Understanding Canine ‘Reactivity’: Species-Specific Behaviour or Human Inconvenience?
+        case stephenslewis2024
         /// Joanne A. M. van der Borg et al. (1991). Behavioural Testing of Dogs in Animal Shelters to Predict Problem Behaviour
         case vanderborg1991
         /// Deborah L. Wells et al. (2000). Prevalence of Behaviour Problems Reported by Owners of Dogs Purchased from an Animal Rescue Shelter
         case wells2000
+        /// Beverley M. Wilson et al. (2024). Problem Behaviours and Relinquishment: Challenges Faced by Clinical Animal Behaviourists When Assessing Fear and Frustration
+        case wilson2024
+        /// Yan Yu et al. (2021). Mortality Resulting from Undesirable Behaviours in Dogs Aged Three Years and under Attending Primary-Care Veterinary Practices in Australia
+        case yu2021
 
         // MARK: - RecentProblemBehavior
 
@@ -174,6 +220,8 @@ public extension CynologySources {
 
         /// Tomàs Camps et al. (2019). A Review of Medical Conditions and Behavioral Problems in Dogs and Cats
         case camps2019
+        /// Ana Luisa Lopes Fagundes et al. (2018). Noise Sensitivities in Dogs: An Exploration of Signs in Dogs with and without Musculoskeletal Pain Using Qualitative Content Analysis
+        case fagundes2018
         /// Daniel S. Mills (2020). Pain and Problem Behavior in Cats and Dogs
         case mills2020
         /// Daniel S. Mills et al. (2024). Behavior Problems Associated with Pain and Paresthesia
@@ -1955,6 +2003,612 @@ public extension CynologySources {
                         .anxiety,
                         .play,
                         .welfare
+                    )
+                )
+
+            case .tiira2016:
+                return CynologySources.entry(
+                    title: "Prevalence, comorbidity, and behavioral variation in canine anxiety",
+                    location: CynologySources.doi_location(
+                        "10.1016/j.jveb.2016.06.008"
+                    ),
+                    authors: CynologySources.authors(
+                        "Katriina Tiira, Sini Sulkama, Hannes Lohi"
+                    ),
+                    date: CynologySources.published("2016"),
+                    container: ReferenceContainer.journal(
+                        title: "Journal of Veterinary Behavior",
+                        volume: "16",
+                        pages: "36-44"
+                    ),
+                    doi: "10.1016/j.jveb.2016.06.008",
+                    kind: .article,
+                    channel: .peer_reviewed,
+                    tags: .cynology(
+                        .clinical_behavior,
+                        .anxiety,
+                        .noise_sensitivity
+                    )
+                )
+
+            case .mills2003:
+                return CynologySources.entry(
+                    title: "Medical paradigms for the study of problem behaviour: a critical review",
+                    location: CynologySources.doi_location(
+                        "10.1016/s0168-1591(02)00286-1"
+                    ),
+                    authors: CynologySources.authors(
+                        "Daniel S Mills"
+                    ),
+                    date: CynologySources.published("2003"),
+                    container: ReferenceContainer.journal(
+                        title: "Applied Animal Behaviour Science",
+                        volume: "81",
+                        issue: "3",
+                        pages: "265-277"
+                    ),
+                    doi: "10.1016/s0168-1591(02)00286-1",
+                    kind: .article,
+                    channel: .peer_reviewed,
+                    tags: .cynology(
+                        .clinical_behavior,
+                        .problem_behavior,
+                        .methodology
+                    )
+                )
+
+            case .overall2000:
+                return CynologySources.entry(
+                    title: "Natural animal models of human psychiatric conditions: assessment of mechanism and validity",
+                    location: CynologySources.doi_location(
+                        "10.1016/s0278-5846(00)00104-4"
+                    ),
+                    authors: CynologySources.authors(
+                        "Karen L. Overall"
+                    ),
+                    date: CynologySources.published("2000"),
+                    container: ReferenceContainer.journal(
+                        title: "Progress in Neuro-Psychopharmacology and Biological Psychiatry",
+                        volume: "24",
+                        issue: "5",
+                        pages: "727-776"
+                    ),
+                    doi: "10.1016/s0278-5846(00)00104-4",
+                    kind: .article,
+                    channel: .peer_reviewed,
+                    tags: .cynology(
+                        .clinical_behavior,
+                        .problem_behavior,
+                        .anxiety
+                    )
+                )
+
+            case .sheppard2003:
+                return CynologySources.entry(
+                    title: "Construct Models in Veterinary Behavioural Medicine: Lessons from the Human Experience",
+                    location: CynologySources.doi_location(
+                        "10.1023/a:1023372822712"
+                    ),
+                    authors: CynologySources.authors(
+                        "G. Sheppard, D.S. Mills"
+                    ),
+                    date: CynologySources.published("2003"),
+                    container: ReferenceContainer.journal(
+                        title: "Veterinary Research Communications",
+                        volume: "27",
+                        issue: "3",
+                        pages: "175-191"
+                    ),
+                    doi: "10.1023/a:1023372822712",
+                    kind: .article,
+                    channel: .peer_reviewed,
+                    tags: .cynology(
+                        .clinical_behavior,
+                        .methodology
+                    )
+                )
+
+            case .wakefield1992:
+                return CynologySources.entry(
+                    title: "The concept of mental disorder: On the boundary between biological facts and social values",
+                    location: CynologySources.doi_location(
+                        "10.1037/0003-066x.47.3.373"
+                    ),
+                    authors: CynologySources.authors(
+                        "Jerome C. Wakefield"
+                    ),
+                    date: CynologySources.published("1992"),
+                    container: ReferenceContainer.journal(
+                        title: "American Psychologist",
+                        volume: "47",
+                        issue: "3",
+                        pages: "373-388"
+                    ),
+                    doi: "10.1037/0003-066x.47.3.373",
+                    kind: .article,
+                    channel: .peer_reviewed,
+                    tags: .cynology(
+                        .clinical_behavior,
+                        .methodology
+                    )
+                )
+
+            case .achenbach1987:
+                return CynologySources.entry(
+                    title: "Child/adolescent behavioral and emotional problems: Implications of cross-informant correlations for situational specificity",
+                    location: CynologySources.doi_location(
+                        "10.1037/0033-2909.101.2.213"
+                    ),
+                    authors: CynologySources.authors(
+                        "Thomas M. Achenbach, Stephanie H. McConaughy, Catherine T. Howell"
+                    ),
+                    date: CynologySources.published("1987"),
+                    container: ReferenceContainer.journal(
+                        title: "Psychological Bulletin",
+                        volume: "101",
+                        issue: "2",
+                        pages: "213-232"
+                    ),
+                    doi: "10.1037/0033-2909.101.2.213",
+                    kind: .article,
+                    channel: .peer_reviewed,
+                    tags: .cynology(
+                        .clinical_behavior,
+                        .assessment,
+                        .methodology
+                    )
+                )
+
+            case .dodman2010:
+                return CynologySources.entry(
+                    title: "A canine chromosome 7 locus confers compulsive disorder susceptibility",
+                    location: CynologySources.doi_location(
+                        "10.1038/mp.2009.111"
+                    ),
+                    authors: CynologySources.authors(
+                        "N H Dodman, E K Karlsson, A Moon-Fanelli, M Galdzicka, M Perloski, L Shuster, K Lindblad-Toh, E I Ginns"
+                    ),
+                    date: CynologySources.published("2010"),
+                    container: ReferenceContainer.journal(
+                        title: "Molecular Psychiatry",
+                        volume: "15",
+                        issue: "1",
+                        pages: "8-10"
+                    ),
+                    doi: "10.1038/mp.2009.111",
+                    kind: .article,
+                    channel: .peer_reviewed,
+                    tags: .cynology(
+                        .clinical_behavior,
+                        .stereotypy
+                    )
+                )
+
+            case .cottam2008:
+                return CynologySources.entry(
+                    title: "Comparison of Remote Versus In-Person Behavioral Consultation for Treatment of Canine Separation Anxiety",
+                    location: CynologySources.doi_location(
+                        "10.1080/10888700701729148"
+                    ),
+                    authors: CynologySources.authors(
+                        "Nicole Cottam, Nicholas H. Dodman, Alice A. Moon-Fanelli, Gary J. Patronek"
+                    ),
+                    date: CynologySources.published("2008"),
+                    container: ReferenceContainer.journal(
+                        title: "Journal of Applied Animal Welfare Science",
+                        volume: "11",
+                        issue: "1",
+                        pages: "28-41"
+                    ),
+                    doi: "10.1080/10888700701729148",
+                    kind: .article,
+                    channel: .peer_reviewed,
+                    tags: .cynology(
+                        .clinical_behavior,
+                        .separation_distress,
+                        .behavior_modification
+                    )
+                )
+
+            case .insel2010:
+                return CynologySources.entry(
+                    title: "Research Domain Criteria (RDoC): Toward a New Classification Framework for Research on Mental Disorders",
+                    location: CynologySources.doi_location(
+                        "10.1176/appi.ajp.2010.09091379"
+                    ),
+                    authors: CynologySources.authors(
+                        "Thomas Insel, Bruce Cuthbert, Marjorie Garvey, Robert Heinssen, Daniel S. Pine, Kevin Quinn, Charles Sanislow, Philip Wang"
+                    ),
+                    date: CynologySources.published("2010"),
+                    container: ReferenceContainer.journal(
+                        title: "American Journal of Psychiatry",
+                        volume: "167",
+                        issue: "7",
+                        pages: "748-751"
+                    ),
+                    doi: "10.1176/appi.ajp.2010.09091379",
+                    kind: .article,
+                    channel: .peer_reviewed,
+                    tags: .cynology(
+                        .clinical_behavior,
+                        .methodology
+                    )
+                )
+
+            case .caspi2014:
+                return CynologySources.entry(
+                    title: "The p Factor: One General Psychopathology Factor in the Structure of Psychiatric Disorders?",
+                    location: CynologySources.doi_location(
+                        "10.1177/2167702613497473"
+                    ),
+                    authors: CynologySources.authors(
+                        "Avshalom Caspi, Renate M. Houts, Daniel W. Belsky, Sidra J. Goldman-Mellor, HonaLee Harrington, Salomon Israel, Madeline H. Meier, Sandhya Ramrakha, Idan Shalev, Richie Poulton, Terrie E. Moffitt"
+                    ),
+                    date: CynologySources.published("2014"),
+                    container: ReferenceContainer.journal(
+                        title: "Clinical Psychological Science",
+                        volume: "2",
+                        issue: "2",
+                        pages: "119-137"
+                    ),
+                    doi: "10.1177/2167702613497473",
+                    kind: .article,
+                    channel: .peer_reviewed,
+                    tags: .cynology(
+                        .clinical_behavior,
+                        .methodology
+                    )
+                )
+
+            case .lamb2018:
+                return CynologySources.entry(
+                    title: "Development and Application of the Lincoln Adherence Instrument Record for Assessing Client Adherence to Advice in Dog Behavior Consultations and Success",
+                    location: CynologySources.doi_location(
+                        "10.3389/fvets.2018.00037"
+                    ),
+                    authors: CynologySources.authors(
+                        "Lisanna Lamb, Nadja Affenzeller, Lynn Hewison, Kevin James McPeake, Helen Zulch, Daniel S. Mills"
+                    ),
+                    date: CynologySources.published("2018"),
+                    container: ReferenceContainer.journal(
+                        title: "Frontiers in Veterinary Science",
+                        volume: "5",
+                        pages: "37"
+                    ),
+                    doi: "10.3389/fvets.2018.00037",
+                    kind: .article,
+                    channel: .peer_reviewed,
+                    tags: .cynology(
+                        .clinical_behavior,
+                        .behavior_modification,
+                        .human_dog_relationship
+                    )
+                )
+
+            case .deassis2020:
+                return CynologySources.entry(
+                    title: "Developing Diagnostic Frameworks in Veterinary Behavioral Medicine: Disambiguating Separation Related Problems in Dogs",
+                    location: CynologySources.doi_location(
+                        "10.3389/fvets.2019.00499"
+                    ),
+                    authors: CynologySources.authors(
+                        "Luciana S. de Assis, Raquel Matos, Thomas W. Pike, Oliver H. P. Burman, Daniel S. Mills"
+                    ),
+                    date: CynologySources.published("2020"),
+                    container: ReferenceContainer.journal(
+                        title: "Frontiers in Veterinary Science",
+                        volume: "6",
+                        pages: "499"
+                    ),
+                    doi: "10.3389/fvets.2019.00499",
+                    kind: .article,
+                    channel: .peer_reviewed,
+                    tags: .cynology(
+                        .clinical_behavior,
+                        .separation_distress,
+                        .assessment
+                    )
+                )
+
+            case .powell2021:
+                return CynologySources.entry(
+                    title: "Owner Personality, Owner-Dog Attachment, and Canine Demographics Influence Treatment Outcomes in Canine Behavioral Medicine Cases",
+                    location: CynologySources.doi_location(
+                        "10.3389/fvets.2020.630931"
+                    ),
+                    authors: CynologySources.authors(
+                        "Lauren Powell, Darko Stefanovski, Carlo Siracusa, James Serpell"
+                    ),
+                    date: CynologySources.published("2021"),
+                    container: ReferenceContainer.journal(
+                        title: "Frontiers in Veterinary Science",
+                        volume: "7",
+                        pages: "630931"
+                    ),
+                    doi: "10.3389/fvets.2020.630931",
+                    kind: .article,
+                    channel: .peer_reviewed,
+                    tags: .cynology(
+                        .clinical_behavior,
+                        .behavior_modification,
+                        .human_dog_relationship
+                    )
+                )
+
+            case .fatjo2020:
+                return CynologySources.entry(
+                    title: "Making the Case for Multi-Axis Assessment of Behavioural Problems",
+                    location: CynologySources.doi_location(
+                        "10.3390/ani10030383"
+                    ),
+                    authors: CynologySources.authors(
+                        "Jaume Fatjó, Jonathan Bowen"
+                    ),
+                    date: CynologySources.published("2020"),
+                    container: ReferenceContainer.journal(
+                        title: "Animals",
+                        volume: "10",
+                        issue: "3",
+                        pages: "383"
+                    ),
+                    doi: "10.3390/ani10030383",
+                    kind: .article,
+                    channel: .peer_reviewed,
+                    tags: .cynology(
+                        .clinical_behavior,
+                        .assessment,
+                        .problem_behavior
+                    )
+                )
+
+            case .anderson2022:
+                return CynologySources.entry(
+                    title: "Case Distribution, Sources, and Breeds of Dogs Presenting to a Veterinary Behavior Clinic in the United States from 1997 to 2017",
+                    location: CynologySources.doi_location(
+                        "10.3390/ani12050576"
+                    ),
+                    authors: CynologySources.authors(
+                        "Katherine H. Anderson, Yufan Yao, Pamela J. Perry, Julia D. Albright, Katherine A. Houpt"
+                    ),
+                    date: CynologySources.published("2022"),
+                    container: ReferenceContainer.journal(
+                        title: "Animals",
+                        volume: "12",
+                        issue: "5",
+                        pages: "576"
+                    ),
+                    doi: "10.3390/ani12050576",
+                    kind: .article,
+                    channel: .peer_reviewed,
+                    tags: .cynology(
+                        .clinical_behavior,
+                        .problem_behavior
+                    )
+                )
+
+            case .luescher2008:
+                return CynologySources.entry(
+                    title: "Canine Aggression Toward Familiar People: A New Look at an Old Problem",
+                    location: CynologySources.doi_location(
+                        "10.1016/j.cvsm.2008.04.008"
+                    ),
+                    authors: CynologySources.authors(
+                        "Andrew U. Luescher, Ilana R. Reisner"
+                    ),
+                    date: CynologySources.published("2008"),
+                    container: ReferenceContainer.journal(
+                        title: "Veterinary Clinics of North America: Small Animal Practice",
+                        volume: "38",
+                        issue: "5",
+                        pages: "1107-1130"
+                    ),
+                    doi: "10.1016/j.cvsm.2008.04.008",
+                    kind: .article,
+                    channel: .peer_reviewed,
+                    tags: .cynology(
+                        .aggression,
+                        .clinical_behavior
+                    )
+                )
+
+            case .jacobs2018:
+                return CynologySources.entry(
+                    title: "Defining and Clarifying the Terms Canine Possessive Aggression and Resource Guarding: A Study of Expert Opinion",
+                    location: CynologySources.doi_location(
+                        "10.3389/fvets.2018.00115"
+                    ),
+                    authors: CynologySources.authors(
+                        "Jacquelyn A. Jacobs, Jason B. Coe, Tina M. Widowski, David L. Pearl, Lee Niel"
+                    ),
+                    date: CynologySources.published("2018"),
+                    container: ReferenceContainer.journal(
+                        title: "Frontiers in Veterinary Science",
+                        volume: "5",
+                        pages: "115"
+                    ),
+                    doi: "10.3389/fvets.2018.00115",
+                    kind: .article,
+                    channel: .peer_reviewed,
+                    tags: .cynology(
+                        .aggression,
+                        .clinical_behavior,
+                        .methodology
+                    )
+                )
+
+            case .csibra2022:
+                return CynologySources.entry(
+                    title: "Evaluating ADHD Assessment for Dogs: A Replication Study",
+                    location: CynologySources.doi_location(
+                        "10.3390/ani12070807"
+                    ),
+                    authors: CynologySources.authors(
+                        "Barbara Csibra, Nóra Bunford, Márta Gácsi"
+                    ),
+                    date: CynologySources.published("2022"),
+                    container: ReferenceContainer.journal(
+                        title: "Animals",
+                        volume: "12",
+                        issue: "7",
+                        pages: "807"
+                    ),
+                    doi: "10.3390/ani12070807",
+                    kind: .article,
+                    channel: .peer_reviewed,
+                    tags: .cynology(
+                        .impulsivity,
+                        .assessment
+                    )
+                )
+
+            case .salonen2020:
+                return CynologySources.entry(
+                    title: "Prevalence, comorbidity, and breed differences in canine anxiety in 13,700 Finnish pet dogs",
+                    location: CynologySources.doi_location(
+                        "10.1038/s41598-020-59837-z"
+                    ),
+                    authors: CynologySources.authors(
+                        "Milla Salonen, Sini Sulkama, Salla Mikkola, Jenni Puurunen, Emma Hakanen, Katriina Tiira, César Araujo, Hannes Lohi"
+                    ),
+                    date: CynologySources.published("2020"),
+                    container: ReferenceContainer.journal(
+                        title: "Scientific Reports",
+                        volume: "10",
+                        issue: "1",
+                        pages: "2962"
+                    ),
+                    doi: "10.1038/s41598-020-59837-z",
+                    kind: .article,
+                    channel: .peer_reviewed,
+                    tags: .cynology(
+                        .problem_behavior,
+                        .anxiety,
+                        .noise_sensitivity
+                    )
+                )
+
+            case .stephenslewis2024:
+                return CynologySources.entry(
+                    title: "Understanding Canine ‘Reactivity’: Species-Specific Behaviour or Human Inconvenience?",
+                    location: CynologySources.doi_location(
+                        "10.1080/10888705.2022.2147007"
+                    ),
+                    authors: CynologySources.authors(
+                        "Danielle Stephens-Lewis, Amber Johnson, Nia Turley, Rebecca Naydorf-Hannis, Laura Scurlock-Evans, Kimberley Caroline Schenke"
+                    ),
+                    date: CynologySources.published("2024"),
+                    container: ReferenceContainer.journal(
+                        title: "Journal of Applied Animal Welfare Science",
+                        volume: "27",
+                        issue: "3",
+                        pages: "546-560"
+                    ),
+                    doi: "10.1080/10888705.2022.2147007",
+                    kind: .article,
+                    channel: .peer_reviewed,
+                    tags: .cynology(
+                        .problem_behavior,
+                        .reactivity
+                    )
+                )
+
+            case .hitchcock2024:
+                return CynologySources.entry(
+                    title: "Factors associated with behavioral euthanasia in pet dogs",
+                    location: CynologySources.doi_location(
+                        "10.3389/fvets.2024.1387076"
+                    ),
+                    authors: CynologySources.authors(
+                        "Miranda Hitchcock, Miranda K. Workman, Adeline P. Guthrie, Audrey Ruple, Erica N. Feuerbacher"
+                    ),
+                    date: CynologySources.published("2024"),
+                    container: ReferenceContainer.journal(
+                        title: "Frontiers in Veterinary Science",
+                        volume: "11",
+                        pages: "1387076"
+                    ),
+                    doi: "10.3389/fvets.2024.1387076",
+                    kind: .article,
+                    channel: .peer_reviewed,
+                    tags: .cynology(
+                        .problem_behavior,
+                        .aggression,
+                        .welfare
+                    )
+                )
+
+            case .yu2021:
+                return CynologySources.entry(
+                    title: "Mortality Resulting from Undesirable Behaviours in Dogs Aged Three Years and under Attending Primary-Care Veterinary Practices in Australia",
+                    location: CynologySources.doi_location(
+                        "10.3390/ani11020493"
+                    ),
+                    authors: CynologySources.authors(
+                        "Yan Yu, Bethany Wilson, Sophie Masters, Diane van Rooy, Paul D. McGreevy"
+                    ),
+                    date: CynologySources.published("2021"),
+                    container: ReferenceContainer.journal(
+                        title: "Animals",
+                        volume: "11",
+                        issue: "2",
+                        pages: "493"
+                    ),
+                    doi: "10.3390/ani11020493",
+                    kind: .article,
+                    channel: .peer_reviewed,
+                    tags: .cynology(
+                        .problem_behavior,
+                        .welfare
+                    )
+                )
+
+            case .wilson2024:
+                return CynologySources.entry(
+                    title: "Problem Behaviours and Relinquishment: Challenges Faced by Clinical Animal Behaviourists When Assessing Fear and Frustration",
+                    location: CynologySources.doi_location(
+                        "10.3390/ani14182718"
+                    ),
+                    authors: CynologySources.authors(
+                        "Beverley M. Wilson, Carl D. Soulsbury, Daniel S. Mills"
+                    ),
+                    date: CynologySources.published("2024"),
+                    container: ReferenceContainer.journal(
+                        title: "Animals",
+                        volume: "14",
+                        issue: "18",
+                        pages: "2718"
+                    ),
+                    doi: "10.3390/ani14182718",
+                    kind: .article,
+                    channel: .peer_reviewed,
+                    tags: .cynology(
+                        .problem_behavior,
+                        .affective_state,
+                        .clinical_behavior
+                    )
+                )
+
+            case .fagundes2018:
+                return CynologySources.entry(
+                    title: "Noise Sensitivities in Dogs: An Exploration of Signs in Dogs with and without Musculoskeletal Pain Using Qualitative Content Analysis",
+                    location: CynologySources.doi_location(
+                        "10.3389/fvets.2018.00017"
+                    ),
+                    authors: CynologySources.authors(
+                        "Ana Luisa Lopes Fagundes, Lynn Hewison, Kevin J. McPeake, Helen Zulch, Daniel Simon Mills"
+                    ),
+                    date: CynologySources.published("2018"),
+                    container: ReferenceContainer.journal(
+                        title: "Frontiers in Veterinary Science",
+                        volume: "5",
+                        pages: "17"
+                    ),
+                    doi: "10.3389/fvets.2018.00017",
+                    kind: .article,
+                    channel: .peer_reviewed,
+                    tags: .cynology(
+                        .pain_medical,
+                        .noise_sensitivity
                     )
                 )
             }

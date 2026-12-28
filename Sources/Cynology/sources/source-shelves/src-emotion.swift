@@ -37,8 +37,12 @@ public extension CynologySources {
 
         // MARK: - AffectiveStateFoundations
 
+        /// Michael Browning et al. (2015). Anxious individuals have difficulty learning the causal statistics of aversive environments
+        case browning2015
         /// Michael S. Fanselow (1994). Neural Organization of the Defensive Behavior System Responsible for Fear
         case fanselow1994
+        /// Dan W. Grupe et al. (2013). Uncertainty and anticipation in anxiety: an integrated neurobiological and psychological perspective
+        case grupe2013
         /// Emma J. Harding et al. (2004). Animal Behaviour: Cognitive Bias and Affective State
         case harding2004
         /// Joseph E. LeDoux (2000). Emotion Circuits in the Brain
@@ -51,6 +55,8 @@ public extension CynologySources {
         case mendl2010
         /// Michael Mendl et al. (2020). Animal Affect and Decision-Making
         case mendl2020
+        /// Dean Mobbs et al. (2007). When Fear Is Near: Threat Imminence Elicits Prefrontal-Periaqueductal Gray Shifts in Humans
+        case mobbs2007
         /// Hanneke C. M. Niermann et al. (2017). Individual Differences in Defensive Stress-Responses: The Potential Relevance for Psychopathology
         case niermann2017
         /// Jaak Panksepp (1998). Affective Neuroscience: The Foundations of Human and Animal Emotions
@@ -91,6 +97,8 @@ public extension CynologySources {
         case brucks2017
         /// Leo P. Crespi (1942). Quantitative Variation of Incentive and Performance in the White Rat
         case crespi1942
+        /// Edward L. Deci et al. (1999). A meta-analytic review of experiments examining the effects of extrinsic rewards on intrinsic motivation
+        case deci1999
         /// Marina Victoria Dzik et al. (2024). What if the Reward Is Not as Yummy? Study of the Effects of Successive Negative Contrast in Domestic Dogs in Two Different Tasks
         case dzik2024
         /// Joseph M. Galea et al. (2015). The Dissociable Effects of Punishment and Reward on Motor Learning
@@ -1229,6 +1237,108 @@ public extension CynologySources {
                         .assessment,
                         .physiology,
                         .prediction_error
+                    )
+                )
+
+            case .browning2015:
+                return CynologySources.entry(
+                    title: "Anxious individuals have difficulty learning the causal statistics of aversive environments",
+                    location: CynologySources.doi_location(
+                        "10.1038/nn.3961"
+                    ),
+                    authors: CynologySources.authors(
+                        "Michael Browning, Timothy E Behrens, Gerhard Jocham, Jill X O'Reilly, Sonia J Bishop"
+                    ),
+                    date: CynologySources.published("2015"),
+                    container: ReferenceContainer.journal(
+                        title: "Nature Neuroscience",
+                        volume: "18",
+                        issue: "4",
+                        pages: "590-596"
+                    ),
+                    doi: "10.1038/nn.3961",
+                    kind: .article,
+                    channel: .peer_reviewed,
+                    tags: .cynology(
+                        .anxiety,
+                        .predictability_and_control,
+                        .affective_state
+                    )
+                )
+
+            case .grupe2013:
+                return CynologySources.entry(
+                    title: "Uncertainty and anticipation in anxiety: an integrated neurobiological and psychological perspective",
+                    location: CynologySources.doi_location(
+                        "10.1038/nrn3524"
+                    ),
+                    authors: CynologySources.authors(
+                        "Dan W. Grupe, Jack B. Nitschke"
+                    ),
+                    date: CynologySources.published("2013"),
+                    container: ReferenceContainer.journal(
+                        title: "Nature Reviews Neuroscience",
+                        volume: "14",
+                        issue: "7",
+                        pages: "488-501"
+                    ),
+                    doi: "10.1038/nrn3524",
+                    kind: .article,
+                    channel: .peer_reviewed,
+                    tags: .cynology(
+                        .anxiety,
+                        .predictability_and_control,
+                        .affective_state
+                    )
+                )
+
+            case .mobbs2007:
+                return CynologySources.entry(
+                    title: "When Fear Is Near: Threat Imminence Elicits Prefrontal-Periaqueductal Gray Shifts in Humans",
+                    location: CynologySources.doi_location(
+                        "10.1126/science.1144298"
+                    ),
+                    authors: CynologySources.authors(
+                        "Dean Mobbs, Predrag Petrovic, Jennifer L. Marchant, Demis Hassabis, Nikolaus Weiskopf, Ben Seymour, Raymond J. Dolan, Christopher D. Frith"
+                    ),
+                    date: CynologySources.published("2007"),
+                    container: ReferenceContainer.journal(
+                        title: "Science",
+                        volume: "317",
+                        issue: "5841",
+                        pages: "1079-1083"
+                    ),
+                    doi: "10.1126/science.1144298",
+                    kind: .article,
+                    channel: .peer_reviewed,
+                    tags: .cynology(
+                        .affective_state,
+                        .anxiety
+                    )
+                )
+
+            case .deci1999:
+                return CynologySources.entry(
+                    title: "A meta-analytic review of experiments examining the effects of extrinsic rewards on intrinsic motivation",
+                    location: CynologySources.doi_location(
+                        "10.1037/0033-2909.125.6.627"
+                    ),
+                    authors: CynologySources.authors(
+                        "Edward L. Deci, Richard Koestner, Richard M. Ryan"
+                    ),
+                    date: CynologySources.published("1999"),
+                    container: ReferenceContainer.journal(
+                        title: "Psychological Bulletin",
+                        volume: "125",
+                        issue: "6",
+                        pages: "627-668"
+                    ),
+                    doi: "10.1037/0033-2909.125.6.627",
+                    kind: .article,
+                    channel: .peer_reviewed,
+                    tags: .cynology(
+                        .motivation,
+                        .reinforcement
                     )
                 )
             }
