@@ -76,6 +76,10 @@ public extension CynologySources {
         case essler2016
         /// Nicola J. Rooney et al. (2000). A Comparison of Dog–Dog and Dog–Human Play Behaviour
         case rooney2000
+        /// Per Jensen et al. (2026). Play Interactions Improve the Dog–Owner Relationship
+        case jensen2026
+        /// Sergio M. Pellis & Vivien C. Pellis (1996). On Knowing It’s Only Play: The Role of Play Signals in Play Fighting
+        case pellis1996
         /// Nicola J. Rooney et al. (2001). Do Dogs Respond to Play Signals Given by Humans?
         case rooney2001
         /// Nicola J. Rooney et al. (2002). An Experimental Study of the Effects of Play upon the Dog–Human Relationship
@@ -1435,6 +1439,48 @@ public extension CynologySources {
                         .communication,
                         .canine_body_language,
                         .canine_behavior
+                    )
+                )
+
+            case .jensen2026:
+                return CynologySources.entry(
+                    title: "Play Interactions Improve the Dog–Owner Relationship",
+                    location: CynologySources.doi_location(
+                        "10.1098/rsos.252294"
+                    ),
+                    authors: CynologySources.authors(
+                        "Per Jensen, Caisa Persson-Werme, Lina S. V. Roth"
+                    ),
+                    date: CynologySources.published(
+                        "2026"
+                    ),
+                    doi: "10.1098/rsos.252294",
+                    kind: .article,
+                    channel: .peer_reviewed,
+                    tags: .cynology(
+                        .play,
+                        .affective_state
+                    )
+                )
+
+            case .pellis1996:
+                return CynologySources.entry(
+                    title: "On Knowing It’s Only Play: The Role of Play Signals in Play Fighting",
+                    location: CynologySources.doi_location(
+                        "10.1016/1359-1789(95)00016-x"
+                    ),
+                    authors: CynologySources.authors(
+                        "Sergio M. Pellis, Vivien C. Pellis"
+                    ),
+                    date: CynologySources.published(
+                        "1996"
+                    ),
+                    doi: "10.1016/1359-1789(95)00016-x",
+                    kind: .article,
+                    channel: .peer_reviewed,
+                    tags: .cynology(
+                        .play,
+                        .affective_state
                     )
                 )
 
