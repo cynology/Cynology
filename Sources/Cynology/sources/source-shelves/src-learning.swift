@@ -134,6 +134,8 @@ public extension CynologySources {
         case aylward2019
         /// James L. McGaugh (2005). Emotional Arousal and Enhanced Amygdala Activity: New Evidence for the Old Perseveration-Consolidation Hypothesis
         case mcgaugh2005
+        /// James G. Terhune (1970). On the Proportionality between the Probability of Not-Running and the Punishment Effect of Being Forced to Run
+        case terhune1970
         /// Morrie Baum (1970). Extinction of Avoidance Responding through Response Prevention (Flooding)
         case baum1970
         /// Michelle G. Craske et al. (2008). Optimizing Inhibitory Learning during Exposure Therapy
@@ -375,6 +377,31 @@ public extension CynologySources {
                         .learning_theory,
                         .prediction_error,
                         .anxiety
+                    )
+                )
+
+            case .terhune1970:
+                return CynologySources.entry(
+                    title: "On the Proportionality between the Probability of Not-Running and the Punishment Effect of Being Forced to Run",
+                    location: CynologySources.doi_location(
+                        "10.1016/0023-9690(70)90080-9"
+                    ),
+                    authors: CynologySources.authors(
+                        "James G. Terhune, David Premack"
+                    ),
+                    date: CynologySources.published("1970-05"),
+                    container: ReferenceContainer.journal(
+                        title: "Learning and Motivation",
+                        volume: "1",
+                        issue: "2",
+                        pages: "141-149"
+                    ),
+                    doi: "10.1016/0023-9690(70)90080-9",
+                    kind: .article,
+                    channel: .peer_reviewed,
+                    tags: .cynology(
+                        .learning_theory,
+                        .motivation
                     )
                 )
 

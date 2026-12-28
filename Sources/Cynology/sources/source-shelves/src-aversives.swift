@@ -91,6 +91,14 @@ public extension CynologySources {
         case lines2013
         /// Sylvia Masson et al. (2018). Electronic Training Devices: Discussion on the Pros and Cons of Their Use in Dogs as a Basis for the Position Statement of the European Society of Veterinary Clinical Ethology
         case masson2018
+        /// Sylvia Masson et al. (2018). Electronic Training Devices: European Society of Veterinary Clinical Ethology (ESVCE) Position Statement
+        case esvce2018
+        /// D. H. Lloyd et al. (1982). Epidermal Structure and Surface Topography of Canine Skin
+        case lloyd1982
+        /// J. Bhandal et al. (2012). Histomorphometric Analysis and Regional Variations of Full Thickness Skin Grafts in Dogs
+        case bhandal2012
+        /// Z. Ya-Xian et al. (1999). Number of Cell Layers of the Stratum Corneum in Normal Skin: Relationship to the Anatomical Location on the Body, Age, Sex and Physical Parameters
+        case yaxian1999
         /// Richard H. Polsky (1994). Electronic Shock Collars: Are They Worth the Risks?
         case polsky1994
         /// Rijksoverheid (2014). Besluit houders van dieren
@@ -808,6 +816,104 @@ public extension CynologySources {
                         .stress,
                         .welfare,
                         .aversives
+                    )
+                )
+
+            case .esvce2018:
+                return CynologySources.entry(
+                    title: "Electronic Training Devices: European Society of Veterinary Clinical Ethology (ESVCE) Position Statement",
+                    location: CynologySources.doi_location(
+                        "10.4454/db.v4i2.80"
+                    ),
+                    authors: CynologySources.authors(
+                        "Sylvia Masson, Angelo Gazzano, Esther Schalke, Silvia de la Vega"
+                    ),
+                    date: CynologySources.published("2018"),
+                    container: ReferenceContainer.journal(
+                        title: "Dog Behavior",
+                        volume: "4",
+                        issue: "2",
+                        pages: "33-40"
+                    ),
+                    doi: "10.4454/db.v4i2.80",
+                    kind: .position_statement,
+                    channel: .professional,
+                    tags: .cynology(
+                        .electronic_training_devices,
+                        .aversives,
+                        .welfare
+                    )
+                )
+
+            case .lloyd1982:
+                return CynologySources.entry(
+                    title: "Epidermal Structure and Surface Topography of Canine Skin",
+                    location: CynologySources.doi_location(
+                        "10.1016/s0034-5288(18)32367-1"
+                    ),
+                    authors: CynologySources.authors(
+                        "D. H. Lloyd, G. Garthwaite"
+                    ),
+                    date: CynologySources.published("1982-07"),
+                    container: ReferenceContainer.journal(
+                        title: "Research in Veterinary Science",
+                        volume: "33",
+                        issue: "1",
+                        pages: "99-104"
+                    ),
+                    doi: "10.1016/s0034-5288(18)32367-1",
+                    kind: .article,
+                    channel: .peer_reviewed,
+                    tags: .cynology(
+                        .physiology
+                    )
+                )
+
+            case .bhandal2012:
+                return CynologySources.entry(
+                    title: "Histomorphometric Analysis and Regional Variations of Full Thickness Skin Grafts in Dogs",
+                    location: CynologySources.doi_location(
+                        "10.1111/j.1532-950x.2012.00987.x"
+                    ),
+                    authors: CynologySources.authors(
+                        "J. Bhandal, I. M. Langohr, D. A. Degner, Y. Xie, B. J. Stanley, R. Walshaw"
+                    ),
+                    date: CynologySources.published("2012-05"),
+                    container: ReferenceContainer.journal(
+                        title: "Veterinary Surgery",
+                        volume: "41",
+                        issue: "4",
+                        pages: "448-454"
+                    ),
+                    doi: "10.1111/j.1532-950x.2012.00987.x",
+                    kind: .article,
+                    channel: .peer_reviewed,
+                    tags: .cynology(
+                        .physiology
+                    )
+                )
+
+            case .yaxian1999:
+                return CynologySources.entry(
+                    title: "Number of Cell Layers of the Stratum Corneum in Normal Skin: Relationship to the Anatomical Location on the Body, Age, Sex and Physical Parameters",
+                    location: CynologySources.doi_location(
+                        "10.1007/s004030050453"
+                    ),
+                    authors: CynologySources.authors(
+                        "Z. Ya-Xian, T. Suetake, H. Tagami"
+                    ),
+                    date: CynologySources.published("1999-10"),
+                    container: ReferenceContainer.journal(
+                        title: "Archives of Dermatological Research",
+                        volume: "291",
+                        issue: "10",
+                        pages: "555-559"
+                    ),
+                    doi: "10.1007/s004030050453",
+                    kind: .article,
+                    channel: .peer_reviewed,
+                    tags: .cynology(
+                        .physiology
                     )
                 )
 
