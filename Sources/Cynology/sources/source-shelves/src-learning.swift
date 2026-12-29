@@ -134,6 +134,12 @@ public extension CynologySources {
         case aylward2019
         /// James L. McGaugh (2005). Emotional Arousal and Enhanced Amygdala Activity: New Evidence for the Old Perseveration-Consolidation Hypothesis
         case mcgaugh2005
+        /// Alan Baron & Mark Galizio (2006). The Distinction between Positive and Negative Reinforcement: Use with Care
+        case baron2006
+        /// John A. Nevin et al. (1983). The Analysis of Behavioral Momentum
+        case nevin1983
+        /// J. E. R. Staddon & D. T. Cerutti (2003). Operant Conditioning
+        case staddon2003
         /// James G. Terhune (1970). On the Proportionality between the Probability of Not-Running and the Punishment Effect of Being Forced to Run
         case terhune1970
         /// Morrie Baum (1970). Extinction of Avoidance Responding through Response Prevention (Flooding)
@@ -402,6 +408,81 @@ public extension CynologySources {
                     tags: .cynology(
                         .learning_theory,
                         .motivation
+                    )
+                )
+
+            case .baron2006:
+                return CynologySources.entry(
+                    title: "The Distinction between Positive and Negative Reinforcement: Use with Care",
+                    location: CynologySources.doi_location(
+                        "10.1007/bf03392127"
+                    ),
+                    authors: CynologySources.authors(
+                        "Alan Baron, Mark Galizio"
+                    ),
+                    date: CynologySources.published("2006-04"),
+                    container: ReferenceContainer.journal(
+                        title: "The Behavior Analyst",
+                        volume: "29",
+                        issue: "1",
+                        pages: "141-151"
+                    ),
+                    doi: "10.1007/bf03392127",
+                    kind: .article,
+                    channel: .peer_reviewed,
+                    tags: .cynology(
+                        .learning_theory,
+                        .reinforcement
+                    )
+                )
+
+            case .nevin1983:
+                return CynologySources.entry(
+                    title: "The Analysis of Behavioral Momentum",
+                    location: CynologySources.doi_location(
+                        "10.1901/jeab.1983.39-49"
+                    ),
+                    authors: CynologySources.authors(
+                        "John A. Nevin, Charlotte Mandell, Jean R. Atak"
+                    ),
+                    date: CynologySources.published("1983-01"),
+                    container: ReferenceContainer.journal(
+                        title: "Journal of the Experimental Analysis of Behavior",
+                        volume: "39",
+                        issue: "1",
+                        pages: "49-59"
+                    ),
+                    doi: "10.1901/jeab.1983.39-49",
+                    kind: .article,
+                    channel: .peer_reviewed,
+                    tags: .cynology(
+                        .learning_theory,
+                        .reinforcement
+                    )
+                )
+
+            case .staddon2003:
+                return CynologySources.entry(
+                    title: "Operant Conditioning",
+                    location: CynologySources.doi_location(
+                        "10.1146/annurev.psych.54.101601.145124"
+                    ),
+                    authors: CynologySources.authors(
+                        "J. E. R. Staddon, D. T. Cerutti"
+                    ),
+                    date: CynologySources.published("2003-02"),
+                    container: ReferenceContainer.journal(
+                        title: "Annual Review of Psychology",
+                        volume: "54",
+                        issue: "1",
+                        pages: "115-144"
+                    ),
+                    doi: "10.1146/annurev.psych.54.101601.145124",
+                    kind: .article,
+                    channel: .peer_reviewed,
+                    tags: .cynology(
+                        .learning_theory,
+                        .reinforcement
                     )
                 )
 

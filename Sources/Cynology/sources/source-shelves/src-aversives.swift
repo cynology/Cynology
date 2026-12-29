@@ -91,8 +91,10 @@ public extension CynologySources {
         case lines2013
         /// Sylvia Masson et al. (2018). Electronic Training Devices: Discussion on the Pros and Cons of Their Use in Dogs as a Basis for the Position Statement of the European Society of Veterinary Clinical Ethology
         case masson2018
+        /// Will Bangura (2025). A Critical Evaluation of Johnson and Wynne's (2024) Methodology in Comparison of the Efficacy and Welfare of Different Training Methods in Stopping Chasing Behavior in Dogs
+        case bangura2025
         /// Sylvia Masson et al. (2018). Electronic Training Devices: European Society of Veterinary Clinical Ethology (ESVCE) Position Statement
-        case esvce2018
+        case masson2018c
         /// D. H. Lloyd et al. (1982). Epidermal Structure and Surface Topography of Canine Skin
         case lloyd1982
         /// J. Bhandal et al. (2012). Histomorphometric Analysis and Regional Variations of Full Thickness Skin Grafts in Dogs
@@ -671,6 +673,13 @@ public extension CynologySources {
                     doi: "10.3390/ani14182632",
                     kind: .article,
                     channel: .peer_reviewed,
+                    relations: [
+                        ReferenceRelation.retraction(
+                            location: CynologySources.doi_location(
+                                "10.3390/ani16244008"
+                            )
+                        )
+                    ],
                     tags: .cynology(
                         .electronic_training_devices,
                         .aversives,
@@ -823,7 +832,7 @@ public extension CynologySources {
                     )
                 )
 
-            case .esvce2018:
+            case .masson2018c:
                 return CynologySources.entry(
                     title: "Electronic Training Devices: European Society of Veterinary Clinical Ethology (ESVCE) Position Statement",
                     location: CynologySources.doi_location(
@@ -967,6 +976,26 @@ public extension CynologySources {
                     channel: .peer_reviewed,
                     tags: .cynology(
                         .physiology
+                    )
+                )
+
+            case .bangura2025:
+                return CynologySources.entry(
+                    title: "A Critical Evaluation of Johnson and Wynne's (2024) Methodology in Comparison of the Efficacy and Welfare of Different Training Methods in Stopping Chasing Behavior in Dogs",
+                    location: CynologySources.doi_location(
+                        "10.31234/osf.io/exbh9_v1"
+                    ),
+                    authors: CynologySources.authors(
+                        "Will Bangura"
+                    ),
+                    date: CynologySources.published("2025-02-25"),
+                    doi: "10.31234/osf.io/exbh9_v1",
+                    kind: .preprint,
+                    channel: .preprint,
+                    tags: .cynology(
+                        .electronic_training_devices,
+                        .aversives,
+                        .training_methods
                     )
                 )
 

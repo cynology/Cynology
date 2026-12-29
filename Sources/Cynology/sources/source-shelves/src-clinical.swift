@@ -41,6 +41,10 @@ public extension CynologySources {
         case blackwell2013
         /// Peter L. Borchelt et al. (1982). Diagnosis and Treatment of Separation-Related Behavior Problems in Dogs
         case borchelt1982
+        /// E. Blackwell et al. (2006). Controlled Trial of Behavioural Therapy for Separation-Related Disorders in Dogs
+        case blackwell2006
+        /// Paul Mundell et al. (2020). An Automated Behavior-Shaping Intervention Reduces Signs of Separation Anxiety-Related Distress in a Mixed-Breed Dog
+        case mundell2020
         /// Avshalom Caspi et al. (2014). The p Factor: One General Psychopathology Factor in the Structure of Psychiatric Disorders?
         case caspi2014
         /// Nicole Cottam et al. (2008). Comparison of Remote Versus In-Person Behavioral Consultation for Treatment of Canine Separation Anxiety
@@ -406,6 +410,55 @@ public extension CynologySources {
                         .clinical_behavior,
                         .anxiety,
                         .noise_sensitivity
+                    )
+                )
+
+            case .blackwell2006:
+                return CynologySources.entry(
+                    title: "Controlled Trial of Behavioural Therapy for Separation-Related Disorders in Dogs",
+                    location: CynologySources.doi_location(
+                        "10.1136/vr.158.16.551"
+                    ),
+                    authors: CynologySources.authors(
+                        "E. Blackwell, R. A. Casey, J. W. S. Bradshaw"
+                    ),
+                    date: CynologySources.published("2006-04"),
+                    container: ReferenceContainer.journal(
+                        title: "Veterinary Record",
+                        volume: "158",
+                        issue: "16",
+                        pages: "551-554"
+                    ),
+                    doi: "10.1136/vr.158.16.551",
+                    kind: .article,
+                    channel: .peer_reviewed,
+                    tags: .cynology(
+                        .separation_distress,
+                        .behavior_modification
+                    )
+                )
+
+            case .mundell2020:
+                return CynologySources.entry(
+                    title: "An Automated Behavior-Shaping Intervention Reduces Signs of Separation Anxiety-Related Distress in a Mixed-Breed Dog",
+                    location: CynologySources.doi_location(
+                        "10.1016/j.jveb.2020.04.006"
+                    ),
+                    authors: CynologySources.authors(
+                        "Paul Mundell, Sophie Liu, Noémie A. Guérin, Jeannine M. Berger"
+                    ),
+                    date: CynologySources.published("2020-05"),
+                    container: ReferenceContainer.journal(
+                        title: "Journal of Veterinary Behavior",
+                        volume: "37",
+                        pages: "71-75"
+                    ),
+                    doi: "10.1016/j.jveb.2020.04.006",
+                    kind: .article,
+                    channel: .peer_reviewed,
+                    tags: .cynology(
+                        .separation_distress,
+                        .behavior_modification
                     )
                 )
 
