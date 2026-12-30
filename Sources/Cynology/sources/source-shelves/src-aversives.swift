@@ -113,6 +113,12 @@ public extension CynologySources {
         case nicander1998
         /// Alessandra Bergadano et al. (2006). Quantitative Assessment of Nociceptive Processes in Conscious Dogs by Use of the Nociceptive Withdrawal Reflex
         case bergadano2006
+        /// Bernard Tursky & Peter D. Watson (1964). Controlled Physical and Subjective Intensities of Electric Shock
+        case tursky1964
+        /// Bernard Tursky (1974). Physical, Physiological, and Psychological Factors That Affect Pain Reaction to Electric Shock
+        case tursky1974
+        /// Gary B. Rollman & Georgina Harris (1987). The Detectability, Discriminability, and Perceived Magnitude of Painful Electrical Shock
+        case rollman1987
         /// Z. Ya-Xian et al. (1999). Number of Cell Layers of the Stratum Corneum in Normal Skin: Relationship to the Anatomical Location on the Body, Age, Sex and Physical Parameters
         case yaxian1999
         /// Richard Polsky (2000). Can Aggression in Dogs Be Elicited Through the Use of Electronic Pet Containment Systems?
@@ -1078,6 +1084,81 @@ public extension CynologySources {
                     channel: .peer_reviewed,
                     tags: .cynology(
                         .physiology
+                    )
+                )
+
+            case .tursky1964:
+                return CynologySources.entry(
+                    title: "Controlled Physical and Subjective Intensities of Electric Shock",
+                    location: CynologySources.doi_location(
+                        "10.1111/j.1469-8986.1964.tb03230.x"
+                    ),
+                    authors: CynologySources.authors(
+                        "Bernard Tursky, Peter D. Watson"
+                    ),
+                    date: CynologySources.published("1964-10"),
+                    container: ReferenceContainer.journal(
+                        title: "Psychophysiology",
+                        volume: "1",
+                        issue: "2",
+                        pages: "151-162"
+                    ),
+                    doi: "10.1111/j.1469-8986.1964.tb03230.x",
+                    kind: .article,
+                    channel: .peer_reviewed,
+                    tags: .cynology(
+                        .methodology,
+                        .technical
+                    )
+                )
+
+            case .tursky1974:
+                return CynologySources.entry(
+                    title: "Physical, Physiological, and Psychological Factors That Affect Pain Reaction to Electric Shock",
+                    location: CynologySources.doi_location(
+                        "10.1111/j.1469-8986.1974.tb00830.x"
+                    ),
+                    authors: CynologySources.authors(
+                        "Bernard Tursky"
+                    ),
+                    date: CynologySources.published("1974-03"),
+                    container: ReferenceContainer.journal(
+                        title: "Psychophysiology",
+                        volume: "11",
+                        issue: "2",
+                        pages: "95-112"
+                    ),
+                    doi: "10.1111/j.1469-8986.1974.tb00830.x",
+                    kind: .article,
+                    channel: .peer_reviewed,
+                    tags: .cynology(
+                        .physiology,
+                        .aversives
+                    )
+                )
+
+            case .rollman1987:
+                return CynologySources.entry(
+                    title: "The Detectability, Discriminability, and Perceived Magnitude of Painful Electrical Shock",
+                    location: CynologySources.doi_location(
+                        "10.3758/bf03203077"
+                    ),
+                    authors: CynologySources.authors(
+                        "Gary B. Rollman, Georgina Harris"
+                    ),
+                    date: CynologySources.published("1987-05"),
+                    container: ReferenceContainer.journal(
+                        title: "Perception & Psychophysics",
+                        volume: "42",
+                        issue: "3",
+                        pages: "257-268"
+                    ),
+                    doi: "10.3758/bf03203077",
+                    kind: .article,
+                    channel: .peer_reviewed,
+                    tags: .cynology(
+                        .physiology,
+                        .methodology
                     )
                 )
 
