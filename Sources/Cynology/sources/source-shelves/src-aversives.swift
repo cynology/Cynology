@@ -99,6 +99,20 @@ public extension CynologySources {
         case lloyd1982
         /// J. Bhandal et al. (2012). Histomorphometric Analysis and Regional Variations of Full Thickness Skin Grafts in Dogs
         case bhandal2012
+        /// Sirin Theerawatanasirikul et al. (2012). Histologic Morphology and Involucrin, Filaggrin, and Keratin Expression in Normal Canine Skin from Dogs of Different Breeds and Coat Types
+        case theerawatanasirikul2012
+        /// D. A. Lintzeri et al. (2022). Epidermal Thickness in Healthy Humans: A Systematic Review and Meta-Analysis
+        case lintzeri2022
+        /// Yuina Abe & Matsuhiko Nishizawa (2021). Electrical Aspects of Skin as a Pathway to Engineering Skin Devices
+        case abe2021
+        /// J. L. Vargas Luna et al. (2015). Dynamic Impedance Model of the Skin-Electrode Interface for Transcutaneous Electrical Stimulation
+        case vargasluna2015
+        /// Dylan Rowe & Mariam Rowe (2024). Characterising Skin Electrical Impedance Using Tape Stripping Methods: A Bioelectrical Study of a Porcine Model
+        case rowe2024
+        /// I. Nicander et al. (1998). Electrical Impedance and Other Physical Parameters as Related to Lipid Content of Human Stratum Corneum
+        case nicander1998
+        /// Alessandra Bergadano et al. (2006). Quantitative Assessment of Nociceptive Processes in Conscious Dogs by Use of the Nociceptive Withdrawal Reflex
+        case bergadano2006
         /// Z. Ya-Xian et al. (1999). Number of Cell Layers of the Stratum Corneum in Normal Skin: Relationship to the Anatomical Location on the Body, Age, Sex and Physical Parameters
         case yaxian1999
         /// Richard Polsky (2000). Can Aggression in Dogs Be Elicited Through the Use of Electronic Pet Containment Systems?
@@ -875,6 +889,191 @@ public extension CynologySources {
                         pages: "99-104"
                     ),
                     doi: "10.1016/s0034-5288(18)32367-1",
+                    kind: .article,
+                    channel: .peer_reviewed,
+                    tags: .cynology(
+                        .physiology
+                    )
+                )
+
+            case .theerawatanasirikul2012:
+                return CynologySources.entry(
+                    title: "Histologic Morphology and Involucrin, Filaggrin, and Keratin Expression in Normal Canine Skin from Dogs of Different Breeds and Coat Types",
+                    location: CynologySources.doi_location(
+                        "10.4142/jvs.2012.13.2.163"
+                    ),
+                    authors: CynologySources.authors(
+                        "Sirin Theerawatanasirikul, Gunnaporn Suriyaphol, Roongroje Thanawongnuwech, Achariya Sailasuta"
+                    ),
+                    date: CynologySources.published("2012"),
+                    container: ReferenceContainer.journal(
+                        title: "Journal of Veterinary Science",
+                        volume: "13",
+                        issue: "2",
+                        pages: "163-170"
+                    ),
+                    doi: "10.4142/jvs.2012.13.2.163",
+                    kind: .article,
+                    channel: .peer_reviewed,
+                    tags: .cynology(
+                        .physiology
+                    )
+                )
+
+            case .lintzeri2022:
+                return CynologySources.entry(
+                    title: "Epidermal Thickness in Healthy Humans: A Systematic Review and Meta-Analysis",
+                    location: CynologySources.doi_location(
+                        "10.1111/jdv.18123"
+                    ),
+                    authors: CynologySources.authors(
+                        "D. A. Lintzeri, N. Karimian, U. Blume-Peytavi, J. Kottner"
+                    ),
+                    date: CynologySources.published("2022-04-13"),
+                    container: ReferenceContainer.journal(
+                        title: "Journal of the European Academy of Dermatology and Venereology",
+                        volume: "36",
+                        issue: "8",
+                        pages: "1191-1200"
+                    ),
+                    doi: "10.1111/jdv.18123",
+                    kind: .article,
+                    channel: .peer_reviewed,
+                    tags: .cynology(
+                        .physiology
+                    )
+                )
+
+            case .abe2021:
+                return CynologySources.entry(
+                    title: "Electrical Aspects of Skin as a Pathway to Engineering Skin Devices",
+                    location: CynologySources.doi_location(
+                        "10.1063/5.0064529"
+                    ),
+                    authors: CynologySources.authors(
+                        "Yuina Abe, Matsuhiko Nishizawa"
+                    ),
+                    date: CynologySources.published("2021-11-18"),
+                    container: ReferenceContainer.journal(
+                        title: "APL Bioengineering",
+                        volume: "5",
+                        issue: "4",
+                        pages: "041509"
+                    ),
+                    doi: "10.1063/5.0064529",
+                    kind: .article,
+                    channel: .peer_reviewed,
+                    tags: .cynology(
+                        .physiology
+                    )
+                )
+
+            case .vargasluna2015:
+                return CynologySources.entry(
+                    title: "Dynamic Impedance Model of the Skin-Electrode Interface for Transcutaneous Electrical Stimulation",
+                    location: CynologySources.doi_location(
+                        "10.1371/journal.pone.0125609"
+                    ),
+                    authors: CynologySources.authors(
+                        [
+                            CynologySources.author(
+                                given: "José Luis",
+                                family: "Vargas Luna"
+                            ),
+                            CynologySources.author(
+                                given: "Matthias",
+                                family: "Krenn"
+                            ),
+                            CynologySources.author(
+                                given: "Jorge Armando",
+                                family: "Cortés Ramírez"
+                            ),
+                            CynologySources.author(
+                                given: "Winfried",
+                                family: "Mayr"
+                            )
+                        ]
+                    ),
+                    date: CynologySources.published("2015-05-05"),
+                    container: ReferenceContainer.journal(
+                        title: "PLOS ONE",
+                        volume: "10",
+                        issue: "5",
+                        pages: "e0125609"
+                    ),
+                    doi: "10.1371/journal.pone.0125609",
+                    kind: .article,
+                    channel: .peer_reviewed,
+                    tags: .cynology(
+                        .physiology
+                    )
+                )
+
+            case .rowe2024:
+                return CynologySources.entry(
+                    title: "Characterising Skin Electrical Impedance Using Tape Stripping Methods: A Bioelectrical Study of a Porcine Model",
+                    location: CynologySources.doi_location(
+                        "10.7759/cureus.66566"
+                    ),
+                    authors: CynologySources.authors(
+                        "Dylan Rowe, Mariam Rowe"
+                    ),
+                    date: CynologySources.published("2024-08-10"),
+                    container: ReferenceContainer.journal(
+                        title: "Cureus",
+                        volume: "16",
+                        issue: "8",
+                        pages: "e66566"
+                    ),
+                    doi: "10.7759/cureus.66566",
+                    kind: .article,
+                    channel: .peer_reviewed,
+                    tags: .cynology(
+                        .physiology
+                    )
+                )
+
+            case .nicander1998:
+                return CynologySources.entry(
+                    title: "Electrical Impedance and Other Physical Parameters as Related to Lipid Content of Human Stratum Corneum",
+                    location: CynologySources.doi_location(
+                        "10.1111/j.1600-0846.1998.tb00113.x"
+                    ),
+                    authors: CynologySources.authors(
+                        "I. Nicander, L. Norlen, U. Brockstedt, B. Lundh Rozell, B. Forslind, S. Ollmar"
+                    ),
+                    date: CynologySources.published("1998-11"),
+                    container: ReferenceContainer.journal(
+                        title: "Skin Research and Technology",
+                        volume: "4",
+                        issue: "4",
+                        pages: "213-221"
+                    ),
+                    doi: "10.1111/j.1600-0846.1998.tb00113.x",
+                    kind: .article,
+                    channel: .peer_reviewed,
+                    tags: .cynology(
+                        .physiology
+                    )
+                )
+
+            case .bergadano2006:
+                return CynologySources.entry(
+                    title: "Quantitative Assessment of Nociceptive Processes in Conscious Dogs by Use of the Nociceptive Withdrawal Reflex",
+                    location: CynologySources.doi_location(
+                        "10.2460/ajvr.67.5.882"
+                    ),
+                    authors: CynologySources.authors(
+                        "Alessandra Bergadano, Ole K. Andersen, Lars Arendt-Nielsen, Urs Schatzmann, Claudia Spadavecchia"
+                    ),
+                    date: CynologySources.published("2006-05"),
+                    container: ReferenceContainer.journal(
+                        title: "American Journal of Veterinary Research",
+                        volume: "67",
+                        issue: "5",
+                        pages: "882-889"
+                    ),
+                    doi: "10.2460/ajvr.67.5.882",
                     kind: .article,
                     channel: .peer_reviewed,
                     tags: .cynology(
