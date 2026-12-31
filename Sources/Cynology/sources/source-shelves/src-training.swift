@@ -73,6 +73,12 @@ public extension CynologySources {
 
         /// Marlaina Moix (2024). The History of Dog Training and Its Importance to Modern Day Training Techniques
         case moix2024
+        /// Jessica B. Greenebaum (2010). Training Dogs and Training Humans: Symbolic Interaction and Dog Training
+        case greenebaum2010
+        /// Shelby K. Vandergraff (2017). The Effects of Reward-Based Training on the Behavioral Assessment of the Domestic Dog
+        case vandergraff2017
+        /// Fabia Febbraro et al. (2017). Neuronal substrates underlying stress resilience and susceptibility in rats
+        case febbraro2017
         /// Konrad Most (2014). Training Dogs: A Manual
         case most2014
 
@@ -830,6 +836,73 @@ public extension CynologySources {
                     tags: .cynology(
                         .training_methods,
                         .human_dog_relationship
+                    )
+                )
+
+            case .greenebaum2010:
+                return CynologySources.entry(
+                    title: "Training Dogs and Training Humans: Symbolic Interaction and Dog Training",
+                    location: CynologySources.doi_location(
+                        "10.2752/175303710X12682332909936"
+                    ),
+                    authors: CynologySources.authors(
+                        "Jessica B. Greenebaum"
+                    ),
+                    date: CynologySources.published("2010-06"),
+                    container: ReferenceContainer.journal(
+                        title: "Anthrozoös",
+                        volume: "23",
+                        issue: "2",
+                        pages: "129-141"
+                    ),
+                    doi: "10.2752/175303710X12682332909936",
+                    kind: .article,
+                    channel: .peer_reviewed,
+                    tags: .cynology(
+                        .training_methods,
+                        .human_dog_relationship
+                    )
+                )
+
+            case .vandergraff2017:
+                return CynologySources.entry(
+                    title: "The Effects of Reward-Based Training on the Behavioral Assessment of the Domestic Dog",
+                    location: CynologySources.web_location(
+                        "https://digitalcommons.murraystate.edu/etd/71"
+                    ),
+                    authors: CynologySources.authors(
+                        "Shelby K. Vandergraff"
+                    ),
+                    date: CynologySources.published("2017"),
+                    kind: .thesis,
+                    channel: .scholarly,
+                    tags: .cynology(
+                        .training_methods,
+                        .reinforcement
+                    )
+                )
+
+            case .febbraro2017:
+                return CynologySources.entry(
+                    title: "Neuronal substrates underlying stress resilience and susceptibility in rats",
+                    location: CynologySources.doi_location(
+                        "10.1371/journal.pone.0179434"
+                    ),
+                    authors: CynologySources.authors(
+                        "Fabia Febbraro, Katrine Svenningsen, Thao Phuong Tran, Ove Wiborg"
+                    ),
+                    date: CynologySources.published("2017-06-16"),
+                    container: ReferenceContainer.journal(
+                        title: "PLOS ONE",
+                        volume: "12",
+                        issue: "6",
+                        pages: "e0179434"
+                    ),
+                    doi: "10.1371/journal.pone.0179434",
+                    kind: .article,
+                    channel: .peer_reviewed,
+                    tags: .cynology(
+                        .physiology
                     )
                 )
             }
