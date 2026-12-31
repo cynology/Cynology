@@ -57,6 +57,24 @@ public extension CynologySources {
         case fraser2008
         /// Naomi Harvey et al. (2019). Could Greater Time Spent Displaying Waking Inactivity in the Home Environment Be a Marker for a Depression-Like State in the Domestic Dog?
         case harvey2019
+        /// Suzanne Hetts et al. (1992). Influence of housing conditions on beagle behaviour
+        case hetts1992
+        /// Elin Märta Fredrika Spangenberg et al. (2006). Outdoor housing of laboratory dogs: Effects on activity, behaviour and physiology
+        case spangenberg2006
+        /// G. Diesel et al. (2010). Risk factors for tail injuries in dogs in Great Britain
+        case diesel2010
+        /// Tabyta Tamara Sabchuk et al. (2012). Digestibility and behavior of dogs housed in kennels or metabolic cages
+        case sabchuk2012
+        /// Simona Normando et al. (2014). Effects of space allowance on the behaviour of long-term housed shelter dogs
+        case normando2014
+        /// Emma K Grigg et al. (2017). Evaluating pair versus solitary housing in kennelled domestic dogs (Canis familiaris) using behaviour and hair cortisol: a pilot study
+        case grigg2017
+        /// E.C. Jongman et al. (2018). The effects of kennel size and exercise on the behaviour and stress physiology of individually-housed greyhounds
+        case jongman2018
+        /// Naomi D. Harvey et al. (2022). Impact of Changes in Time Left Alone on Separation-Related Behaviour in UK Pet Dogs
+        case harvey2022
+        /// Luigi Sacchettino et al. (2023). Puppies Raised during the COVID-19 Lockdown Showed Fearful and Aggressive Behaviors in Adulthood: An Italian Survey
+        case sacchettino2023
         /// C. J. Hewson et al. (2007). Assessing Quality of Life in Companion and Kennelled Dogs: A Critical Review
         case hewson2007
         /// Rachel L. Hunt et al. (2022). Effects of Environmental Enrichment on Dog Behaviour: Pilot Study
@@ -1098,6 +1116,235 @@ public extension CynologySources {
                         .welfare,
                         .affective_state,
                         .canine_behavior
+                    )
+                )
+
+            case .hetts1992:
+                return CynologySources.entry(
+                    title: "Influence of housing conditions on beagle behaviour",
+                    location: CynologySources.doi_location(
+                        "10.1016/s0168-1591(05)80063-2"
+                    ),
+                    authors: CynologySources.authors(
+                        "Suzanne Hetts, J. Derrell Clark, Janet P. Calpin, Cheryl E. Arnold, Jill M. Mateo"
+                    ),
+                    date: CynologySources.published("1992-07"),
+                    container: ReferenceContainer.journal(
+                        title: "Applied Animal Behaviour Science",
+                        volume: "34",
+                        issue: "1-2",
+                        pages: "137-155"
+                    ),
+                    doi: "10.1016/s0168-1591(05)80063-2",
+                    kind: .article,
+                    channel: .peer_reviewed,
+                    tags: .cynology(
+                        .welfare,
+                        .canine_behavior,
+                        .socialization
+                    )
+                )
+
+            case .spangenberg2006:
+                return CynologySources.entry(
+                    title: "Outdoor housing of laboratory dogs: Effects on activity, behaviour and physiology",
+                    location: CynologySources.doi_location(
+                        "10.1016/j.applanim.2005.09.004"
+                    ),
+                    authors: CynologySources.authors(
+                        "Elin Märta Fredrika Spangenberg, Lars Björklund, Kristina Dahlborn"
+                    ),
+                    date: CynologySources.published("2006-07"),
+                    container: ReferenceContainer.journal(
+                        title: "Applied Animal Behaviour Science",
+                        volume: "98",
+                        issue: "3-4",
+                        pages: "260-276"
+                    ),
+                    doi: "10.1016/j.applanim.2005.09.004",
+                    kind: .article,
+                    channel: .peer_reviewed,
+                    tags: .cynology(
+                        .welfare,
+                        .exercise,
+                        .physiology
+                    )
+                )
+
+            case .diesel2010:
+                return CynologySources.entry(
+                    title: "Risk factors for tail injuries in dogs in Great Britain",
+                    location: CynologySources.doi_location(
+                        "10.1136/vr.b4880"
+                    ),
+                    authors: CynologySources.authors(
+                        "G. Diesel, D. Pfeiffer, S. Crispin, D. Brodbelt"
+                    ),
+                    date: CynologySources.published("2010-06"),
+                    container: ReferenceContainer.journal(
+                        title: "Veterinary Record",
+                        volume: "166",
+                        issue: "26",
+                        pages: "812-817"
+                    ),
+                    doi: "10.1136/vr.b4880",
+                    kind: .article,
+                    channel: .peer_reviewed,
+                    tags: .cynology(
+                        .welfare,
+                        .pain_medical
+                    )
+                )
+
+            case .sabchuk2012:
+                return CynologySources.entry(
+                    title: "Digestibility and behavior of dogs housed in kennels or metabolic cages",
+                    location: CynologySources.doi_location(
+                        "10.1590/s1516-35982012000100018"
+                    ),
+                    authors: CynologySources.authors(
+                        "Tabyta Tamara Sabchuk, Ananda Portella Félix, Juliana Grigoletto Comin, Laís Guimarães Alarça, Simone Gisele de Oliveira, Alex Maiorka"
+                    ),
+                    date: CynologySources.published("2012-01"),
+                    container: ReferenceContainer.journal(
+                        title: "Revista Brasileira de Zootecnia",
+                        volume: "41",
+                        issue: "1",
+                        pages: "118-122"
+                    ),
+                    doi: "10.1590/s1516-35982012000100018",
+                    kind: .article,
+                    channel: .peer_reviewed,
+                    tags: .cynology(
+                        .welfare,
+                        .canine_behavior,
+                        .diet
+                    )
+                )
+
+            case .normando2014:
+                return CynologySources.entry(
+                    title: "Effects of space allowance on the behaviour of long-term housed shelter dogs",
+                    location: CynologySources.doi_location(
+                        "10.1016/j.beproc.2014.01.015"
+                    ),
+                    authors: CynologySources.authors(
+                        "Simona Normando, Barbara Contiero, Giorgio Marchesini, Rebecca Ricci"
+                    ),
+                    date: CynologySources.published("2014-03"),
+                    container: ReferenceContainer.journal(
+                        title: "Behavioural Processes",
+                        volume: "103",
+                        pages: "306-314"
+                    ),
+                    doi: "10.1016/j.beproc.2014.01.015",
+                    kind: .article,
+                    channel: .peer_reviewed,
+                    tags: .cynology(
+                        .welfare,
+                        .canine_behavior
+                    )
+                )
+
+            case .grigg2017:
+                return CynologySources.entry(
+                    title: "Evaluating pair versus solitary housing in kennelled domestic dogs (Canis familiaris) using behaviour and hair cortisol: a pilot study",
+                    location: CynologySources.doi_location(
+                        "10.1136/vetreco-2016-000193"
+                    ),
+                    authors: CynologySources.authors(
+                        "Emma K Grigg, Belle Marie Nibblett, James Q Robinson, Judit E Smits"
+                    ),
+                    date: CynologySources.published("2017-04"),
+                    container: ReferenceContainer.journal(
+                        title: "Veterinary Record Open",
+                        volume: "4",
+                        issue: "1",
+                        pages: "e000193"
+                    ),
+                    doi: "10.1136/vetreco-2016-000193",
+                    kind: .article,
+                    channel: .peer_reviewed,
+                    tags: .cynology(
+                        .welfare,
+                        .stress,
+                        .socialization
+                    )
+                )
+
+            case .jongman2018:
+                return CynologySources.entry(
+                    title: "The effects of kennel size and exercise on the behaviour and stress physiology of individually-housed greyhounds",
+                    location: CynologySources.doi_location(
+                        "10.1016/j.applanim.2017.11.002"
+                    ),
+                    authors: CynologySources.authors(
+                        "E.C. Jongman, K.L. Butler, P.H. Hemsworth"
+                    ),
+                    date: CynologySources.published("2018-02"),
+                    container: ReferenceContainer.journal(
+                        title: "Applied Animal Behaviour Science",
+                        volume: "199",
+                        pages: "29-34"
+                    ),
+                    doi: "10.1016/j.applanim.2017.11.002",
+                    kind: .article,
+                    channel: .peer_reviewed,
+                    tags: .cynology(
+                        .welfare,
+                        .stress,
+                        .exercise
+                    )
+                )
+
+            case .harvey2022:
+                return CynologySources.entry(
+                    title: "Impact of Changes in Time Left Alone on Separation-Related Behaviour in UK Pet Dogs",
+                    location: CynologySources.doi_location(
+                        "10.3390/ani12040482"
+                    ),
+                    authors: CynologySources.authors(
+                        "Naomi D. Harvey, Robert M. Christley, Kassandra Giragosian, Rebecca Mead, Jane K. Murray, Lauren Samet, Melissa M. Upjohn, Rachel A. Casey"
+                    ),
+                    date: CynologySources.published("2022-02-15"),
+                    container: ReferenceContainer.journal(
+                        title: "Animals",
+                        volume: "12",
+                        issue: "4",
+                        pages: "482"
+                    ),
+                    doi: "10.3390/ani12040482",
+                    kind: .article,
+                    channel: .peer_reviewed,
+                    tags: .cynology(
+                        .welfare,
+                        .separation_distress
+                    )
+                )
+
+            case .sacchettino2023:
+                return CynologySources.entry(
+                    title: "Puppies Raised during the COVID-19 Lockdown Showed Fearful and Aggressive Behaviors in Adulthood: An Italian Survey",
+                    location: CynologySources.doi_location(
+                        "10.3390/vetsci10030198"
+                    ),
+                    authors: CynologySources.authors(
+                        "Luigi Sacchettino, Claudia Gatta, Andrea Chirico, Luigi Avallone, Francesco Napolitano, Danila d’Angelo"
+                    ),
+                    date: CynologySources.published("2023-03-05"),
+                    container: ReferenceContainer.journal(
+                        title: "Veterinary Sciences",
+                        volume: "10",
+                        issue: "3",
+                        pages: "198"
+                    ),
+                    doi: "10.3390/vetsci10030198",
+                    kind: .article,
+                    channel: .peer_reviewed,
+                    tags: .cynology(
+                        .problem_behavior,
+                        .socialization,
+                        .welfare
                     )
                 )
             }
