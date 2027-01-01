@@ -93,6 +93,10 @@ public extension CynologySources {
         case masson2018
         /// Will Bangura (2025). A Critical Evaluation of Johnson and Wynne's (2024) Methodology in Comparison of the Efficacy and Welfare of Different Training Methods in Stopping Chasing Behavior in Dogs
         case bangura2025
+        /// Amalia P. M. Bastos et al. (2024). What Evidence Can Validate a Dog Training Method?
+        case bastos2024
+        /// Anamarie C. Johnson et al. (2025). Chasing Solutions: A Response to Bastos et al. (2024)
+        case johnson2025
         /// Sylvia Masson et al. (2018). Electronic Training Devices: European Society of Veterinary Clinical Ethology (ESVCE) Position Statement
         case masson2018c
         /// D. H. Lloyd et al. (1982). Epidermal Structure and Surface Topography of Canine Skin
@@ -1256,6 +1260,56 @@ public extension CynologySources {
                     channel: .peer_reviewed,
                     tags: .cynology(
                         .physiology
+                    )
+                )
+
+            case .bastos2024:
+                return CynologySources.entry(
+                    title: "What Evidence Can Validate a Dog Training Method?",
+                    location: CynologySources.doi_location(
+                        "10.3758/s13420-024-00658-9"
+                    ),
+                    authors: CynologySources.authors(
+                        "Amalia P. M. Bastos, Elizabeth Warren, Christopher Krupenye"
+                    ),
+                    date: CynologySources.published("2024-11-20"),
+                    container: ReferenceContainer.journal(
+                        title: "Learning & Behavior",
+                        volume: "53",
+                        pages: "227-228"
+                    ),
+                    doi: "10.3758/s13420-024-00658-9",
+                    kind: .article,
+                    channel: .peer_reviewed,
+                    tags: .cynology(
+                        .aversives,
+                        .electronic_training_devices,
+                        .training_methods
+                    )
+                )
+
+            case .johnson2025:
+                return CynologySources.entry(
+                    title: "Chasing Solutions: A Response to Bastos et al. (2024)",
+                    location: CynologySources.doi_location(
+                        "10.3758/s13420-025-00672-5"
+                    ),
+                    authors: CynologySources.authors(
+                        "Anamarie C. Johnson, Clive D. L. Wynne"
+                    ),
+                    date: CynologySources.published("2025-04-21"),
+                    container: ReferenceContainer.journal(
+                        title: "Learning & Behavior",
+                        volume: "53",
+                        pages: "229-231"
+                    ),
+                    doi: "10.3758/s13420-025-00672-5",
+                    kind: .article,
+                    channel: .peer_reviewed,
+                    tags: .cynology(
+                        .aversives,
+                        .electronic_training_devices,
+                        .training_methods
                     )
                 )
 
