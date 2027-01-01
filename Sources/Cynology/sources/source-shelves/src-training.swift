@@ -81,6 +81,10 @@ public extension CynologySources {
         case febbraro2017
         /// Konrad Most (2014). Training Dogs: A Manual
         case most2014
+        /// Justyna Włodarczyk (2018). Genealogy of Obedience: Reading North American Dog Training Literature, 1850s–2000s
+        case wlodarczyk2018
+        /// Mary R. Burch et al. (1990). A Toast to Most: Konrad Most, a 1910 Pioneer in Animal Training
+        case burch1990
 
         // MARK: - Books
 
@@ -630,6 +634,50 @@ public extension CynologySources {
                     date: CynologySources.published("2014"),
                     kind: .book,
                     channel: .scholarly,
+                    tags: .cynology(
+                        .training_methods,
+                        .reinforcement
+                    )
+                )
+
+            case .wlodarczyk2018:
+                return CynologySources.entry(
+                    title: "Genealogy of Obedience: Reading North American Dog Training Literature, 1850s–2000s",
+                    location: CynologySources.doi_location(
+                        "10.1163/9789004380295"
+                    ),
+                    authors: CynologySources.authors(
+                        "Justyna Włodarczyk"
+                    ),
+                    date: CynologySources.published("2018"),
+                    doi: "10.1163/9789004380295",
+                    kind: .book,
+                    channel: .scholarly,
+                    tags: .cynology(
+                        .training_methods,
+                        .human_dog_relationship
+                    )
+                )
+
+            case .burch1990:
+                return CynologySources.entry(
+                    title: "A Toast to Most: Konrad Most, a 1910 Pioneer in Animal Training",
+                    location: CynologySources.doi_location(
+                        "10.1901/jaba.1990.23-263"
+                    ),
+                    authors: CynologySources.authors(
+                        "Mary R. Burch, Duane Pickel"
+                    ),
+                    date: CynologySources.published("1990"),
+                    container: ReferenceContainer.journal(
+                        title: "Journal of Applied Behavior Analysis",
+                        volume: "23",
+                        issue: "2",
+                        pages: "263-264"
+                    ),
+                    doi: "10.1901/jaba.1990.23-263",
+                    kind: .article,
+                    channel: .peer_reviewed,
                     tags: .cynology(
                         .training_methods,
                         .reinforcement
