@@ -71,6 +71,20 @@ public extension CynologySources {
         case coleman2000
         /// Jonathan J. Cooper et al. (2013). Studies to Assess the Effect of Pet Training Aids, Specifically Remote Static Pulse Systems, on the Welfare of Domestic Dogs
         case cooper2013
+        /// Claude J. Gaebelein et al. (1977). Blood Pressure and Cardiac Changes During Signalled and Unsignalled Avoidance in Dogs.
+        case gaebelein1977
+        /// Richard A. Galosy et al. (1978). Cardiac Changes to Signalled Shock Avoidance in Dogs.
+        case galosy1978
+        /// Richard A. Galosy et al. (1979). Cardiac Changes During Behavioral Stress in Dogs.
+        case galosy1979
+        /// Nicole Pfaller-Sadovsky et al. (2023). Effects of Contingent and Noncontingent Reinforcement on the Emotional Behavior of Domestic Dogs.
+        case pfallersadovsky2023
+        /// Juliane Stichnoth (2002). Stresserscheinungen beim praxisähnlichen Einsatz von elektrischen Erziehungshalsbändern beim Hund.
+        case stichnoth2002
+        /// Imke Böhm (2009). Vergleich der Stressauswirkungen anhand von Speichelcortisolwerten und der Lerneffekte von drei Ausbildungsmethoden bei Polizeidiensthunden.
+        case bohm2009
+        /// Jonathan J. Cooper et al. (2012). Effect of Pet Training Aids, Specifically Remote Static Pulse Systems, on the Welfare of Domestic Dogs: Field Study of Dogs in Training.
+        case cooper2012
         /// Jonathan J. Cooper et al. (2014). The Welfare Consequences and Efficacy of Training Pet Dogs with Remote Electronic Training Collars in Comparison to Reward Based Training
         case cooper2014
         /// Jonathan J. Cooper et al. (2021). Response: Commentary: Remote Electronic Training Aids; Efficacy at Deterring Predatory Behavior in Dogs and Implications for Training and Policy
@@ -451,6 +465,175 @@ public extension CynologySources {
                     ),
                     kind: .article,
                     channel: .professional,
+                    tags: .cynology(
+                        .electronic_training_devices,
+                        .aversives,
+                        .training_methods,
+                        .welfare
+                    )
+                )
+
+            case .gaebelein1977:
+                return CynologySources.entry(
+                    title: "Blood Pressure and Cardiac Changes During Signalled and Unsignalled Avoidance in Dogs",
+                    location: CynologySources.doi_location(
+                        "10.1016/0031-9384(77)90161-5"
+                    ),
+                    authors: CynologySources.authors(
+                        "Claude J. Gaebelein, Richard A. Galosy, Lawrence Botticelli, James L. Howard, Paul A. Obrist"
+                    ),
+                    date: CynologySources.published("1977-07"),
+                    container: ReferenceContainer.journal(
+                        title: "Physiology & Behavior",
+                        volume: "19",
+                        issue: "1",
+                        pages: "69-74"
+                    ),
+                    doi: "10.1016/0031-9384(77)90161-5",
+                    kind: .article,
+                    channel: .peer_reviewed,
+                    tags: .cynology(
+                        .aversives,
+                        .welfare
+                    )
+                )
+
+            case .galosy1978:
+                return CynologySources.entry(
+                    title: "Cardiac Changes to Signalled Shock Avoidance in Dogs",
+                    location: CynologySources.doi_location(
+                        "10.1016/0031-9384(78)90273-1"
+                    ),
+                    authors: CynologySources.authors(
+                        "Richard A. Galosy, Lewis K. Clarke, Jere H. Mitchell"
+                    ),
+                    date: CynologySources.published("1978-07"),
+                    container: ReferenceContainer.journal(
+                        title: "Physiology & Behavior",
+                        volume: "21",
+                        issue: "1",
+                        pages: "33-38"
+                    ),
+                    doi: "10.1016/0031-9384(78)90273-1",
+                    kind: .article,
+                    channel: .peer_reviewed,
+                    tags: .cynology(
+                        .aversives,
+                        .welfare
+                    )
+                )
+
+            case .galosy1979:
+                return CynologySources.entry(
+                    title: "Cardiac Changes During Behavioral Stress in Dogs",
+                    location: CynologySources.doi_location(
+                        "10.1152/ajpheart.1979.236.5.h750"
+                    ),
+                    authors: CynologySources.authors(
+                        "Richard A. Galosy, Lewis K. Clarke, Jere H. Mitchell"
+                    ),
+                    date: CynologySources.published("1979-05-01"),
+                    container: ReferenceContainer.journal(
+                        title: "American Journal of Physiology-Heart and Circulatory Physiology",
+                        volume: "236",
+                        issue: "5",
+                        pages: "H750-H758"
+                    ),
+                    doi: "10.1152/ajpheart.1979.236.5.h750",
+                    kind: .article,
+                    channel: .peer_reviewed,
+                    tags: .cynology(
+                        .aversives,
+                        .welfare
+                    )
+                )
+
+            case .pfallersadovsky2023:
+                return CynologySources.entry(
+                    title: "Effects of Contingent and Noncontingent Reinforcement on the Emotional Behavior of Domestic Dogs (Canis familiaris)",
+                    location: CynologySources.doi_location(
+                        "10.1016/j.jveb.2023.07.002"
+                    ),
+                    authors: CynologySources.authors(
+                        "Nicole Pfaller-Sadovsky, Gareth Arnott, Julian Cifuentes, Lucia G. Medina, Julian C. Velasquez, David Zamora, Karen Duarte, Daniela Mayorga, Camilo Hurtado-Parrado"
+                    ),
+                    date: CynologySources.published("2023-07-26"),
+                    container: ReferenceContainer.journal(
+                        title: "Journal of Veterinary Behavior",
+                        volume: "67",
+                        pages: "33-42"
+                    ),
+                    doi: "10.1016/j.jveb.2023.07.002",
+                    kind: .article,
+                    channel: .peer_reviewed,
+                    tags: .cynology(
+                        .aversives,
+                        .welfare
+                    )
+                )
+
+            case .stichnoth2002:
+                return CynologySources.entry(
+                    title: "Stresserscheinungen beim praxisähnlichen Einsatz von elektrischen Erziehungshalsbändern beim Hund",
+                    location: CynologySources.web_location(
+                        "https://d-nb.info/967218519/34"
+                    ),
+                    authors: CynologySources.authors(
+                        "Juliane Stichnoth"
+                    ),
+                    date: CynologySources.published("2002"),
+                    container: ReferenceContainer(
+                        kind: .repository,
+                        title: "Deutsche Nationalbibliothek",
+                        publisher: "University of Veterinary Medicine Hannover"
+                    ),
+                    kind: .dissertation,
+                    channel: .scholarly,
+                    tags: .cynology(
+                        .electronic_training_devices,
+                        .aversives,
+                        .training_methods,
+                        .welfare
+                    )
+                )
+
+            case .bohm2009:
+                return CynologySources.entry(
+                    title: "Vergleich der Stressauswirkungen anhand von Speichelcortisolwerten und der Lerneffekte von drei Ausbildungsmethoden bei Polizeidiensthunden",
+                    location: CynologySources.web_location(
+                        "https://d-nb.info/996010971/34"
+                    ),
+                    authors: CynologySources.authors(
+                        "Imke Böhm"
+                    ),
+                    date: CynologySources.published("2009"),
+                    container: ReferenceContainer(
+                        kind: .repository,
+                        title: "Deutsche Nationalbibliothek",
+                        publisher: "University of Veterinary Medicine Hannover"
+                    ),
+                    kind: .dissertation,
+                    channel: .scholarly,
+                    tags: .cynology(
+                        .electronic_training_devices,
+                        .aversives,
+                        .training_methods,
+                        .welfare
+                    )
+                )
+
+            case .cooper2012:
+                return CynologySources.entry(
+                    title: "Effect of Pet Training Aids, Specifically Remote Static Pulse Systems, on the Welfare of Domestic Dogs: Field Study of Dogs in Training (AW1402a)",
+                    location: CynologySources.web_location(
+                        "https://repository.lincoln.ac.uk/articles/report/Effect_of_pet_training_aids_specifically_remote_static_pulse_systems_on_the_welfare_of_domestic_dogs_field_study_of_dogs_in_training/24332080"
+                    ),
+                    authors: CynologySources.authors(
+                        "Jonathan J. Cooper, Nina Cracknell, Jessica Hardiman, Daniel S. Mills"
+                    ),
+                    date: CynologySources.published("2012"),
+                    kind: .report,
+                    channel: .institutional,
                     tags: .cynology(
                         .electronic_training_devices,
                         .aversives,
